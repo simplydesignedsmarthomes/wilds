@@ -9,7 +9,8 @@
    `stub: true` entry means the wiki page itself didn't have a full
    walkthrough documented yet - that's a gap in the source, not a guess
    filled in here. A `youtube` field, when present, links to a real video
-   found via search that walks through that specific quest. Keys must match
+   found via search that walks through that specific quest; without one,
+   the app links a YouTube search for the quest by name instead. Keys must match
    the quest name strings in quests.js exactly. A `gallery` field, when
    present, lists images embedded in the quest's own wiki page body (maps
    first, then step and location screenshots) with short captions. A
@@ -334,6 +335,7 @@ window.WILDS_QUEST_WALKTHROUGHS = {
       "Wait another in-game day for the stalk to ripen, harvest the wheat, and return to the Wise Old Man for your reward."
     ],
     img: "https://dragonwilds.runescape.wiki/images/Growing_Pains.png",
+    youtube: "https://www.youtube.com/watch?v=wb4A5mylJKU",
     tips: [
       "Don't leave a plant unwatered for more than six in-game hours after it changes stage or it becomes diseased - and plant cure isn't craftable until this quest is done, so you'd have to start over.",
       "Drop the weeds you dig up into a compost bin; they turn into compost for later plots."
@@ -356,6 +358,7 @@ window.WILDS_QUEST_WALKTHROUGHS = {
       "Take the raw sardine back to the Wise Old Man to finish the quest."
     ],
     img: "https://dragonwilds.runescape.wiki/images/Shrimp_Catcher.png",
+    youtube: "https://www.youtube.com/watch?v=9WcdtFYAx20",
     tips: [
       "You have to equip the bait as well as the rod - rod fishing won't start with only the rod wielded.",
       "A red tire bar means the fish is fighting harder and drains more stamina; reel in before your stamina runs out or it escapes.",
@@ -512,6 +515,7 @@ window.WILDS_QUEST_WALKTHROUGHS = {
       "Speak to the doctor - now wearing a chicken's head - to collect your reward and finish the quest."
     ],
     img: "https://dragonwilds.runescape.wiki/images/The_Great_Body_Robbery.png",
+    youtube: "https://www.youtube.com/watch?v=d6ffQlWi0-4",
     tips: [
       "Bring weak or better antipoison potions for crossing the Bloodblight Swamp, plus decent armour and food.",
       "Jagex call this the longest secondary quest in the game, so set aside some time for it.",
@@ -896,6 +900,7 @@ window.WILDS_QUEST_WALKTHROUGHS = {
       "Bring the ground gypsum, cactus water and shimmerscale powder with you from the start to skip a trip back for them."
     ],
     img: "https://dragonwilds.runescape.wiki/images/RuneScape_Dragonwilds_12_11_2026_19_39_09.png?b45d6",
+    youtube: "https://www.youtube.com/watch?v=yfUh3TiEt0E",
     locations: [
       { name: "Umbral Sands", img: "https://dragonwilds.runescape.wiki/images/Umbral_Sands.png?50845" }
     ]

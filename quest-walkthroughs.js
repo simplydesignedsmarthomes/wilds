@@ -1,5 +1,5 @@
 /* Quest walkthroughs. Step-by-step completion guides for all 9 primary and
-   28 secondary quests, sourced from each quest's own wiki page
+   29 secondary quests, sourced from each quest's own wiki page
    (dragonwilds.runescape.wiki/w/<Quest_Name>). Requirements/rewards are
    whatever the page listed; steps are a condensed, concrete ordered list,
    not verbatim wiki prose. An `img` field, when present, is the wiki's own
@@ -875,6 +875,27 @@ window.WILDS_QUEST_WALKTHROUGHS = {
     ],
     img: "https://dragonwilds.runescape.wiki/images/Brink_of_Extinction_Start_Image.png",
     youtube: "https://www.youtube.com/watch?v=6OuztvUAhJM",
+    locations: [
+      { name: "Umbral Sands", img: "https://dragonwilds.runescape.wiki/images/Umbral_Sands.png?50845" }
+    ]
+  },
+  "A Reel Downer": {
+    requirements: "Partial completion of Icthlarin's Little Helper; a yew rod, 1 ground gypsum, 1 cactus water, 1 shimmerscale powder",
+    rewards: "A Reel Downer Reward Pack (10 adamantite ore, 250 Garou chits, 1 super focused fishing potion, 1 Tome of Fishing - Vol 2); unlocks the Fishing Rod Rack and the sad fish trophies; Taliesin will trade Garou chits for miserable fish",
+    steps: [
+      "Speak to Taliesin - The Fisher at the Manafem Plains Garou camp in Umbral Sands to start the quest. They give you agony auntchovy bait.",
+      "Equip your yew rod and the agony auntchovy, then fish the nearby rod fishing spot until you catch a snivelling sardine.",
+      "Take it to the bath next to Taliesin and bathe it. It stays sad, so speak to Taliesin again.",
+      "Give Taliesin 1 ground gypsum, 1 cactus water and 1 shimmerscale powder for a mineral bath, which finally cheers the sardine up.",
+      "Fish one each of a depressed desert sole, an inconsolable catfish and a bawling beltfish, using the agony auntchovy at the fishing spots marked on your map.",
+      "Bathe all three miserable fish in the bath at the Manafem camp.",
+      "Speak to Taliesin to complete the quest."
+    ],
+    tips: [
+      "Each marked fishing spot only gives one kind of sad fish, so check your map before you cast rather than fishing the same spot three times.",
+      "Bring the ground gypsum, cactus water and shimmerscale powder with you from the start to skip a trip back for them."
+    ],
+    img: "https://dragonwilds.runescape.wiki/images/RuneScape_Dragonwilds_12_11_2026_19_39_09.png?b45d6",
     locations: [
       { name: "Umbral Sands", img: "https://dragonwilds.runescape.wiki/images/Umbral_Sands.png?50845" }
     ]

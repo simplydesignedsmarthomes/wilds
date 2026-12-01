@@ -195,6 +195,13 @@ def apply(chests, by_name):
             continue
         shelves = [dict(g, items=[n for n in g["items"] if n in by_name])
                    for g in groups[tier]]
+        # Compost and Super Compost have no {{Infobox Item}} on the wiki, so
+        # they'd be the only items in the app with no Type row. Ultra
+        # Compost's infobox calls it a Resource; the other two are the same
+        # kind of thing, so they get the same label.
+        stats = it.setdefault("detail", {}).setdefault("stats", [])
+        if not any(st.get("label") == "Type" for st in stats):
+            stats.insert(0, {"label": "Type", "value": "Resource"})
         it["compostedFrom"] = {
             "bin": info["bin"],
             "binImg": info["binImg"],

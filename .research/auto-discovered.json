@@ -926,5 +926,349 @@
   "tierRank": null,
   "chest": "ammo",
   "note": ""
+ },
+ {
+  "name": "Agony Auntchovy",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "tools",
+  "note": ""
+ },
+ {
+  "name": "Brine-Soaked Band",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Brine-Soaked Bauble",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Coral Nubbin",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Glorious Cake",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "KGP Hat",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "armour",
+  "note": ""
+ },
+ {
+  "name": "Mirror Lens",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Pescaling Amulet",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "jewellery",
+  "note": ""
+ },
+ {
+  "name": "Pescaling Ring",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "jewellery",
+  "note": ""
+ },
+ {
+  "name": "Prestigious Prototype",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Scrap Mired in Subterfuge",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Tuxedo Patch",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "A Reel Downer Reward Pack",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Bawling Beltfish",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Depressed Desert Sole",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Inconsolable Catfish",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "KotHaar Numbering For Dummies",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Bronze Penguin Miniature",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Copper Penguin Miniature",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Gold Penguin Miniature",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Moon Garou Cushion 01",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Penguin Decorative Coin",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Penguin Decorative Tapestry",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Penguin Statue 01",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Polar Bear Decorative Tapestry",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Silver Penguin Miniature",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Stone Penguin Miniature",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Suspicious Penguin Miniature 01",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Suspicious Penguin Miniature 02",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Suspicious Penguin Miniature 03",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Suspicious Penguin Miniature 04",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "PLAN: Tin Penguin Miniature",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Penguin Body",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "armour",
+  "note": ""
+ },
+ {
+  "name": "Penguin Cape",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "armour",
+  "note": ""
+ },
+ {
+  "name": "Penguin Coin",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "progression",
+  "note": ""
+ },
+ {
+  "name": "Penguin Helmet",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "armour",
+  "note": ""
+ },
+ {
+  "name": "Penguin Legs",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "armour",
+  "note": ""
+ },
+ {
+  "name": "Pristine Bawling Beltfish",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Pristine Depressed Desert Sole",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Pristine Inconsolable Catfish",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Pristine Snivelling Sardine",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Snivelling Sardine",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "food",
+  "note": ""
+ },
+ {
+  "name": "Zi's Core",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
  }
 ]

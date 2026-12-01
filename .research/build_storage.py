@@ -176,6 +176,12 @@ EMBEDDED_DETAIL_FILES = ["materials-gap-fill.json", "materials-gap-fill-2.json"]
 DROP_NAMES = {"Vestige", "Vestiges", "Pickaxes", "Logging Axes", "Spade", "Watering Can",
               "Fishing rod", "Consumable Recipes"}
 
+# Misspelled duplicates of items we already carry. The wiki grew a separate
+# "Naptha" page (its own infobox, same text) beside the real Naphtha; recipes
+# that still say Naptha are already folded onto Naphtha by NAME_ALIASES in
+# normalize_detail.py, so the stray page is dropped rather than shown twice.
+DROP_NAMES |= {"Naptha"}
+
 # Cut from the live game but still sitting in our research files from when
 # they were scraped - the wiki itself confirms this with its own
 # Category:Discontinued content (checked 2026-10-27, 31 pages; the rest of

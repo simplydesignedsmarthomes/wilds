@@ -234,6 +234,12 @@ def main():
         if drop not in lst:
             lst.append(drop)
 
+    # A currency's own page often repeats the shop table of whoever takes it
+    # (Penguin Coin's page lists Fishy Facade's whole stock), and the bucket
+    # can't tell that copy from a real shop. A page that is a catalogue item
+    # is never a merchant, so those rows are skipped rather than turning the
+    # currency into a second, duplicate shopkeeper.
+    item_names = storage_item_names()
     merchants = {}
     for row in store_rows:
         try:
@@ -242,7 +248,7 @@ def main():
             continue
         seller = clean(j.get("Sold by") or row.get("page_name") or "")
         item = clean(row.get("sold_item") or "")
-        if not seller or not item:
+        if not seller or not item or seller.lower() in item_names:
             continue
         entry = {"name": item, "cost": _qty(j.get("Cost")), "currency": clean(j.get("Currency") or "")}
         side = "buys" if (j.get("Mode") or "").strip().lower() == "buy" else "sells"

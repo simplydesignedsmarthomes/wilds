@@ -17,17 +17,20 @@ Category:Farming) and "Burnt Cactus Steak" (type: Basic Item, but
 Category:Cooking) file themselves correctly the first time they ever showed
 up, with no guess involved - the match is the wiki's own, not ours.
 
-Only once BOTH signals come up empty does an item go to needs-review.json
-for a person to place by hand - exactly the judgement call Miscellaneous
-items needed (see build_storage.py's CHEST_OVERRIDES comment). That queue is
-meant to stay small and rare, not a routine stop on every patch.
+Only once every signal comes up empty does an item fall back to the
+Miscellaneous chest. It still ships - it is in the app, searchable, with its
+full wiki detail - and it is listed in needs-review.json and the update's
+commit message so it can be moved to a better chest later. What it never
+does any more is hold the rest of the update back: the 1.0.2 patch sat
+unpublished for four weeks because 32 of its items could not be placed,
+taking the 12 that could, and everything else, down with them.
 
 Always rewrites known-wiki-items.json to the current full list, whether or
 not anything new was found, so the next run's diff is against today.
 
   python3 .research/discover_new_items.py
 """
-import json, os, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -107,20 +110,68 @@ CATEGORY_TO_CHEST = [
     ("Category:Woodcutting", "wood"),
     ("Category:Mining", "ores"),
     ("Category:Runecrafting", "runes"),
+    # Added after 1.0.2, whose penguin set was filed under the type "Basic
+    # Item" but is tagged Category:Armour, carries {{Infobox Armour}}, and
+    # is crafted like any other armour piece.
+    ("Category:Armour", "armour"),
+    # After Farming on purpose: harvested crops are Raw Ingredients too, and
+    # they belong with their seeds. What reaches here is fish and meat.
+    ("Category:Raw Ingredients", "food"),
+    # Activity currencies, alongside Soul and Infernal Fragments.
+    ("Category:Special Materials", "progression"),
+    # A plan is consumed to learn a buildable, the same way a vestige is
+    # studied to learn a recipe - and 1.0.2's plans and vestiges are sold
+    # side by side in the same shop.
+    ("Category:Plans", "vestiges"),
 ]
+
+# Quest items carry their quest's name as a category (Zi's Core is in
+# Category:Brink of Extinction). Checked after CATEGORY_TO_CHEST, so a quest
+# fish still goes to food and quest armour to armour; what's left - keys,
+# letters, reward packs - is narrative, and lands with the other quest items.
+QUEST_ITEM_CHEST = "vestiges"
+FALLBACK_CHEST = "misc"
+
+def known_quest_names():
+    """Every quest title in quests.js, read without executing it.
+
+    run_pipeline.py runs fetch_quests.py first, so this already includes a
+    quest added in the same update as its items."""
+    path = os.path.join(os.path.dirname(HERE), "quests.js")
+    try:
+        src = open(path, encoding="utf-8").read()
+    except OSError:
+        return set()
+    names = set(re.findall(r'\[\s*"([^"]+)"\s*,', src))
+    for m in re.finditer(r'"[^"]+"\s*:\s*\[([^\]]*)\]', src):
+        names.update(re.findall(r'"([^"]+)"', m.group(1)))
+    return names
 
 def fetch_categories(names):
     """page_name -> set of "Category:X" strings, batched 50 titles per call
-    (MediaWiki's own limit for a single query)."""
+    (MediaWiki's own limit for a single query).
+
+    cllimit caps categories for the whole BATCH, not per page, so a batch of
+    category-heavy pages comes back split across several continued
+    responses. This used to read only the first one, which silently left the
+    later pages with no categories at all - 14 of 1.0.2's items, the penguin
+    armour among them, fell to Miscellaneous that way despite being tagged
+    Category:Armour on the wiki. Follow "continue" until the batch is done."""
     out = {}
     names = list(names)
     for i in range(0, len(names), 50):
         batch = names[i:i + 50]
-        d = get({"action": "query", "titles": "|".join(batch), "prop": "categories",
-                 "cllimit": "50", "format": "json", "formatversion": "2"})
-        for page in d.get("query", {}).get("pages", []):
-            out[page.get("title", "")] = {c["title"] for c in page.get("categories", [])}
-        time.sleep(0.4)
+        cont = {}
+        while True:
+            d = get(dict({"action": "query", "titles": "|".join(batch), "prop": "categories",
+                          "cllimit": "max", "format": "json", "formatversion": "2"}, **cont))
+            for page in d.get("query", {}).get("pages", []):
+                out.setdefault(page.get("title", ""), set()).update(
+                    c["title"] for c in page.get("categories", []))
+            time.sleep(0.4)
+            if "continue" not in d:
+                break
+            cont = d["continue"]
     return out
 
 def main():
@@ -156,16 +207,23 @@ def main():
 
     if needs_category_check:
         categories = fetch_categories(n for n, _, _ in needs_category_check)
+        quests = {"Category:" + q for q in known_quest_names()}
         for name, clean, item_type in needs_category_check:
             cats = categories.get(name, set())
-            chest = next((c for cat, c in CATEGORY_TO_CHEST if cat in cats), None)
-            if chest:
-                auto.append({"name": clean, "img": "", "tier": "", "tierRank": None, "chest": chest, "note": ""})
-                matched_cat = next(cat for cat, c in CATEGORY_TO_CHEST if c == chest and cat in cats)
-                print("  auto:   %-40s -> %s (%s)" % (clean, chest, matched_cat), file=sys.stderr)
+            hit = next(((cat, c) for cat, c in CATEGORY_TO_CHEST if cat in cats), None)
+            if not hit:
+                quest_cat = next((c for c in sorted(cats) if c in quests), None)
+                if quest_cat:
+                    hit = (quest_cat, QUEST_ITEM_CHEST)
+            if hit:
+                auto.append({"name": clean, "img": "", "tier": "", "tierRank": None, "chest": hit[1], "note": ""})
+                print("  auto:   %-40s -> %s (%s)" % (clean, hit[1], hit[0]), file=sys.stderr)
             else:
+                # Ships anyway, in Miscellaneous - see the module docstring.
+                auto.append({"name": clean, "img": "", "tier": "", "tierRank": None, "chest": FALLBACK_CHEST, "note": ""})
                 review.append({"name": clean, "type": item_type or "(none)",
                                 "wikiUrl": "https://dragonwilds.runescape.wiki/w/" + urllib.parse.quote(name.replace(" ", "_"))})
+                print("  misc:   %-40s -> %s (no signal; type %s)" % (clean, FALLBACK_CHEST, item_type or "-"), file=sys.stderr)
 
     if auto:
         existing = json.load(open(discovered_path, encoding="utf-8")) if os.path.exists(discovered_path) else []
@@ -176,9 +234,7 @@ def main():
     snapshot = [{"name": n, "type": t} for n, t in sorted(current.items())]
     json.dump(snapshot, open(known_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
-    print("new wiki items: %d (%d auto-filed, %d need review)" % (len(new_names), len(auto), len(review)), file=sys.stderr)
-    for r in review:
-        print("  REVIEW: %-40s %s" % (r["name"], r["type"]), file=sys.stderr)
+    print("new wiki items: %d (%d filed, %d of them to Miscellaneous)" % (len(new_names), len(auto), len(review)), file=sys.stderr)
 
 if __name__ == "__main__":
     main()

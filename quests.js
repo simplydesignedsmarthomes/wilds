@@ -20,7 +20,7 @@ window.WILDS_QUESTS_SECONDARY = {
   "Ghornfell": ["Granite Mauled", "Heartstrings", "Dog Days", "Cook's Assistant", "Animal Magnetism", "A Room With A Garou", "A Melody Remembered", "The Great Body Robbery"],
   "Fellhollow": ["Even More Restless Ghosts", "The Wild Hunt", "Seeking Salvation", "Things That Go Boom In The Night", "Doric's Quest", "Letters for the Dead", "What Remains is Written", "Mirror Mirror"],
   "Dowdun Reach": ["Biohazard", "Wanted!", "What's Theirs is Mine!"],
-  "Umbral Sands": ["Contact!", "Mapping The Sands I", "Mapping The Sands II", "Brink of Extinction"]
+  "Umbral Sands": ["Contact!", "Mapping The Sands I", "Mapping The Sands II", "Brink of Extinction", "A Reel Downer"]
 };
 
 /* Tasks (the wiki's own name for them) trigger mid-primary-quest rather

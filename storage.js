@@ -28694,7 +28694,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Weight",
-              "value": "0 kg"
+              "value": "0.0 kg"
             },
             {
               "label": "Stack limit",
@@ -28702,7 +28702,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "A bagged chicken ready to serve you, magnet in claw. Increases Arrow Recovery Chance and automatically picks up recovered arrows."
+              "value": "A bagged chicken ready to serve you, magnet in claw. ; ; Increases Arrow Recovery Chance and automatically picks up recovered arrows."
             }
           ],
           "recipes": [
@@ -76923,6 +76923,12 @@ window.WILDS_STORAGE = [
               "station": "Build Menu"
             },
             {
+              "name": "Large Desert Vase",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Large_Desert_Vase.png?ef96f",
+              "station": "Build Menu"
+            },
+            {
               "name": "Desert Vase Collection 04",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Desert_Vase_Collection_04.png?955aa",
@@ -117922,6 +117928,522 @@ window.WILDS_STORAGE = [
         "rank": 5
       },
       {
+        "name": "PLAN: Coiled Desert Rope",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Coiled_Desert_Rope.png?97149",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Coiled Desert Rope is a consumable that unlocks the Coiled Desert Rope building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Desert Vase Collection 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Desert_Vase_Collection_01.png?bd5fe",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Desert Vase Collection 01 is a consumable that unlocks the Desert Vase Collection 01 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Desert Vase Collection 02",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Desert Vase Collection 02 is a consumable that unlocks the Desert Vase Collection 02 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Desert Vase Collection 03",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Desert Vase Collection 03 is a consumable that unlocks the Desert Vase Collection 03 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Desert Vase Collection 04",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Desert Vase Collection 04 is a consumable that unlocks the Desert Vase Collection 04 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Large Desert Vase",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Large_Desert_Vase.png?fe77d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Large Desert Vase is a consumable that unlocks the Large Desert Vase building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Medium Desert Vase",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Medium_Desert_Vase.png?6ced4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Medium Desert Vase is a consumable that unlocks the Medium Desert Vase building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Armchair",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Armchair.png?20153",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Armchair is a consumable that unlocks the Moon Garou Armchair building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Carpet 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Carpet_01.png?2baf6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Carpet 01 is a consumable that unlocks the Moon Garou Carpet 01 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Carpet 02",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Carpet_02.png?7eb04",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Carpet 02 is a consumable that unlocks the Moon Garou Carpet 02 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Chair 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Chair_01.png?90c77",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Chair 01 is a consumable that unlocks the Moon Garou Chair 01 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Chair 02",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Chair_02.png?1790e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Chair 02 is a consumable that unlocks the Moon Garou Chair 02 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
         "name": "PLAN: Moon Garou Cushion 01",
         "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Cushion_01.png?1a49a",
         "tier": "",
@@ -117959,6 +118481,389 @@ window.WILDS_STORAGE = [
           "shops": [],
           "perks": [],
           "description": "PLAN: Moon Garou bed is a consumable item that unlocks the Moon Garou Cushion 01."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Sunshade 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Sunshade_01.png?94e2b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Sunshade 01 is a consumable item that unlocks the Moon Garou Sunshade 01 decoration.\n\nThe plan can be obtained by opening chests through the Umbral Sands region."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Sunshade 02",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Sunshade_02.png?7ebea",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Sunshade 02 is a consumable item that unlocks the Moon Garou Sunshade 02 decoration.\n\nThe plan can be obtained by opening chests through the Umbral Sands region."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Table 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Table_01.png?d3875",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Table 01 is a consumable that unlocks the Moon Garou Table 01 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Moon Garou Table 02",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Moon_Garou_Table_02.png?e1023",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Moon Garou Table 02 is a consumable that unlocks the Moon Garou Table 02 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Rolled Moon Garou Carpet 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Rolled_Moon_Garou_Carpet_01.png?82e73",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Rolled Moon Garou Carpet 01 is a consumable that unlocks the Rolled Moon Garou Carpet 01 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Rolled Moon Garou Carpet 02",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Rolled_Moon_Garou_Carpet_02.png?a53b6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Rolled Moon Garou Carpet 02 is a consumable that unlocks the Rolled Moon Garou Carpet 02 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Small Desert Vase",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Small_Desert_Vase.png?a67fd",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Small Desert Vase is a consumable that unlocks the Small Desert Vase building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Standing Moon Garou Carpet 01",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Standing_Moon_Garou_Carpet_01.png?e8ebe",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Standing Moon Garou Carpet 01 is a consumable that unlocks the Standing Moon Garou Carpet 01 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Standing Moon Garou Carpet 02",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Standing_Moon_Garou_Carpet_02.png?0b41b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/23"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: Standing Moon Garou Carpet 02 is a consumable that unlocks the Standing Moon Garou Carpet 02 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118767,12 +119672,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 15,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 15,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -118818,12 +119717,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 15,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 15,
               "currency": "Penguin Coin"
@@ -119420,12 +120313,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 15,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 15,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -119921,6 +120808,18 @@ window.WILDS_STORAGE = [
               "value": "Quest Item"
             },
             {
+              "label": "Released",
+              "value": "21 April 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
               "label": "Description",
               "value": "A cake requested by Slopfinger, made by you, and intended for Manktongue."
             }
@@ -119963,7 +120862,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Glorious Cake is a quest item made exclusively at the Goblin Stove during the Cook's Assistant quest.\n\nThis item is required for the following quests: * Cook's Assistant"
+          "description": "The Glorious Cake is a quest item made exclusively at the Goblin Stove during the Cook's Assistant quest."
         },
         "stations": [
           "Goblin Stove"
@@ -121584,12 +122483,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 8,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 8,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -121635,12 +122528,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 7,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 7,
               "currency": "Penguin Coin"
@@ -121692,12 +122579,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 15,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 15,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -121743,12 +122624,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 1,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 1,
               "currency": "Penguin Coin"
@@ -121800,12 +122675,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 5,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 5,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -121851,12 +122720,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 50,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 50,
               "currency": "Penguin Coin"
@@ -121908,12 +122771,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 5,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 5,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -121959,12 +122816,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 10,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 10,
               "currency": "Penguin Coin"
@@ -122016,12 +122867,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 3,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 3,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -122067,12 +122912,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 10,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 10,
               "currency": "Penguin Coin"
@@ -122124,12 +122963,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 10,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 10,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -122175,12 +123008,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 10,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 10,
               "currency": "Penguin Coin"
@@ -122232,12 +123059,6 @@ window.WILDS_STORAGE = [
               "mode": "sell",
               "cost": 10,
               "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
-              "mode": "sell",
-              "cost": 10,
-              "currency": "Penguin Coin"
             }
           ],
           "perks": [],
@@ -122283,12 +123104,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 5,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 5,
               "currency": "Penguin Coin"
@@ -122378,12 +123193,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 30,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 30,
               "currency": "Penguin Coin"
@@ -122591,12 +123400,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 30,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 30,
               "currency": "Penguin Coin"
@@ -123650,12 +124453,6 @@ window.WILDS_STORAGE = [
           "shops": [
             {
               "seller": "Fishy Facade",
-              "mode": "sell",
-              "cost": 15,
-              "currency": "Penguin Coin"
-            },
-            {
-              "seller": "Penguin Coin",
               "mode": "sell",
               "cost": 15,
               "currency": "Penguin Coin"

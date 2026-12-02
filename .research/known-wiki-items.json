@@ -3228,8 +3228,28 @@
 "type": "Plan"
 },
 {
+"name": "PLAN: Coiled Desert Rope",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Copper Penguin Miniature",
 "type": "Plan"
+},
+{
+"name": "PLAN: Desert Vase Collection 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Desert Vase Collection 02",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Desert Vase Collection 03",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Desert Vase Collection 04",
+"type": "Consumable"
 },
 {
 "name": "PLAN: Dragonkin Gargoyle 01",
@@ -3400,11 +3420,55 @@
 "type": "Consumable"
 },
 {
+"name": "PLAN: Large Desert Vase",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Medium Desert Vase",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Armchair",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Moon Garou Bed",
 "type": "Consumable"
 },
 {
+"name": "PLAN: Moon Garou Carpet 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Carpet 02",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Chair 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Chair 02",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Moon Garou Cushion 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Sunshade 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Sunshade 02",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Table 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Moon Garou Table 02",
 "type": "Consumable"
 },
 {
@@ -3456,6 +3520,14 @@
 "type": "Consumable"
 },
 {
+"name": "PLAN: Rolled Moon Garou Carpet 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Rolled Moon Garou Carpet 02",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Saradomin Banner 01",
 "type": "Consumable"
 },
@@ -3500,6 +3572,10 @@
 "type": "Plan"
 },
 {
+"name": "PLAN: Small Desert Vase",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Spectral Book",
 "type": "Consumable"
 },
@@ -3509,6 +3585,14 @@
 },
 {
 "name": "PLAN: Stacked Wooden Crates",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Standing Moon Garou Carpet 01",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Standing Moon Garou Carpet 02",
 "type": "Consumable"
 },
 {

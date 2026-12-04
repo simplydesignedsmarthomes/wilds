@@ -609,7 +609,7 @@
 },
 {
 "name": "Blurite Bar",
-"type": "Basic Item"
+"type": "Processed Material"
 },
 {
 "name": "Blurite Bolts",
@@ -685,7 +685,7 @@
 },
 {
 "name": "Bronze Bar",
-"type": "Basic Item"
+"type": "Processed Material"
 },
 {
 "name": "Bronze Barbed Arrow",
@@ -1909,7 +1909,7 @@
 },
 {
 "name": "Gold Bar",
-"type": "Basic Item"
+"type": "Processed Material"
 },
 {
 "name": "Gold Leaf",
@@ -3252,6 +3252,10 @@
 "type": "Consumable"
 },
 {
+"name": "PLAN: Dowdun Postbox",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Dragonkin Gargoyle 01",
 "type": "Consumable"
 },
@@ -3622,6 +3626,10 @@
 {
 "name": "PLAN: Tin Penguin Miniature",
 "type": "Plan"
+},
+{
+"name": "PLAN: Umbral Postbox",
+"type": "Consumable"
 },
 {
 "name": "PLAN: Vial Shelf",
@@ -4533,7 +4541,7 @@
 },
 {
 "name": "Silver Bar",
-"type": "Basic Item"
+"type": "Processed Material"
 },
 {
 "name": "Silver Leaf",
@@ -5233,7 +5241,7 @@
 },
 {
 "name": "Undead Draconic Visage",
-"type": "Quest Item"
+"type": "Component"
 },
 {
 "name": "Undead Meat",

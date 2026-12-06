@@ -3691,7 +3691,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The toktz-mej-tal is a power level 7 staff that can be crafted at a mystic forge. The recipe is unlocked after studying the elongated obsidian construct vestige, which can be dropped by KotHaar-Hur and KotHaar-Xil in Umbral Sands with a 2/100 drop rate. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect is that it has an increased chance of landing critical strikes, although the exact chance is unknown. If it functions similarly to other weapons that have an extra chance to crit, then it would be 15%. However, it also has reduced durability, 300 less than other staves from Ghornfell, Fellhollow, and Umbral Sands, and 600 less than staves from Dowdun Reach.\n\nWith a rune damage multiplier of 8.4, it is 0.3 and 0.4 less than the staff of light and the necromancer's staff, respectively, when ascended to power level 7. However, as we have calculated with the draconic staff (which has 15% additional chance to crit), the multipliers would need to increase to 12.x for the increased chance to crit to provide an average increase in overall damage done. And again, although durability is trivial to manage with Magical Mending, the extended duration of the fight caves may warrant a different choice.\n\n(Journal)\nStone is not traditionally great at channelling magical energies. Stone is hard, solid and unchanging. Its shape can be carved away, but it will not bend, nor yield, only snap and crumble. Magic requires a more pliable medium to be used effectively.\n\nYet, the KotHaar are older creatures, to whom magic itself must bend. Creatures who were forged at the very birth of magic on Gielinor. The magic of the Elder Gods, to which all of creation must kneel.\n\nThis staff, the TokTz-Mej-Tal is older than the civilisations of Gielinor, and it still carries some of that old-world magic within it.\n\nTry not to break it."
+          "description": "The toktz-mej-tal is a power level 7 staff that can be crafted at a mystic forge. The recipe is unlocked after studying the elongated obsidian construct vestige, which can be dropped by KotHaar-Hur and KotHaar-Xil in Umbral Sands with a 2/100 drop rate. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect is that it has an increased chance of landing critical strikes, although the exact chance is unknown. If it functions similarly to other weapons that have an extra chance to crit, then it would be 15%. However, it also has reduced durability, 300 less than other staves from Ghornfell, Fellhollow, and Umbral Sands, and 600 less than staves from Dowdun Reach.\n\nWith a rune damage multiplier of 8.4, it is 0.3 and 0.4 less than the staff of light and the necromancer's staff, respectively, when ascended to power level 7. However, as we have calculated with the draconic staff (which has 15% additional chance to crit), the multipliers would need to increase to 12.x for the increased chance to crit to provide an average increase in overall damage done. And again, although durability is trivial to manage with Magical Mending, the extended duration of the Fight Cave may warrant a different choice.\n\n(Journal)\nStone is not traditionally great at channelling magical energies. Stone is hard, solid and unchanging. Its shape can be carved away, but it will not bend, nor yield, only snap and crumble. Magic requires a more pliable medium to be used effectively.\n\nYet, the KotHaar are older creatures, to whom magic itself must bend. Creatures who were forged at the very birth of magic on Gielinor. The magic of the Elder Gods, to which all of creation must kneel.\n\nThis staff, the TokTz-Mej-Tal is older than the civilisations of Gielinor, and it still carries some of that old-world magic within it.\n\nTry not to break it."
         },
         "stations": [
           "Mystic Forge"
@@ -3915,7 +3915,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The necromancer's staff is a power level 5 staff that can be crafted at a mystic forge. The recipe can be obtained by entering a spectral door and interacting with a dragonkin effigy in Vekchenven Kara, the dragonkin vault in central Fellhollow. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect is the highest rune damage modifier of all staves at the same power level but with lower durability.\n\nIt's only higher than the staff of light by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with this weapon to defeat an enemy than with the staff of light). The staff of light has 20% more durability with 1300. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the fight caves.\n\n(Journal)\nNecromancy isn’t inherently evil, despite what some of the scriptures might say. Whilst some cruelly force the dead into service, others make bargains and pacts with spirits, offering them a chance to influence the mortal world again, rather than simply watch events unfold.\n\nIn Fellhollow a small group of mages encountered a smoking fissure in the earth. From it they heard strange whispering voices in the darkness, promising them power and knowledge. Greedily they listened, making pacts with the whispering in exchange for the ability to bind the dead to their service.\n\nIn life they performed their arts in secret, raising corpses none would miss, or binding ghosts no one even knew were haunting them. Yet in death, that’s where their true power lay.\n\nWith their souls withered away and consumed by the dread Imaru, the necromancers were no longer limited by the last vestiges of morality, and with the new powers at their command, turned a struggling defence against the undead, into a horror-filled nightmare where each fallen ally would rise as a foe."
+          "description": "The necromancer's staff is a power level 5 staff that can be crafted at a mystic forge. The recipe can be obtained by entering a spectral door and interacting with a dragonkin effigy in Vekchenven Kara, the dragonkin vault in central Fellhollow. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect is the highest rune damage modifier of all staves at the same power level but with lower durability.\n\nIt's only higher than the staff of light by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with this weapon to defeat an enemy than with the staff of light). The staff of light has 20% more durability with 1300. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the Fight Cave.\n\n(Journal)\nNecromancy isn’t inherently evil, despite what some of the scriptures might say. Whilst some cruelly force the dead into service, others make bargains and pacts with spirits, offering them a chance to influence the mortal world again, rather than simply watch events unfold.\n\nIn Fellhollow a small group of mages encountered a smoking fissure in the earth. From it they heard strange whispering voices in the darkness, promising them power and knowledge. Greedily they listened, making pacts with the whispering in exchange for the ability to bind the dead to their service.\n\nIn life they performed their arts in secret, raising corpses none would miss, or binding ghosts no one even knew were haunting them. Yet in death, that’s where their true power lay.\n\nWith their souls withered away and consumed by the dread Imaru, the necromancers were no longer limited by the last vestiges of morality, and with the new powers at their command, turned a struggling defence against the undead, into a horror-filled nightmare where each fallen ally would rise as a foe."
         },
         "stations": [
           "Mystic Forge"
@@ -7526,7 +7526,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The zamorak staff is a power level 6 staff that can be crafted with a mystic forge. This staff and its recipe are unlocked after completing What's Theirs is Mine!, the nodestone quest in Dowdun Reach. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect, Burning Ambition, increases burning damage caused by fire magic by 33%. At power level 6, that's an increase from 15 to 20 per tick, and at power level 7 an increase from 17 to 23 per tick. Burning damage ticks once every second for 6 seconds. This weapon's special action, Flames of Zamorak, uses 18 stamina and charges up an attack that then slams the staff down to cause a significant area of effect of damage that also instantly causes burning on enemies. This attack deals 18 base rune damage, or 123 damage (plus burning) at power level 6 with a rune damage modifier of 6.8 and 150 damage (plus burning) at power level 7 with a rune damage modifier of 8.3. However, due to the other effect, Elemental Imbalance, this weapon deals only half damage with air magic, water magic, and earth magic.\n\nThis staff is therefore incredibly powerful as long as only fire magic is being used. Even being 0.4 - 0.5 rune damage modifier lower than the staff of light and necromancer's staff, the burning damage will surpass the rune damage. Not to mention, the special action deals an exceptional amount of damage all around the user, instantly burning enemies as well, which covers a staff's weakness when multiple enemies get close. However, using any other form of magic is a significant damage loss, and unfortunately a number of enemies are resistant to fire and burning (like the knights and mages of Dowdun Reach) or completely immune (like the KotHaar). Assuming one can manage the weight and inventory slot, taking this staff for fire magic and another for the others is a viable strategy. Also, although the fire cape doesn't have great synergy (since it requires blocking or taking damage to cause burning and only melee kills on burning targets restore stamina), the zamorak cape on the other hand will cause Afterimage to explode, for those mages with a penchant for explosives.\n\n(Journal)\nThere are myths and anecdotes about Zamorak appearing to the inhabitants of Dowdun Reach. Few truly believe them. Zamorak is not one for hiding his presence: he's more theatrical than that.\n\nIt may be hard to believe, but some have tried to 'summon' Zamorak to Dowdun Reach. Call it the hubris of a demon summoner: a student feels they have mastered the art of summoning demons, so believes the next rung on the ladder is god. Never mind that Zamorak has no ounce of demon within him.\n\nZamorak can be accused of many things, but he does have a sense of humour. These attempts have been greeted with a gift. He has been known to kick a bloodveld through the portal, or another creature he has to hand. It gives the demon summoner a little spot-test."
+          "description": "The zamorak staff is a power level 6 staff that can be crafted with a mystic forge. This staff and its recipe are unlocked after completing What's Theirs is Mine!, the nodestone quest in Dowdun Reach. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect, Burning Ambition, increases Burning damage caused by fire magic by 33%. At power level 6, that's an increase from 15 to 20 per tick, and at power level 7 an increase from 17 to 23 per tick. Burning damage ticks once every second for 6 seconds. This weapon's special action, Flames of Zamorak, uses 18 stamina and charges up an attack that then slams the staff down to cause a significant area of effect of damage that also instantly causes Burning on enemies. This attack deals 18 base rune damage, or 123 damage (plus Burning) at power level 6 with a rune damage modifier of 6.8 and 150 damage (plus Burning) at power level 7 with a rune damage modifier of 8.3. However, due to the other effect, Elemental Imbalance, this weapon deals only half damage with air magic, water magic, and earth magic.\n\nThis staff is therefore incredibly powerful as long as only fire magic is being used. Even being 0.4 - 0.5 rune damage modifier lower than the staff of light and necromancer's staff, the Burning damage will surpass the rune damage. Not to mention, the special action deals an exceptional amount of damage all around the user, instantly Burning enemies as well, which covers a staff's weakness when multiple enemies get close. However, using any other form of magic is a significant damage loss, and unfortunately a number of enemies are resistant to fire and Burning (like the knights and mages of Dowdun Reach) or completely immune (like the KotHaar). Assuming one can manage the weight and inventory slot, taking this staff for fire magic and another for the others is a viable strategy. Also, although the fire cape doesn't have great synergy (since it requires blocking or taking damage to cause Burning and only melee kills on Burning targets restore stamina), the zamorak cape on the other hand will cause Afterimage to explode, for those mages with a penchant for explosives.\n\n(Journal)\nThere are myths and anecdotes about Zamorak appearing to the inhabitants of Dowdun Reach. Few truly believe them. Zamorak is not one for hiding his presence: he's more theatrical than that.\n\nIt may be hard to believe, but some have tried to 'summon' Zamorak to Dowdun Reach. Call it the hubris of a demon summoner: a student feels they have mastered the art of summoning demons, so believes the next rung on the ladder is god. Never mind that Zamorak has no ounce of demon within him.\n\nZamorak can be accused of many things, but he does have a sense of humour. These attempts have been greeted with a gift. He has been known to kick a bloodveld through the portal, or another creature he has to hand. It gives the demon summoner a little spot-test."
         },
         "stations": [
           "Mystic Forge"
@@ -11049,7 +11049,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The abysmal whip is a power level 4 one-handed melee weapon that can be created at a blacksmith's bench. The recipe, Abyssal Remains, can be acquired by killing an Abyssal Demon. It can be ascended at a mystic forge with ascension cores. Note, if you ascend the Abysmal Whip to power level 8, and upgrade it to the Abyssal Whip, it will be brought down to Power Level 7.\n\nThis weapon's special effect is that regular attacks also build up bleed, and after five rapid hits, it will proc 28 damage at power level 4 and 40 damage at power level 7, despite only listing 25 for each. As this weapon deals slash damage, compared to swords, its attacks are slightly slower but slightly harder; however, its forward lunge distance is much shorter, and since enemies are knocked back significantly by most attacks, they will often be knocked out of this weapon's combos. It also does not have increased block without a shield compared to other similar weapons.\n\n(Journal)\nWe've all heard of it. We've all wanted it... the Legendary Abyssal Whip! The fabled weapon that heroes and adventurers have been seeking for an age!\n\nYou have taken it one step further. You have asked the question, \"How hard could it be to make your own?\". All you need is a spine from an Abyssal Demon! It comes pre-segmented and it's made from some of the hardiest organic material known to mortalkind. You just need to kill the demon, twist the shoulder, sever a tendon, and Io - your very own Abyssal Whip... right? Wrong.\n\nTurns out, it's a bit more involved than you expected, and this \"weapon\" demonstrates that all too well.\n\nStill, not all is lost. Perhaps there is a way, a method, to turn this... \"thing\" into something that lives up to it's legend."
+          "description": "The abysmal whip is a power level 4 one-handed melee weapon that can be created at a blacksmith's bench. The recipe, Abyssal Remains, can be acquired by killing an Abyssal Demon. It can be ascended at a mystic forge with ascension cores. If you ascend the Abysmal Whip to power level 8, and upgrade it to the Abyssal Whip, it will be brought down to Power Level 7.\n\nThis weapon's special effect is that regular attacks also build up bleed, and after five rapid hits, it will proc 28 damage at power level 4 and 40 damage at power level 7, despite only listing 25 for each. As this weapon deals slash damage, compared to swords, its attacks are slightly slower but slightly harder; however, its forward lunge distance is much shorter, and since enemies are knocked back significantly by most attacks, they will often be knocked out of this weapon's combos. It also does not have increased block without a shield compared to other similar weapons.\n\n(Journal)\nWe've all heard of it. We've all wanted it... the Legendary Abyssal Whip! The fabled weapon that heroes and adventurers have been seeking for an age!\n\nYou have taken it one step further. You have asked the question, \"How hard could it be to make your own?\". All you need is a spine from an Abyssal Demon! It comes pre-segmented and it's made from some of the hardiest organic material known to mortalkind. You just need to kill the demon, twist the shoulder, sever a tendon, and Io - your very own Abyssal Whip... right? Wrong.\n\nTurns out, it's a bit more involved than you expected, and this \"weapon\" demonstrates that all too well.\n\nStill, not all is lost. Perhaps there is a way, a method, to turn this... \"thing\" into something that lives up to it's legend."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -11077,7 +11077,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Released",
-              "value": "15 September 2026"
+              "value": "15 April 2025"
             },
             {
               "label": "Damage type",
@@ -11105,7 +11105,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Special effect",
-              "value": "* Abyssal Snare (50) Launches DEMONIC ENERGY that homes in on a target, dealing DAMAGE and KNOCKING them DOWN * Barbed Attacks' build up Bleed on Enemies. (25) * Reckless Can only BLOCK using UNARMED BLOCK"
+              "value": "* Abyssal Snare (50) Launches DEMONIC ENERGY that homes in on a target, dealing DAMAGE and KNOCKING them DOWN * Barbed Attacks build up Bleed on Enemies. (25) * Reckless Can only BLOCK using UNARMED BLOCK"
             },
             {
               "label": "Durability",
@@ -11165,7 +11165,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Abyssal_Whip.png?eb679"
               },
-              "unlock": "Abyssal Whip#Recipe location"
+              "unlock": ""
             }
           ],
           "usedIn": [],
@@ -11921,7 +11921,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\n\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\n\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.\n\n(Journal)\nThe cave goblins are a practical sort, using materials more readily available underground than any that might require potential damage to their subterranean dwellings, such as mining. This crossbow is made from bones, traditionally of creatures found beneath the surface.\n\nZanik once used this crossbow to defeat a deadly spectre in the underworld. A being infused with some dread malign power, that threatened the denizens of Um. Normal weapons had no effect on the creature, yet for some reason the bone bolts fired by this crossbow were enough to unravel its material form, banishing it back to the darkness."
+          "description": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\n\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build Bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\n\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.\n\n(Journal)\nThe cave goblins are a practical sort, using materials more readily available underground than any that might require potential damage to their subterranean dwellings, such as mining. This crossbow is made from bones, traditionally of creatures found beneath the surface.\n\nZanik once used this crossbow to defeat a deadly spectre in the underworld. A being infused with some dread malign power, that threatened the denizens of Um. Normal weapons had no effect on the creature, yet for some reason the bone bolts fired by this crossbow were enough to unravel its material form, banishing it back to the darkness."
         },
         "stations": [
           "Fletching Bench"
@@ -13202,7 +13202,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The staff of light is a power level 4 masterwork staff that can be crafted at a mystic forge. The recipe can be obtained by completing the quest Highlighting the Problem. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect is a higher rune damage modifier than most other staves at the same power level.\n\nIt's only lower than the necromancer's staff by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with the necromancer's staff to defeat an enemy than with this weapon). The necromancer's staff also has 20% lower durability with only 1050. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the fight caves.\n\n(Journal)\nIn the Third Age, before someone could wield a Staff of light, it would first need to be blessed by three people.\n\nA priest would bless it first, instilling the weapon with Saradomin's wisdom. A monk would bless it second, imbuing the staff with the humility of Saradomin. Finally, an icyene general would give their blessing, dedicating the weapon to Saradomin's righteousness.\n\nThose battlemages chosen to wield such a sacred weapon would dive into battle against Zamorak's forces, and believed themselves invulnerable.\n\nThey were often proved wrong.\n\nYet, those who carried the staff into battle seemed to survive longer than their compatriots. The defensive magic of the staff kept them alive longer than others. A demon once stole a staff and tried to use that power for himself. Still, when he tried to channel demonic power through the staff, it is said that the explosion could be seen from across the battlefield."
+          "description": "The staff of light is a power level 4 masterwork staff that can be crafted at a mystic forge. The recipe can be obtained by completing the quest Highlighting the Problem. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect is a higher rune damage modifier than most other staves at the same power level.\n\nIt's only lower than the necromancer's staff by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with the necromancer's staff to defeat an enemy than with this weapon). The necromancer's staff also has 20% lower durability with only 1050. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the Fight Cave.\n\n(Journal)\nIn the Third Age, before someone could wield a Staff of light, it would first need to be blessed by three people.\n\nA priest would bless it first, instilling the weapon with Saradomin's wisdom. A monk would bless it second, imbuing the staff with the humility of Saradomin. Finally, an icyene general would give their blessing, dedicating the weapon to Saradomin's righteousness.\n\nThose battlemages chosen to wield such a sacred weapon would dive into battle against Zamorak's forces, and believed themselves invulnerable.\n\nThey were often proved wrong.\n\nYet, those who carried the staff into battle seemed to survive longer than their compatriots. The defensive magic of the staff kept them alive longer than others. A demon once stole a staff and tried to use that power for himself. Still, when he tried to channel demonic power through the staff, it is said that the explosion could be seen from across the battlefield."
         },
         "stations": [
           "Mystic Forge"
@@ -23345,7 +23345,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Zamorak cape is a cape rewarded by Zanik after the completion of Biohazard. When worn by the player, casting the Afterimage spell will cause the burning debuff once it expires.\n\n(Journal)\nZamorak never came to Dowdun Reach. Its gates were never graced by the mahjarrat. No general came, or ambassador from the mainland. Even the ZMI failed to send an offshoot to the keep.\n\nHow was that possible? Chaos taught them that, by simple laws of averages, a high-ranking Zamorakian should have stumbled onto their shores. Ashenfall and Dowdun Reach was too much of an opportunity. Greed must have led a Zamorakian highborn here.\n\nThe silence was deafening. Everyone who lived or worked in the keep knew what this meant: Zamorak had barred his inner circle from visiting Ashenfall, likely at pain of death. How else could Dowdun Reach have been left alone for so long?\n\nBut why? Why did Zamorak keep Ashenfall at arm's length? The answers differed, depending on the zeal of the follower. Zamorak feared something on Ashenfall. Zamorak knew that something made it worthless. Zamorak was already here, just without Dowdun's knowing. Zamorak is in all of us.\n\nRemarkably, that mystery only strengthened the beliefs of Dowdun's Zamorakians. By being so contemptible to Zamorak, they were utterly important. They were main characters in Zamorak's performance.\n\nIt suggests another reason why Zamorak might have left Ashenfall alone. Perhaps he wanted to show that nothing - not even his disdain - would soften his people's infatuation."
+          "description": "The Zamorak cape is a cape rewarded by Zanik after the completion of Biohazard. When worn by the player, casting the Afterimage spell will cause the Burning debuff once it expires.\n\n(Journal)\nZamorak never came to Dowdun Reach. Its gates were never graced by the mahjarrat. No general came, or ambassador from the mainland. Even the ZMI failed to send an offshoot to the keep.\n\nHow was that possible? Chaos taught them that, by simple laws of averages, a high-ranking Zamorakian should have stumbled onto their shores. Ashenfall and Dowdun Reach was too much of an opportunity. Greed must have led a Zamorakian highborn here.\n\nThe silence was deafening. Everyone who lived or worked in the keep knew what this meant: Zamorak had barred his inner circle from visiting Ashenfall, likely at pain of death. How else could Dowdun Reach have been left alone for so long?\n\nBut why? Why did Zamorak keep Ashenfall at arm's length? The answers differed, depending on the zeal of the follower. Zamorak feared something on Ashenfall. Zamorak knew that something made it worthless. Zamorak was already here, just without Dowdun's knowing. Zamorak is in all of us.\n\nRemarkably, that mystery only strengthened the beliefs of Dowdun's Zamorakians. By being so contemptible to Zamorak, they were utterly important. They were main characters in Zamorak's performance.\n\nIt suggests another reason why Zamorak might have left Ashenfall alone. Perhaps he wanted to show that nothing - not even his disdain - would soften his people's infatuation."
         },
         "stations": [
           "Armour Bench"
@@ -24274,15 +24274,15 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Melee defence",
-              "value": "2"
+              "value": "+2"
             },
             {
               "label": "Ranged defence",
-              "value": "2"
+              "value": "+2"
             },
             {
               "label": "Magic defence",
-              "value": "2"
+              "value": "+2"
             },
             {
               "label": "Weight",
@@ -32366,10 +32366,6 @@ window.WILDS_STORAGE = [
             {
               "label": "Magic defence",
               "value": "+2"
-            },
-            {
-              "label": "Durability",
-              "value": "no"
             },
             {
               "label": "Weight",
@@ -41599,7 +41595,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Raw desert sole is a Power Level 7 raw ingredient, which means it can be cooked at a campfire, grill, or with an Infernal Rod into sun baked sole. It can be gathered from rod fishing spots with a yew rod in Umbral Sands at level 3 Fishing. Using monkfish bait increases the chance of catching one. It is the normal variant of a pristine desert sole.\n\n(Journal)\nDesert sole is not the music genre of choice for Moon Garou. Instead, the desert sole is a rather flat fish that likes to nestle at the bottom of sandy pools. Being sandy-coloured themselves, it makes for a rather difficult fish to spot, let alone catch.\n\nThe flatness of a desert sole once drew the attention of the dragonkin, Lacrussa. She noted the evolutionary benefit of being paper-thin, camouflaged and having organs spread out across the body. So she dabbled with the idea for dragons. Needless to say, her 'flat-dragon' years were some of her least productive.\n\nFor a flatfish without much weight to it, the desert sole really cranks out aromas. It's especially pungent, as if it is using its full surface area to emanate.\n\nYour best bet is to cook it quick-smart. You don't want to be that guy who goes to a gathering and opens a lunch bag with some raw desert sole."
+          "description": "Raw desert sole is a Power Level 7 raw ingredient, which means it can be cooked at a campfire, grill, or with an Infernal Rod into sun baked sole. It can be gathered from rod fishing spots with a yew rod in Umbral Sands at level 3 Fishing (based on normal stamina drain it cannot reasonably be caught until at least level 30). Using monkfish bait increases the chance of catching one. It is the normal variant of a pristine desert sole.\n\n(Journal)\nDesert sole is not the music genre of choice for Moon Garou. Instead, the desert sole is a rather flat fish that likes to nestle at the bottom of sandy pools. Being sandy-coloured themselves, it makes for a rather difficult fish to spot, let alone catch.\n\nThe flatness of a desert sole once drew the attention of the dragonkin, Lacrussa. She noted the evolutionary benefit of being paper-thin, camouflaged and having organs spread out across the body. So she dabbled with the idea for dragons. Needless to say, her 'flat-dragon' years were some of her least productive.\n\nFor a flatfish without much weight to it, the desert sole really cranks out aromas. It's especially pungent, as if it is using its full surface area to emanate.\n\nYour best bet is to cook it quick-smart. You don't want to be that guy who goes to a gathering and opens a lunch bag with some raw desert sole."
         },
         "stations": [
           "Ultra Compost Bin",
@@ -59085,8 +59081,8 @@ window.WILDS_STORAGE = [
               "station": "Brewing Cauldron",
               "skills": [
                 {
-                  "name": "Artisan",
-                  "xp": 0
+                  "name": "Magic",
+                  "xp": 34
                 }
               ],
               "materials": [
@@ -64881,7 +64877,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Tome of Agility - Vol 2",
-        "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Agility_-_Vol_1.png?fe375",
+        "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Agility_-_Vol_2.png?5daa7",
         "tier": "",
         "tierRank": null,
         "chest": "potions",
@@ -64890,7 +64886,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Resource"
+              "value": "Tome"
             },
             {
               "label": "Released",
@@ -91890,6 +91886,11 @@ window.WILDS_STORAGE = [
               "source": "Oak Tree",
               "qty": "28",
               "rarity": "Always"
+            },
+            {
+              "source": "Oak Sapling",
+              "qty": "1",
+              "rarity": "Always"
             }
           ],
           "shops": [
@@ -92245,6 +92246,11 @@ window.WILDS_STORAGE = [
               "source": "Willow Stump",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Willow Sapling",
+              "qty": "1",
+              "rarity": "Always"
             }
           ],
           "shops": [
@@ -92426,6 +92432,11 @@ window.WILDS_STORAGE = [
             },
             {
               "source": "Maple Stump",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Maple Sapling",
               "qty": "1",
               "rarity": "Always"
             }
@@ -92653,6 +92664,11 @@ window.WILDS_STORAGE = [
               "source": "Yew Stump",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Yew Sapling",
+              "qty": "1",
+              "rarity": "Always"
             }
           ],
           "shops": [
@@ -92796,6 +92812,11 @@ window.WILDS_STORAGE = [
             },
             {
               "source": "Magic Tree Stump",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Magic Sapling",
               "qty": "1",
               "rarity": "Always"
             }
@@ -111602,7 +111623,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Bronze fire arrows are bronze arrows with fire oil applied with level 45 Ranged. Targets that are hit by a bronze fire arrow will be inflicted with the burning debuff, damaging the enemy by 5% of their max health for six seconds. Like other fire arrows, the icon will have a fire icon placed on the top right of the arrow to distinguish itself from regular arrows.\n\n(Journal)\nDeadly arrows made deadlier with fire. Each arrow burns with the fury reserved for the most unpleasant parts of Infernus. They sear, they singe, and they melt the flesh, turning their victim into little more than ashes floating away on the wind.\n\nIn the days of the great war against the Garou, the priests of Saradomin encouraged the use of these weapons. They saw it not just as a means of eradicating the hated beastmen, but to purify the world from their taint. Lougrim was a false goddess, in their eyes, and her followers had to be cleansed from existence.\n\nModern scholars would doubtless be confused at their monotheistic mindset, considering that the literal god of war, Bandos, walked beside them into battle. The mental gymnastics employed by the Brynmoor priesthood, could have rivalled any athlete in the Gielinor Games."
+          "description": "Bronze fire arrows are bronze arrows with fire oil applied with level 45 Ranged. Targets that are hit by a bronze fire arrow will be inflicted with the Burning debuff, damaging the enemy by 5% of their max health for six seconds. Like other fire arrows, the icon will have a fire icon placed on the top right of the arrow to distinguish itself from regular arrows.\n\n(Journal)\nDeadly arrows made deadlier with fire. Each arrow burns with the fury reserved for the most unpleasant parts of Infernus. They sear, they singe, and they melt the flesh, turning their victim into little more than ashes floating away on the wind.\n\nIn the days of the great war against the Garou, the priests of Saradomin encouraged the use of these weapons. They saw it not just as a means of eradicating the hated beastmen, but to purify the world from their taint. Lougrim was a false goddess, in their eyes, and her followers had to be cleansed from existence.\n\nModern scholars would doubtless be confused at their monotheistic mindset, considering that the literal god of war, Bandos, walked beside them into battle. The mental gymnastics employed by the Brynmoor priesthood, could have rivalled any athlete in the Gielinor Games."
         },
         "stations": [
           "Fletching Bench"
@@ -116227,7 +116248,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -116261,7 +116282,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: grassfoot screecher is a Vestige that grants the player the grassfoot screecher mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels and chests found in Fellhollow."
+          "description": "MOUNT: grassfoot screecher is a Vestige that grants the player the grassfoot screecher mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels, and chests found in Fellhollow."
         },
         "step": 0,
         "band": 0,
@@ -116832,7 +116853,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -116848,7 +116869,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantNo full stop"
             }
           ],
           "recipes": [],
@@ -116941,7 +116962,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -116957,7 +116978,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -117013,7 +117034,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -117029,7 +117050,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -117068,7 +117089,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: sunkissed clawfoot is a Vestige that grants the player the sunkissed clawfoot mount when used. It can be obtained as a drop from blue dragons, lesser demons, elite Black Knights and chests found in Dowdun Reach."
+          "description": "MOUNT: sunkissed clawfoot is a Vestige that grants the player the sunkissed clawfoot mount when used. It can be obtained as a drop from blue dragons, lesser demons, elite Black Knights, and chests found in Dowdun Reach."
         },
         "step": 0,
         "band": 0,
@@ -117759,7 +117780,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -117775,7 +117796,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -122059,7 +122080,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -122075,7 +122096,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],

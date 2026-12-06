@@ -2585,7 +2585,7 @@
 },
 {
 "name": "MOUNT: Eclipseborn Sharpbeak",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Grassfoot Screecher",
@@ -2593,7 +2593,7 @@
 },
 {
 "name": "MOUNT: Infernal Blightbeak",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Leafwood Strider",
@@ -2621,7 +2621,7 @@
 },
 {
 "name": "MOUNT: Scorchsummer Ashbeak",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Scorchweave Rug",
@@ -2633,11 +2633,11 @@
 },
 {
 "name": "MOUNT: Summerbellied Wagtail",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Sunkissed Clawfoot",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Uzzerian Umber",
@@ -5081,7 +5081,7 @@
 },
 {
 "name": "Tome of Agility - Vol 2",
-"type": "Resource"
+"type": "Tome"
 },
 {
 "name": "Tome of Attack - Vol 1",

@@ -1454,5 +1454,53 @@
   "tierRank": null,
   "chest": "vestiges",
   "note": ""
+ },
+ {
+  "name": "Inspiring Ring of Prayer",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "jewellery",
+  "note": ""
+ },
+ {
+  "name": "Ring of Devotion",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "jewellery",
+  "note": ""
+ },
+ {
+  "name": "Scarecrow's Treasure Map 1",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Scarecrow's Treasure Map 2",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Scarecrow's Treasure Map 3",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "vestiges",
+  "note": ""
+ },
+ {
+  "name": "Bones",
+  "img": "",
+  "tier": "",
+  "tierRank": null,
+  "chest": "misc",
+  "note": ""
  }
 ]

@@ -1,4 +1,26 @@
 {
+ "Ash Logs": [
+  "usedin-no-icon"
+ ],
+ "Bronze Bar": [
+  "usedin-no-icon"
+ ],
+ "Clay Mould": [
+  "usedin-no-icon"
+ ],
+ "Coarse Thread": [
+  "usedin-no-icon"
+ ],
+ "Compost": [
+  "material-no-icon"
+ ],
+ "Inspiring Ring of Prayer": [
+  "no-item-image",
+  "recipe-output-no-icon"
+ ],
+ "Opal": [
+  "usedin-no-icon"
+ ],
  "PLAN: Desert Vase Collection 02": [
   "no-item-image"
  ],
@@ -17,5 +39,15 @@
  "Prayer Cape": [
   "no-item-image",
   "recipe-output-no-icon"
+ ],
+ "Ring of Devotion": [
+  "no-item-image",
+  "recipe-output-no-icon"
+ ],
+ "Silver Bar": [
+  "usedin-no-icon"
+ ],
+ "Vault Shard": [
+  "usedin-no-icon"
  ]
 }

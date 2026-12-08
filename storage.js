@@ -23919,7 +23919,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Adamant Med Helm is a power level 7 helmet. It can be crafted at an Armour Bench using 4 Adamant Bar, 4 Scorch Leather, 1 Desert Cloth, 1 Refined Obsidian, 1 Gypsum Wax, and 1 Garou Weave. The recipe for this item is obtained by purchasing the Deluxe Edition and having an adamantbar in the player's inventory for the first time.\n\n(Journal)\nThe Moon Garou have crafted impressive suits of armour. Stylish, elegant, and sturdy. One of their blacksmiths experimented with the medium helm, and earned much mockery from his tribe.\n\nTrue, the helm was sturdy and turned aside arrow and blade alike, but it lacked the grace and style of the traditional adamant armour, given that it was so very, very square.\n\nStill, he would be most glad to have crafted it, for on one sandstorm-heavy evening, it was the only thing that saved him when the kalphites attacked. They were brutal, they were cruel, they tore apart the rest of his caravan in moments, yet his helm stood strong against the maw of one of their number, and they abandoned him when they realised how much effort eating him would be."
+          "description": "The Adamant Med Helm is a power level 7 helmet. It can be crafted at an Armour Bench using 4 Adamant Bar, 4 Scorch Leather, 1 Desert Cloth, 1 Refined Obsidian, 1 Gypsum Wax, and 1 Garou Weave. The recipe for this item is obtained by purchasing the Deluxe Edition and having an adamant bar in the player's inventory for the first time.\n\n(Journal)\nThe Moon Garou have crafted impressive suits of armour. Stylish, elegant, and sturdy. One of their blacksmiths experimented with the medium helm, and earned much mockery from his tribe.\n\nTrue, the helm was sturdy and turned aside arrow and blade alike, but it lacked the grace and style of the traditional adamant armour, given that it was so very, very square.\n\nStill, he would be most glad to have crafted it, for on one sandstorm-heavy evening, it was the only thing that saved him when the kalphites attacked. They were brutal, they were cruel, they tore apart the rest of his caravan in moments, yet his helm stood strong against the maw of one of their number, and they abandoned him when they realised how much effort eating him would be."
         },
         "stations": [
           "Armour Bench"
@@ -35637,6 +35637,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Agility.png?91a88",
               "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Inspiring Ring of Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Jeweler's Bench"
             }
           ],
           "sources": [
@@ -37395,6 +37401,84 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Inspiring Ring of Prayer",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "jewellery",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Trinket"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Jeweler's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 0
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Clay Mould",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Mould.png?6b36b"
+                },
+                {
+                  "name": "Silver Bar",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Silver_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Opal",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Opal.png?44043"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Inspiring Ring of Prayer",
+                "qty": 1,
+                "img": ""
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The inspiring ring of Prayer is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players an additional 5% Prayer experience while working with the skill."
+        },
+        "stations": [
+          "Jeweler's Bench"
+        ],
+        "step": 1,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Inspiring Ring of Runecrafting",
         "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Runecrafting.png?14c3f",
         "tier": "",
@@ -37728,6 +37812,78 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Ring of Devotion",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "jewellery",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Trinket"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A must have ring for any devotee."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Crafting Table",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 0
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Clay Mould",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Mould.png?6b36b"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Ring of Devotion",
+                "qty": 1,
+                "img": ""
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Ring of Devotion is a ring that can be crafted at a crafting table. While equipped, the ring increases max prayer point charges by 1."
+        },
+        "stations": [
+          "Crafting Table"
+        ],
+        "step": 1,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Ring of Life",
         "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Life.png?c801e",
         "tier": "",
@@ -37808,7 +37964,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The ring of life is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players automatic teleportation to their bed or bed roll upon reaching 10% health. Once that happens, the ring becomes broken, requiring 2 Vault Core to repair. The player can save the repair cost of 2 Vault Cores. by using magical mending upgrade requiring 90 Artisan on the ring. The recipe is unlocked through Death's Exchange for 800 soul fragments.\n\nThe ring is particularly useful playing in hard mode, as to not lose earned experience points in all skills when dying.\n\n*Note that the ring will currently save you from death no matter the amount of damage you take and will reduce your lifepoints to 1.\n\n(Journal)\nHarold has a job for you and won’t let something as trivial as your expired mortality get in the way. This piece of enchanted jewellery is primed to go off when you’re about to land on Death’s list, whisking you away to safety before the scythe needs to be swung.\n\nThere are many sorcerers that have studied these rings for years, going slowly mad as they try to uncover the secrets of immortality. If they could just learn the methods by which this ring operates, they could extend their lives indefinitely.\n\nOnly one wizard ever actually learned this secret, but he forgot the method by which this ring works, for it teleports you at the moment of your death. As the ring does not stop the aging process, this unfortunate mage now spends his eternity in perpetual teleportation – hurled through the abyss, never to take form again."
+          "description": "The ring of life is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players automatic teleportation to their bed or bed roll upon reaching 10% health. Once that happens, the ring becomes broken, requiring 2 Vault Core to repair. The player can save the repair cost of 2 Vault Cores by using magical mending upgrade requiring 90 Artisan on the ring. The recipe is unlocked through Death's Exchange for 800 soul fragments.\n\nThe ring is particularly useful playing in hard mode, as to not lose earned experience points in all skills when dying.\n\n*Note that the ring will currently save you from death no matter the amount of damage you take and will reduce your lifepoints to 1.\n\n(Journal)\nHarold has a job for you and won’t let something as trivial as your expired mortality get in the way. This piece of enchanted jewellery is primed to go off when you’re about to land on Death’s list, whisking you away to safety before the scythe needs to be swung.\n\nThere are many sorcerers that have studied these rings for years, going slowly mad as they try to uncover the secrets of immortality. If they could just learn the methods by which this ring operates, they could extend their lives indefinitely.\n\nOnly one wizard ever actually learned this secret, but he forgot the method by which this ring works, for it teleports you at the moment of your death. As the ring does not stop the aging process, this unfortunate mage now spends his eternity in perpetual teleportation – hurled through the abyss, never to take form again."
         },
         "stations": [
           "Jeweler's Bench"
@@ -68761,6 +68917,12 @@ window.WILDS_STORAGE = [
               "station": "Blacksmith's Bench"
             },
             {
+              "name": "Anvil",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
               "name": "Thane's Authority",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Thane%27s_Authority.png?240ee",
@@ -71416,6 +71578,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Pescaling_Ring.png?cf566",
               "station": "Crafting Table"
+            },
+            {
+              "name": "Inspiring Ring of Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Jeweler's Bench"
             }
           ],
           "sources": [
@@ -73370,6 +73538,18 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard_%28Decoration%29.png?4c69e",
               "station": "Build Menu"
+            },
+            {
+              "name": "Inspiring Ring of Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Ring of Devotion",
+              "qty": 1,
+              "img": "",
+              "station": "Crafting Table"
             }
           ],
           "sources": [
@@ -76620,6 +76800,18 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Silver_Penguin_Miniature.png?3cf16",
               "station": "Build Menu"
+            },
+            {
+              "name": "Inspiring Ring of Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Ring of Devotion",
+              "qty": 1,
+              "img": "",
+              "station": "Crafting Table"
             }
           ],
           "sources": [],
@@ -80123,6 +80315,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Adventurer%27s_Longbow.png?64f4d",
               "station": "Crafting Table"
+            },
+            {
+              "name": "Anvil",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
             },
             {
               "name": "Garou Trophy 03",
@@ -86099,12 +86297,6 @@ window.WILDS_STORAGE = [
           "recipes": [],
           "usedIn": [
             {
-              "name": "Compost",
-              "qty": 10,
-              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
-              "station": "Compost Bin"
-            },
-            {
               "name": "Leather Shield",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Leather_Shield.png?89f78",
@@ -86386,7 +86578,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Animal bones are retrieved from killing animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Players can also receive it by casting Bark To Bones on a tree. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBones are not just the favoured materials of necromancers, they can be incredibly useful to a skilled survivalist as well. Designed to withstand great force, while still being as light as possible, bones make excellent components in an array of crafting recipes."
+          "description": "Bones are retrieved from killing animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Players can also receive it by casting Bark To Bones on a tree. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBones are not just the favoured materials of necromancers, they can be incredibly useful to a skilled survivalist as well. Designed to withstand great force, while still being as light as possible, bones make excellent components in an array of crafting recipes."
         },
         "step": 0,
         "band": 0,
@@ -87542,7 +87734,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Abyssal ashes are dropped from killing the abyssal demon. They currently have no use.\n\n(Journal)\nThe remnants of an abyssal demon. Fine ashes, infused with malice. Not great for the skin, despite what Doric will tell you."
+          "description": "Abyssal ashes are dropped from killing the abyssal demon. They currently have no crafting use, but can be scattered to gain 10 Prayer XP.\n\n(Journal)\nThe remnants of an abyssal demon. Fine ashes, infused with malice. Not great for the skin, despite what Doric will tell you."
         },
         "step": 0,
         "band": 0,
@@ -89416,6 +89608,12 @@ window.WILDS_STORAGE = [
               "name": "Sawmill",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Sawmill.png?6bf2b",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Anvil",
+              "qty": 1,
+              "img": "",
               "station": "Build Menu"
             },
             {
@@ -103869,9 +104067,9 @@ window.WILDS_STORAGE = [
               "skills": [],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": ""
                 }
               ],
               "output": {
@@ -109885,7 +110083,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The rune watering can is a power level 8 watering can created at the blacksmith's bench.\n\n(Journal)\nYou might wonder 'how can a watering can made of rune metal be different from any other watering can'? Well, that is a VERY good question, one which we have a cracking answer to. Honestly, it makes so much sense when you hear it."
+          "description": "The rune watering can is a power level 8 watering can created at the blacksmith's bench and can hold up to 400 units of water.\n\n(Journal)\nYou might wonder 'how can a watering can made of rune metal be different from any other watering can'? Well, that is a VERY good question, one which we have a cracking answer to. Honestly, it makes so much sense when you hear it."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -116007,6 +116205,129 @@ window.WILDS_STORAGE = [
         "rank": 2
       },
       {
+        "name": "Scarecrow's Treasure Map 1",
+        "img": "https://dragonwilds.runescape.wiki/images/Scarecrow%27s_Treasure_Map_1.png?b321b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Quest Item"
+            },
+            {
+              "label": "Released",
+              "value": "21 April 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A sketched map... but to what?"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Scarecrow's Treasure Map 1 is a quest item that is found at an arch between Fractured Plains and Stormtouched Highlands."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 2
+      },
+      {
+        "name": "Scarecrow's Treasure Map 2",
+        "img": "https://dragonwilds.runescape.wiki/images/Scarecrow%27s_Treasure_Map_2.png?07257",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Quest Item"
+            },
+            {
+              "label": "Released",
+              "value": "21 April 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A sketched map... but to what?"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Scarecrow's Treasure Map 2 is a quest item that is found at the Stormtouched Highlands."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 2
+      },
+      {
+        "name": "Scarecrow's Treasure Map 3",
+        "img": "https://dragonwilds.runescape.wiki/images/Scarecrow%27s_Treasure_Map_3.png?07257",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Quest Item"
+            },
+            {
+              "label": "Released",
+              "value": "21 April 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A sketched map... but to what?"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Scarecrow's Treasure Map 3 is a quest item that is found near a bench at the Bloodblight Swamp."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 2
+      },
+      {
         "name": "Curse Fragment (Despair)",
         "img": "https://dragonwilds.runescape.wiki/images/Curse_Fragment_%28Despair%29.png?81542",
         "tier": "",
@@ -116299,7 +116620,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -116315,7 +116636,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -116349,7 +116670,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: leafwood strider is a Vestige that grants the player the leafwood strider mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels and chests found in Fellhollow."
+          "description": "MOUNT: leafwood strider is a Vestige that grants the player the leafwood strider mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels, and chests found in Fellhollow."
         },
         "step": 0,
         "band": 0,
@@ -116366,7 +116687,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -116382,7 +116703,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -116416,7 +116737,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: springdown runner is a vestige that grants the player the springdown runner mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels and chests found in Fellhollow."
+          "description": "MOUNT: springdown runner is a vestige that grants the player the springdown runner mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels, and chests found in Fellhollow."
         },
         "step": 0,
         "band": 0,
@@ -117646,7 +117967,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -117662,7 +117983,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -117696,7 +118017,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: applefeather mosstail is a Vestige that grants the player the applefeather mosstail mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians and chests found in Umbral Sands."
+          "description": "MOUNT: applefeather mosstail is a Vestige that grants the player the applefeather mosstail mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians, and chests found in Umbral Sands."
         },
         "step": 0,
         "band": 0,
@@ -117713,7 +118034,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -117729,7 +118050,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -117763,7 +118084,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: crimson crybaby is a vestige that grants the player the crimson crybaby mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians and chests found in Umbral Sands."
+          "description": "MOUNT: crimson crybaby is a vestige that grants the player the crimson crybaby mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians, and chests found in Umbral Sands."
         },
         "step": 0,
         "band": 0,
@@ -121984,7 +122305,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -122000,7 +122321,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -122032,7 +122353,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -122048,7 +122369,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -122200,7 +122521,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -122216,7 +122537,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -122248,7 +122569,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -122264,7 +122585,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -122325,7 +122646,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Vestige"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -122341,7 +122662,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "Grants access to a visual mount variant"
+              "value": "Grants access to a visual mount variantno full stop"
             }
           ],
           "recipes": [],
@@ -125730,7 +126051,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Ascension cores are items used and crafted in the mystic forge to ascend masterwork weapons from their base power level to the next tier. They are made by combining ascension shards or by collecting them as rewards for completing Nightmare Crucible instances in Umbral Sands. For most cores, players can gain core shards by killing mini-bosses (such as black dragons, green dragons, and blue dragons) or region bosses like Velgar.\n\nThe only core that cannot be crafted thus far is the power level 7 ascension core, which can only be acquired by completing the Nightmare Crucible.\n\n(Journal)\nImagine, if you will, what you could do if you could harness your dreams. If you could take an ideal, refine it and reforge it using the power of the imagination. Such a technology is terrifying in its potential, and Avisk was the first to explore its possibilities.\n\nThis core is a part of the nightmare, refined and reforged over and over again, then condescended into a singularity and sealed within dragonkin technology. It is a mote of potential, waiting to be released.\n\nThe technology is limited for now. Avisk was only able to use it to improve his existing equipment, as well as to empower the beasts he trapped in the nightmare dreamscape. Fortunately, limited as it might be, you should find this technology particularly useful, as it will allow you upgrade and improve some of your more unique equipment, such as masterwork gear."
+          "description": "Ascension cores are items used and crafted in the mystic forge to ascend certain equipment from their base power level to the next tier. They are made by combining ascension shards or by collecting them as rewards for completing Nightmare Crucible instances in Umbral Sands. For most cores, players can gain core shards by killing mini-bosses (such as black dragons, green dragons, and blue dragons) or region bosses like Velgar.\n\nThe only core that cannot be crafted thus far is the power level 7 ascension core, which can only be acquired by completing the Nightmare Crucible. Ascendable equipment * Masterwork weapons, such as the Crystal Bow or Abyssal Whip * Masterwork shields, such as the Dragonblight Shield * Most weapons requiring a vestige or quest to unlock, such as the Blurite Crossbow * Most shields requiring a vestige or quest to unlock, such as the TokTz-Ket-Xil * Most armour requiring a vestige or quest to unlock, such as the Ranger Tunic\n\nAscendable equipment have a gold or purple gradient on their inventory icons.\n\n(Journal)\nImagine, if you will, what you could do if you could harness your dreams. If you could take an ideal, refine it and reforge it using the power of the imagination. Such a technology is terrifying in its potential, and Avisk was the first to explore its possibilities.\n\nThis core is a part of the nightmare, refined and reforged over and over again, then condescended into a singularity and sealed within dragonkin technology. It is a mote of potential, waiting to be released.\n\nThe technology is limited for now. Avisk was only able to use it to improve his existing equipment, as well as to empower the beasts he trapped in the nightmare dreamscape. Fortunately, limited as it might be, you should find this technology particularly useful, as it will allow you upgrade and improve some of your more unique equipment, such as masterwork gear."
         },
         "stations": [
           "Mystic Forge"
@@ -126542,6 +126863,64 @@ window.WILDS_STORAGE = [
       }
     ],
     "img": "https://dragonwilds.runescape.wiki/images/Ascension_Shard_%28Power_Level_4%29.png?1fc8a"
+  },
+  {
+    "key": "misc",
+    "label": "Miscellaneous",
+    "items": [
+      {
+        "name": "Bones",
+        "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "15 April 2025"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A sturdy bone from a sizable creature."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Bones are retrieved from killing animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Players can also receive it by casting Bark To Bones on a tree. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBones are not just the favoured materials of necromancers, they can be incredibly useful to a skilled survivalist as well. Designed to withstand great force, while still being as light as possible, bones make excellent components in an array of crafting recipes."
+        },
+        "stations": [
+          "Compost Bin"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 2
+      }
+    ],
+    "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
   }
 ];
 window.WILDS_STORAGE_MAX_STEP = 8;
@@ -126580,7 +126959,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Crafting Table",
-    "count": 86,
+    "count": 87,
     "members": [
       "Crafting Table"
     ],
@@ -126620,7 +126999,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Jeweler's Bench",
-    "count": 38,
+    "count": 39,
     "members": [
       "Jeweler's Bench"
     ],
@@ -126653,7 +127032,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Compost Bin",
-    "count": 22,
+    "count": 23,
     "members": [
       "Compost Bin"
     ],

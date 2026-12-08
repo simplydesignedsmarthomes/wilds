@@ -256,10 +256,6 @@
 "type": "Resource"
 },
 {
-"name": "Animal Bone",
-"type": "Basic Material"
-},
-{
 "name": "Animal Hide",
 "type": "Basic Material"
 },
@@ -646,6 +642,10 @@
 {
 "name": "Bone Pickaxe",
 "type": "Tool"
+},
+{
+"name": "Bones",
+"type": "Basic Material"
 },
 {
 "name": "Bow of Elidinis",
@@ -2236,6 +2236,10 @@
 "type": "Trinket"
 },
 {
+"name": "Inspiring Ring of Prayer",
+"type": "Trinket"
+},
+{
 "name": "Inspiring Ring of Runecrafting",
 "type": "Trinket"
 },
@@ -2569,19 +2573,19 @@
 },
 {
 "name": "MOUNT: Applefeather Mosstail",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Astralbeak Warbler",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Coastal Sunbeak",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Crimson Crybaby",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Eclipseborn Sharpbeak",
@@ -2597,7 +2601,7 @@
 },
 {
 "name": "MOUNT: Leafwood Strider",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Magic Carpet",
@@ -2613,11 +2617,11 @@
 },
 {
 "name": "MOUNT: Mossbreak Hunter",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Oakfeather Raptor",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Scorchsummer Ashbeak",
@@ -2629,7 +2633,7 @@
 },
 {
 "name": "MOUNT: Springdown Runner",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "MOUNT: Summerbellied Wagtail",
@@ -2645,7 +2649,7 @@
 },
 {
 "name": "MOUNT: Zamorakian Pledgesaddle",
-"type": "Vestige"
+"type": "Basic Item"
 },
 {
 "name": "Magic Cape",
@@ -4244,6 +4248,10 @@
 "type": "Container"
 },
 {
+"name": "Ring of Devotion",
+"type": "Trinket"
+},
+{
 "name": "Ring of Life",
 "type": "Trinket"
 },
@@ -4429,6 +4437,18 @@
 },
 {
 "name": "Scarecrow's Key",
+"type": "Quest Item"
+},
+{
+"name": "Scarecrow's Treasure Map 1",
+"type": "Quest Item"
+},
+{
+"name": "Scarecrow's Treasure Map 2",
+"type": "Quest Item"
+},
+{
+"name": "Scarecrow's Treasure Map 3",
 "type": "Quest Item"
 },
 {

@@ -16,11 +16,11 @@ window.WILDS_QUESTS_PRIMARY = [
 ];
 
 window.WILDS_QUESTS_SECONDARY = {
-  "Brynmoor": ["Restless Ghosts", "Goblin Diplomacy", "Highlighting the Problem", "Growing Pains", "Shrimp Catcher"],
+  "Brynmoor": ["Restless Ghosts", "Goblin Diplomacy", "Highlighting the Problem", "Growing Pains", "Shrimp Catcher", "Know It In Your Bones", "Saradomin's Grace"],
   "Ghornfell": ["Granite Mauled", "Heartstrings", "Dog Days", "Cook's Assistant", "Animal Magnetism", "A Room With A Garou", "A Melody Remembered", "The Great Body Robbery"],
-  "Fellhollow": ["Even More Restless Ghosts", "The Wild Hunt", "Seeking Salvation", "Things That Go Boom In The Night", "Doric's Quest", "Letters for the Dead", "What Remains is Written", "Mirror Mirror"],
-  "Dowdun Reach": ["Biohazard", "Wanted!", "What's Theirs is Mine!"],
-  "Umbral Sands": ["Contact!", "Mapping The Sands I", "Mapping The Sands II", "Brink of Extinction", "A Reel Downer"]
+  "Fellhollow": ["Even More Restless Ghosts", "The Wild Hunt", "Seeking Salvation", "Things That Go Boom In The Night", "Doric's Quest", "Letters for the Dead", "What Remains is Written", "Mirror Mirror", "Restoring Balance"],
+  "Dowdun Reach": ["Biohazard", "Wanted!", "What's Theirs is Mine!", "True Deveotee"],
+  "Umbral Sands": ["Contact!", "Mapping The Sands I", "Mapping The Sands II", "Brink of Extinction", "A Reel Downer", "Disgleiried"]
 };
 
 /* Tasks (the wiki's own name for them) trigger mid-primary-quest rather

@@ -1,9 +1,9 @@
-/* Skills. Twelve released skills, max level 99 each. The "category" field
+/* Skills. Thirteen released skills, max level 99 each. The "category" field
    is the game's own grouping (Combat/Gathering/Artisan/Support), shown as
    a badge, but the array order itself follows the skill order Jagex used
    for the Steam achievement list (Attack, Magic, Ranged, Mining,
    Woodcutting, Artisan, Construction, Cooking, Runecrafting, Farming,
-   Fishing, Agility) - the closest confirmed proxy available for "the
+   Fishing, Agility, then Prayer, the newest) - the closest confirmed proxy available for "the
    order it's in the game" short of a screenshot of the skills panel
    itself. */
 
@@ -19,7 +19,8 @@ window.WILDS_SKILLS = [
   ["Runecrafting", "Artisan", "Gather rune essence and craft runes at a Rune Altar to level this skill."],
   ["Farming", "Gathering", "Grow crops to level this skill."],
   ["Fishing", "Gathering", "Catch fish to level this skill."],
-  ["Agility", "Support", "Run courses and traverse the world to level this skill."]
+  ["Agility", "Support", "Run courses and traverse the world to level this skill."],
+  ["Prayer", "Combat", "Bury bones, scatter ashes or offer them at altars to level this skill."]
 ];
 
 // The game's own skill icons (each skill's wiki page image), not hand-drawn
@@ -36,5 +37,6 @@ window.WILDS_SKILL_ICONS = {
   "Runecrafting": "https://dragonwilds.runescape.wiki/images/Runecrafting.png",
   "Farming": "https://dragonwilds.runescape.wiki/images/Farming.png",
   "Fishing": "https://dragonwilds.runescape.wiki/images/Fishing.png",
-  "Agility": "https://dragonwilds.runescape.wiki/images/Agility.png"
+  "Agility": "https://dragonwilds.runescape.wiki/images/Agility.png",
+  "Prayer": "https://dragonwilds.runescape.wiki/images/Prayer.png"
 };

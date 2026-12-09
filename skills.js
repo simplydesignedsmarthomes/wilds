@@ -3,7 +3,7 @@
    a badge, but the array order itself follows the skill order Jagex used
    for the Steam achievement list (Attack, Magic, Ranged, Mining,
    Woodcutting, Artisan, Construction, Cooking, Runecrafting, Farming,
-   Fishing, Agility, then Prayer, the newest) - the closest confirmed proxy available for "the
+   Fishing, Agility; Prayer, added in 1.1, sits with the other combat skills after Ranged, as the wiki lists it) - the closest confirmed proxy available for "the
    order it's in the game" short of a screenshot of the skills panel
    itself. */
 
@@ -11,6 +11,7 @@ window.WILDS_SKILLS = [
   ["Attack", "Combat", "Defeat enemies with melee weapons to level this skill."],
   ["Magic", "Combat", "Defeat enemies with magic, or cast spells, to level this skill."],
   ["Ranged", "Combat", "Defeat enemies with ranged weapons to level this skill."],
+  ["Prayer", "Combat", "Bury bones, scatter ashes or offer them at altars to level this skill."],
   ["Mining", "Gathering", "Mine ore, clay or stone, or gather stones from the floor."],
   ["Woodcutting", "Gathering", "Chop down trees, tear up saplings or collect logs from the floor."],
   ["Artisan", "Artisan", "Craft new weapons, armour or tools to level this skill."],
@@ -19,8 +20,7 @@ window.WILDS_SKILLS = [
   ["Runecrafting", "Artisan", "Gather rune essence and craft runes at a Rune Altar to level this skill."],
   ["Farming", "Gathering", "Grow crops to level this skill."],
   ["Fishing", "Gathering", "Catch fish to level this skill."],
-  ["Agility", "Support", "Run courses and traverse the world to level this skill."],
-  ["Prayer", "Combat", "Bury bones, scatter ashes or offer them at altars to level this skill."]
+  ["Agility", "Support", "Run courses and traverse the world to level this skill."]
 ];
 
 // The game's own skill icons (each skill's wiki page image), not hand-drawn

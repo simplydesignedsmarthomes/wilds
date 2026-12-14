@@ -85,22 +85,45 @@ def fetch_pages(titles):
         time.sleep(0.4)
     return out
 
+def _cells(row):
+    """The |-separated cells of one wikitable row (header line skipped)."""
+    out = []
+    for line in row.splitlines():
+        line = line.strip()
+        if line.startswith("|") and not line.startswith("|-") and not line.startswith("|}"):
+            out.append(line[1:].strip())
+    return out
+
+def _row_name(cell):
+    """Display name of a quest cell: the link text, not the row's data-rowid
+    (a region's single-row block, and a typo'd rowid, both gave wrong names)."""
+    return clean(re.sub(r'^\s*rowspan\s*=\s*"?\d+"?\s*\|\s*', "", cell)).strip()
+
 def parse_list(wt):
     """-> (primary names in order, [(region, name)] in order)."""
     split = re.search(r"Secondary quests", wt)
     primary_wt, secondary_wt = (wt[:split.start()], wt[split.start():]) if split else (wt, "")
-    primary = re.findall(r'data-rowid="([^"]+)"', primary_wt)
-    secondary, region = [], None
-    # Each row is the text between one "|-" row marker and the next.
-    for row in re.split(r"\n\|-", secondary_wt)[1:]:
-        m = re.match(r'\s*data-rowid="([^"]+)"', row)
-        if not m:
+    primary = []
+    for row in re.split(r"\n\|-", primary_wt)[1:]:
+        if not re.match(r'\s*data-rowid="', row):
             continue
-        rs = re.search(r'rowspan\s*=\s*"?\d+"?\s*\|\s*(.+)', row)
-        if rs:
-            region = clean(rs.group(1)).strip()
-        if region:
-            secondary.append((region, m.group(1)))
+        cells = _cells(row)
+        if cells:
+            primary.append(_row_name(cells[0]))
+    secondary, region = [], None
+    # Each row is the text between one "|-" row marker and the next. A row is
+    # [region (rowspan'd, or alone when the region has one quest)] quest date.
+    for row in re.split(r"\n\|-", secondary_wt)[1:]:
+        if not re.match(r'\s*data-rowid="', row):
+            continue
+        cells = _cells(row)
+        if not cells:
+            continue
+        if len(cells) >= 3 or re.match(r'rowspan', cells[0]):
+            region = _row_name(cells[0])
+            cells = cells[1:]
+        if region and cells:
+            secondary.append((region, _row_name(cells[0])))
     return primary, secondary
 
 def start_hint(page_wt):
@@ -211,19 +234,24 @@ def main():
     primary = json.loads(pm.group(2))
     secondary = json.loads(sm.group(2))
     have = {q[0] for q in primary} | {n for lst in secondary.values() for n in lst}
+    # Compare names loosely: the page title can drop an apostrophe the in-game
+    # name has (Black Knight Fortress / Black Knight's Fortress).
+    def key(n): return re.sub(r"[^a-z0-9]", "", re.sub(r"['\u2019]s\b", "", n.lower()))
+    have_k = {key(n) for n in have}
 
     wt = fetch_pages(["List of quests"]).get("List of quests", "")
     wiki_primary, wiki_secondary = parse_list(wt)
     # Guard against a vandalised or half-edited list page: if it is missing
     # most of what we already know, trust nothing in it this run.
     wiki_all = set(wiki_primary) | {n for _, n in wiki_secondary}
-    if len(wiki_all & have) < 0.8 * len(have):
+    wiki_k = {key(n) for n in wiki_all}
+    if len(wiki_k & have_k) < 0.8 * len(have_k):
         sys.exit("List of quests only matched %d of our %d quests - not trusting it this run"
-                 % (len(wiki_all & have), len(have)))
+                 % (len(wiki_k & have_k), len(have_k)))
 
-    new_primary = [n for n in wiki_primary if n not in have]
-    new_secondary = [(r, n) for r, n in wiki_secondary if n not in have]
-    gone = sorted(have - wiki_all)
+    new_primary = [n for n in wiki_primary if key(n) not in have_k]
+    new_secondary = [(r, n) for r, n in wiki_secondary if key(n) not in have_k]
+    gone = sorted(n for n in have if key(n) not in wiki_k)
 
     hints = fetch_pages(new_primary) if new_primary else {}
     for name in new_primary:

@@ -598,6 +598,23 @@ img.img-broken{visibility:hidden}
 #bkMsg{margin-top:.5rem;font-size:13px;color:var(--text2)}
 #bkMsg.ok{color:var(--green)}
 #bkMsg.bad{color:var(--red)}
+.scan{background:var(--panel2);border:1px solid var(--edge-dark);border-radius:var(--r);padding:.7rem;margin-bottom:.8rem}
+.scan h4{margin:0 0 .5rem;font-family:var(--head);color:var(--gold);font-size:15px}
+.scan-btn{width:100%;background:var(--panel3);border:1px solid var(--edge-dark);border-radius:var(--r);color:var(--gold);font-family:var(--ui);font-size:15px;font-weight:600;padding:.7rem .5rem;cursor:pointer}
+.scan-btn:active{opacity:.6}
+.scan-hint{color:var(--text3);font-size:12.5px;margin-top:.5rem;line-height:1.4}
+.scan-busy{color:var(--text2);font-size:14px;padding:.4rem 0}
+.scan-bad{color:var(--red);font-size:14px;line-height:1.4}
+.scan-total{font-size:13px;color:var(--text2);margin-bottom:.5rem;line-height:1.4}
+.scan-total.ok{color:var(--green)}
+.scan-total.warn{color:var(--note-fg)}
+.scan-row{display:flex;align-items:center;gap:.5rem;padding:.3rem .4rem;border-radius:6px}
+.scan-row.flag{background:var(--note-bg)}
+.scan-row .nm{flex:1;color:var(--text);font-size:14px}
+.scan-row .nt{color:var(--text3);font-size:12px}
+.scan-row.flag .nt{color:var(--note-fg)}
+.scan-row input{width:4.2rem;background:var(--bg);border:1px solid var(--edge-light);border-radius:6px;color:var(--text);font-size:16px;padding:.35rem;text-align:center}
+.bk button:disabled{opacity:.4}
 .tk-reset{margin-top:1.2rem;background:var(--panel);border:1px solid var(--edge-dark);border-radius:var(--r);color:var(--red);font-family:var(--head);font-size:15px;font-weight:600;padding:.75rem 1rem;cursor:pointer;width:100%;box-shadow:var(--shadow)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 
@@ -677,6 +694,7 @@ img.img-broken{visibility:hidden}
 <script src="bestiary.js" onerror="this.remove()"></script>
 <script src="achievements.js" onerror="this.remove()"></script>
 <script src="storage.js"></script>
+<script src="scan.js"></script>
 <script>
 (function(){
 
@@ -1577,8 +1595,84 @@ img.img-broken{visibility:hidden}
     var html = rowInsert(released, 2, skillBox, function(s){ return openName && s[0] === openName; }, function(s){
       return '<div class="tk-subpanel" data-skill-panel="'+esc(s[0])+'"><h4>'+esc(s[0])+'</h4>'+skillDetail(s[0])+'</div>';
     });
-    return '<div class="tk-subgrid">'+html+'</div>';
+    return scanBlock()+'<div class="tk-subgrid">'+html+'</div>';
   }
+
+  // ---------- read levels from a screenshot (scan.js does the reading) ----------
+  var scanState = null; // null = idle | {busy,msg} | {result, values} | {err}
+  function scanBlock(){
+    var st = scanState;
+    var hint = 'Take a screenshot of the in-game <b>Skills</b> screen (the grid with Total Level on top). A flat screenshot reads far better than a photo of the TV.';
+    if (!st){
+      return '<div class="scan"><button type="button" class="scan-btn" data-scan="pick">Read levels from a screenshot</button>'+
+        '<input type="file" id="scanFile" accept="image/*" hidden><div class="scan-hint">'+hint+'</div></div>';
+    }
+    if (st.busy) return '<div class="scan"><div class="scan-busy">'+esc(st.msg)+'</div></div>';
+    if (st.err) return '<div class="scan"><div class="scan-bad">'+esc(st.err)+'</div>'+
+      '<div class="bk"><button type="button" data-scan="cancel">Close</button><button type="button" data-scan="pick">Try another</button></div>'+
+      '<input type="file" id="scanFile" accept="image/*" hidden></div>';
+    var r = st.result, rows = r.cells.map(function(c){
+      var now = skillLevel(c.name), v = st.values[c.name];
+      var flag = c.status !== "ok";
+      return '<div class="scan-row'+(flag?" flag":"")+'"><span class="nm">'+esc(c.name)+'</span>'+
+        '<span class="nt">'+(flag ? esc(c.note || "Check this one") : (v != null && v !== now ? "was "+now : ""))+'</span>'+
+        '<input type="number" inputmode="numeric" min="1" max="99" data-scan-skill="'+esc(c.name)+'" value="'+(v == null ? "" : v)+'" placeholder="?"></div>';
+    }).join("");
+    return '<div class="scan"><h4>Check these, then apply</h4><div id="scanTotal" class="scan-total"></div>'+rows+
+      '<div class="bk"><button type="button" data-scan="cancel">Cancel</button><button type="button" id="scanApply" data-scan="apply"></button></div></div>';
+  }
+  function scanSum(){
+    var st = scanState, sum = 0, n = 0, changes = 0;
+    Object.keys(st.values).forEach(function(k){ var v = st.values[k]; if (v >= 1 && v <= 99){ sum += v; n++; if (v !== skillLevel(k)) changes++; } });
+    var tot = st.result.total, el = document.getElementById("scanTotal");
+    if (el){
+      if (n < st.result.cells.length) { el.className = "scan-total warn"; el.textContent = "Fill in the empty levels (" + (st.result.cells.length - n) + " left)."; }
+      else if (tot == null) { el.className = "scan-total"; el.textContent = "Adds up to " + sum + ". The game's total was not readable, so check the numbers by eye."; }
+      else if (sum === tot) { el.className = "scan-total ok"; el.textContent = "Adds up to " + sum + ", matching the game's Total Level."; }
+      else { el.className = "scan-total warn"; el.textContent = "Adds up to " + sum + " but the game says " + tot + ". Check the highlighted levels."; }
+    }
+    var b = document.getElementById("scanApply");
+    if (b){ b.disabled = n === 0; b.textContent = changes ? ("Apply " + changes + " change" + (changes === 1 ? "" : "s")) : "Apply"; }
+  }
+  function scanDraw(){ drawTracker(); if (scanState && scanState.result) scanSum(); }
+  function scanRun(file){
+    scanState = { busy:true, msg:"Starting..." }; scanDraw();
+    window.Scan.readFile(file, function(m){ if (scanState && scanState.busy){ scanState.msg = m; var el = document.querySelector(".scan-busy"); if (el) el.textContent = m; } })
+      .then(function(res){
+        if (res.problem){ scanState = { err: res.problem }; scanDraw(); return; }
+        // Not the Skills grid at all (a photo of the side list, a map...): say so
+        // instead of showing a screen of confident-looking wrong numbers.
+        var good = res.cells.filter(function(c){ return c.status === "ok"; }).length;
+        if (!res.matches && good < 9){
+          scanState = { err: "That does not look like the Skills grid with Total Level at the top, or it is too blurry to read. Open the game's Skills screen, take a flat screenshot of the whole grid and try again." };
+          scanDraw(); return;
+        }
+        var values = {}; res.cells.forEach(function(c){ values[c.name] = c.value; });
+        scanState = { result: res, values: values }; scanDraw();
+      })
+      .catch(function(err){ scanState = { err: (err && err.message) || "Could not read that picture." }; scanDraw(); });
+  }
+  trackerEl.addEventListener("click", function(e){
+    var b = e.target.closest("[data-scan]");
+    if (!b) return;
+    var a = b.dataset.scan;
+    if (a === "pick"){ var f = document.getElementById("scanFile"); if (f) f.click(); }
+    else if (a === "cancel"){ scanState = null; scanDraw(); }
+    else if (a === "apply" && scanState && scanState.result){
+      Object.keys(scanState.values).forEach(function(k){ var v = scanState.values[k]; if (v >= 1 && v <= 99) setSkillLevel(k, v); });
+      scanState = null; drawTracker();
+    }
+  });
+  trackerEl.addEventListener("change", function(e){
+    if (e.target.id === "scanFile" && e.target.files && e.target.files[0]) scanRun(e.target.files[0]);
+  });
+  trackerEl.addEventListener("input", function(e){
+    var name = e.target.dataset && e.target.dataset.scanSkill;
+    if (!name || !scanState || !scanState.result) return;
+    var v = parseInt(e.target.value, 10);
+    scanState.values[name] = (v >= 1 && v <= 99) ? v : null;
+    scanSum();
+  });
   function updateSkillTotal(){
     var sk = skillsTotal();
     var stat = document.getElementById("boxStatSkills");

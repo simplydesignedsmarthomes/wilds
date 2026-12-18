@@ -91,7 +91,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The ash battlestaff is a power level 2 magic weapon. It can be created at a crafting table using 12 ash logs, 6 rune essence, and 2 coarse thread. Unlocked after building Spinning Wheel.\n\n(Journal)\nIt's not entirely clear why a staff helps channel magic. Druids would claim that it was because they were working with nature, aligning the magic spell through the plant's systems. Members of the Wizard's Guild argued that it wasn't that the wood itself was special but that they worked as a focus, helping to channel the mind of the wizard.\n\nThe inclusion of rune essence in a staff's design is a testament to the meticulous craftsmanship and artistry involved. This essence, often crushed into a fine powder and dispersed throughout the wood's careful grooves, creates a magical circulatory system within the staff. In this way, the staff becomes a living entity, with the wizard as its beating heart, channelling power through its veins to unleash upon foes.\n\nA staff is rarely helpful for less violent magic. They are brute force weapons, where magic is forced into elemental blasts, obliterating the target. More subtle spells rely on the caster's will and are powered directly by their magical skill."
+          "description": "The ash battlestaff is a power level 2 magic weapon. It can be created at a crafting table using 12 ash logs, 6 rune essence, and 2 coarse thread. Unlocked after obtaining coarse thread.\n\n(Journal)\nIt's not entirely clear why a staff helps channel magic. Druids would claim that it was because they were working with nature, aligning the magic spell through the plant's systems. Members of the Wizard's Guild argued that it wasn't that the wood itself was special but that they worked as a focus, helping to channel the mind of the wizard.\n\nThe inclusion of rune essence in a staff's design is a testament to the meticulous craftsmanship and artistry involved. This essence, often crushed into a fine powder and dispersed throughout the wood's careful grooves, creates a magical circulatory system within the staff. In this way, the staff becomes a living entity, with the wizard as its beating heart, channelling power through its veins to unleash upon foes.\n\nA staff is rarely helpful for less violent magic. They are brute force weapons, where magic is forced into elemental blasts, obliterating the target. More subtle spells rely on the caster's will and are powered directly by their magical skill."
         },
         "stations": [
           "Crafting Table"
@@ -280,7 +280,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Ash wand is a power level 2 magic weapon. It can be crafted at a crafting table using 6 ash logs, 3 rune essence, and 1 coarse thread.\n\n(Journal)\nIn Brynmoor, the wand will forever be associated with Holly Arnuld. She applied to every wizard to become their apprentice, but was turned down on account of her having a single arm. She would craft runes and concoct potions, displaying her skill and speed - faster than most other apprentices. The wizards would fill their eyes with pity and put a hand to her shoulder. \"But can you hold a staff, lassie?\", they would say. \"I need to know that I can rely on you for all things.\"\n\nHolly would not wield a staff. She believed them to be showy and unnecessary. They were as performative as a peacock's tail. Instead, she kept a sliver of staff in her sleeve. This was her ash wand, discretely socketed and ready.\n\nShe found work as a scullery maid for a noblewoman. She was travelling in their entourage when they were attacked by enough goblins to overwhelm the guards. The goblins were on the brink of killing the noblewoman when Holly pulled her wand from the stitching in her sleeve. She whipped the goblins from their feet with air magic. Every time they tried to get back on their feet, she put them to the floor again. They stumbled and stood, stumbled and stood, until finally she tumbled them off a cliff.\n\nHolly was given a full purse and the contacts of a friend of the nobelwoman. She was enrolled in a school of magic. Her specialism? Well, she put all her efforts into the merit of wands."
+          "description": "The ash wand is a power level 2 magic weapon. It can be crafted at a crafting table using 6 ash logs, 3 rune essence, and 1 coarse thread.\n\n(Journal)\nIn Brynmoor, the wand will forever be associated with Holly Arnuld. She applied to every wizard to become their apprentice, but was turned down on account of her having a single arm. She would craft runes and concoct potions, displaying her skill and speed - faster than most other apprentices. The wizards would fill their eyes with pity and put a hand to her shoulder. \"But can you hold a staff, lassie?\", they would say. \"I need to know that I can rely on you for all things.\"\n\nHolly would not wield a staff. She believed them to be showy and unnecessary. They were as performative as a peacock's tail. Instead, she kept a sliver of staff in her sleeve. This was her ash wand, discretely socketed and ready.\n\nShe found work as a scullery maid for a noblewoman. She was travelling in their entourage when they were attacked by enough goblins to overwhelm the guards. The goblins were on the brink of killing the noblewoman when Holly pulled her wand from the stitching in her sleeve. She whipped the goblins from their feet with air magic. Every time they tried to get back on their feet, she put them to the floor again. They stumbled and stood, stumbled and stood, until finally she tumbled them off a cliff.\n\nHolly was given a full purse and the contacts of a friend of the nobelwoman. She was enrolled in a school of magic. Her specialism? Well, she put all her efforts into the merit of wands."
         },
         "stations": [
           "Crafting Table"
@@ -556,7 +556,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 animal bone"
+              "value": "1 Bones"
             },
             {
               "label": "Weight",
@@ -582,9 +582,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 8,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Ash Logs",
@@ -657,7 +657,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 2,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 }
               ],
               "output": {
@@ -954,9 +954,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Bronze_Bar.png?dfc4f"
                 },
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 3,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 },
                 {
                   "name": "Wool Thread",
@@ -1417,6 +1417,210 @@ window.WILDS_STORAGE = [
         "rank": 1
       },
       {
+        "name": "Disgleiried Staff",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Magic"
+            },
+            {
+              "label": "Attack style",
+              "value": "Staff"
+            },
+            {
+              "label": "Rune damage",
+              "value": "4.1"
+            },
+            {
+              "label": "Attack combo",
+              "value": "4"
+            },
+            {
+              "label": "Special action",
+              "value": "Staff special attack ( 25)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "15.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant staff in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Mystic Forge",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 14,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 30,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Wild Anima",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wild_Anima.png?dfc4f"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Staff",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried staff is a Power level 4 Staff that can be unlocked by studying A Forestworn Staff Grip Vestige. They can be crafted on the Mystic Forge.\n\n(Journal)\nA small contingent of elves headed south from the Whispering Swamp. They didn't hold out much hope for what lay there, as they could already see signs of what they most feared.\n\nHuman buildings. Humans had forced them to leave their homes in Kandarin, and - again - they must have swarmed here. Was there no place safe from humankind? Like a single spore on bread, they took hold and spread.\n\nhey turned back. And when they returned, they told their children that to the south was the realm of the Gog Magog. A giant lived there, and it would eat any curious elf that stumbled out of the Whispering Swamp. Few believed it, but it was enough to make an elf pause before thinking of travelling there."
+        },
+        "stations": [
+          "Mystic Forge"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Disgleiried Wand",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Attack style",
+              "value": "Wand"
+            },
+            {
+              "label": "Rune damage",
+              "value": "4.1"
+            },
+            {
+              "label": "Attack combo",
+              "value": "4"
+            },
+            {
+              "label": "Durability",
+              "value": "900"
+            },
+            {
+              "label": "Weight",
+              "value": "15.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant wand, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Mystic Forge",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 10,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 24,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Wild Anima",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wild_Anima.png?dfc4f"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Wand",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Disgleiried wand is a power level 4 magic weapon. It can be crafted at a mystic forge after unlocking An Unwanted Splinter vestige.\n\n(Journal)\nThe elven scouts had their egos tempered somewhat by the Whispering Swamp. They couldn't traverse the region half as well as they could Isafdar or Kandarin. But they eventually found their way into Ghornfell.\n\nThey didn't stay long. The fairies had warned them of the place - that they would not find hope there. But the elves had fallen prey to lies and hearsay before, so they resolved to see for themselves.\n\nThey watched the garou there, wondering whether they might become allies or friends. But there was a bitter ruthlessness to them. They were cruel to other creatures, as if they were revenging a past wrong; 'a chip on their shoulder' as the humans of Kandarin used to say.\n\nAnd then there was the dragon. Dragons weren't new to the elves - they were used to the brutal dragons of their Ancient Caverns back home - but this one was monstrous. Huge. Impossible.\n\nThey only saw one value in this region, and that was the anima trees. They cut what they could and headed home, where the bark would be used to make the very first Disgleiried wands."
+        },
+        "stations": [
+          "Mystic Forge"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 1
+      },
+      {
         "name": "Oak Battlestaff",
         "img": "https://dragonwilds.runescape.wiki/images/Oak_Battlestaff.png?240ee",
         "tier": "Oak",
@@ -1764,7 +1968,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Durability",
-              "value": "1050"
+              "value": "1,050"
             },
             {
               "label": "Weight",
@@ -1813,7 +2017,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Oak wand is a power level 3 magic weapon. It can be crafted at a mystic forge using 6 oak logs, 3 anima-infused bark, and 2 wool thread.\n\n(Journal)\nThere was a room in the Brynmoor School of Magic that every new student visited at least once. The students' purposes differed, of course: some students wanted to see if it was merely myth; others wanted to simply observe it; a few wanted to go a little further...\n\nThe room was Arnuld's Sanctum. In the centre of the circular room was a single pedestal with an oak wand. From a distance, it looked like it floated, but step closer and it would be clear that it was supported with a stand of glass. There were no inscriptions on the pedestal, no decorations on the walls. The room lacked any detailing, outside of a single sprig of holly, etched onto the lower-half of the wand.\n\nNo one had been able to grasp the oak wand to take it. Any fool who tried would be overcome by the sensation that they were on fire. They would drop to the floor, contorting in an effort to remove flames that were not there. Only the stupid and self-worthy would attempt it, and there was always a crowd of third- and fourth-years to watch and laugh at them.\n\nWhen the School of Magic fell to fire (which had nothing to do with the wand), no one had the presence of mind to visit the Sanctum. Fire surged up the pedestal, and the wand's magical protection dropped. Embracing the fire, the wand was consumed, as if it were finally with its own kind. Then the pedestal dropped and something opened."
+          "description": "The oak wand is a power level 3 magic weapon. It can be crafted at a mystic forge using 6 oak logs, 3 anima-infused bark, and 2 wool thread.\n\n(Journal)\nThere was a room in the Brynmoor School of Magic that every new student visited at least once. The students' purposes differed, of course: some students wanted to see if it was merely myth; others wanted to simply observe it; a few wanted to go a little further...\n\nThe room was Arnuld's Sanctum. In the centre of the circular room was a single pedestal with an oak wand. From a distance, it looked like it floated, but step closer and it would be clear that it was supported with a stand of glass. There were no inscriptions on the pedestal, no decorations on the walls. The room lacked any detailing, outside of a single sprig of holly, etched onto the lower-half of the wand.\n\nNo one had been able to grasp the oak wand to take it. Any fool who tried would be overcome by the sensation that they were on fire. They would drop to the floor, contorting in an effort to remove flames that were not there. Only the stupid and self-worthy would attempt it, and there was always a crowd of third- and fourth-years to watch and laugh at them.\n\nWhen the School of Magic fell to fire (which had nothing to do with the wand), no one had the presence of mind to visit the Sanctum. Fire surged up the pedestal, and the wand's magical protection dropped. Embracing the fire, the wand was consumed, as if it were finally with its own kind. Then the pedestal dropped and something opened."
         },
         "stations": [
           "Mystic Forge"
@@ -2002,9 +2206,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 2,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Hard Leather",
@@ -2190,7 +2394,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Base damage",
-              "value": "48"
+              "value": "49"
             },
             {
               "label": "Special action",
@@ -2470,7 +2674,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Blightwood wand is a power level 4 magic weapon. It can be crafted at a mystic forge using 6 blightwood, 3 wild anima, 2 swamp thread, and 2 vault shard.\n\n(Journal)\nHolly Arnuld travelled the world in search of materials for her wands. She would freely talk about the misadventures - making wands out of jade vines, for one - but would rarely talk about her successes. It was hard to know whether she was humble or unwilling to reveal her secrets.\n\nOne of those misadventures was in Bloodblight. She found a tree in the swamps with twigs that looked uncannily like wands. She wouldn't need to process the twigs much beyond snapping them from the tree. They glowed with magic, as if already prepared for their role.\n\nHolly would treat this as a lesson to her students: perfection is an enemy. If something is flawless then it is hiding its flaw from you. Holly plucked a wand-twig from the tree and weighed it in her palm. But she could not shake the wand: it was stuck there. She was cursed to hold it in her palm, presumably forever if the blightwood tree had its way.\n\nHolly was a sage enough wizard to remove the curse eventually, but it took some weeks to arrive at the solution. In the intervening period, she taught her lessons with a stony-face, grumpy temper, and a blightwood wand in her palm. She would point it threateningly at any student who dared to glance at her curse."
+          "description": "The blightwood wand is a power level 4 magic weapon. It can be crafted at a mystic forge using 6 blightwood, 3 wild anima, 2 swamp thread, and 2 vault shard.\n\n(Journal)\nHolly Arnuld travelled the world in search of materials for her wands. She would freely talk about the misadventures - making wands out of jade vines, for one - but would rarely talk about her successes. It was hard to know whether she was humble or unwilling to reveal her secrets.\n\nOne of those misadventures was in Bloodblight. She found a tree in the swamps with twigs that looked uncannily like wands. She wouldn't need to process the twigs much beyond snapping them from the tree. They glowed with magic, as if already prepared for their role.\n\nHolly would treat this as a lesson to her students: perfection is an enemy. If something is flawless then it is hiding its flaw from you. Holly plucked a wand-twig from the tree and weighed it in her palm. But she could not shake the wand: it was stuck there. She was cursed to hold it in her palm, presumably forever if the blightwood tree had its way.\n\nHolly was a sage enough wizard to remove the curse eventually, but it took some weeks to arrive at the solution. In the intervening period, she taught her lessons with a stony-face, grumpy temper, and a blightwood wand in her palm. She would point it threateningly at any student who dared to glance at her curse."
         },
         "stations": [
           "Mystic Forge"
@@ -2594,6 +2798,108 @@ window.WILDS_STORAGE = [
           "shops": [],
           "perks": [],
           "description": "The blurite crossbow is a power level 4 crossbow that can be crafted at a fletching bench. The recipe is learned after studying the azure metal contraption found in a chest in northwest Fractured Plains. It can be ascended at a mystic forge using ascension cores.\n\nIts special effect is -25% Reload Duration, making it reload faster than other crossbows. It also lists -25% durability, but it has the same amount as an iron crossbow.\n\nThe dorgeshuun crossbow can only fire bone bolts, so if specifically wanting to fire metal or enchanted bolts, this is one of the best options to do so. The shadow crossbow's special effect is 15% increased damage to weakpoints, which is a multiplicative modifier when considering weakpoints, 3/3 ranged armour, and the amulet of glory, but it fires slower than normal crossbows, making it much slower than this or the dorgeshuun crossbow. One of the benefits of crossbows is the flinch they cause on each hit, and the faster crossbows will do that more often.\n\n(Journal)\nFor centuriesmissing comma alchemists have yearned to create gold. To transmute base metals into something pure and shiny. While gold is the goal, there are other, stranger metals, along the way, and what could be more bizarre than a bar of purest blue.\n\nBlurite is defined by its colour. It’s in the very name. Yet it offers no real magical, or alchemical value beyond other metals. Artistic, perhaps, it was favoured by poets, bards andmissing Oxford comma artisans of more eccentric tastes, but it still offered little in the way of superior weaponry.\n\nThat was until Gothren Actillian took a crack at it. He was an blacksmithsupposed to be \"a blacksmith\", obsessed with the less desired metals and materials. He would hunt for hours in the darkest caverns for slivers of blue, ignoring glittering silver and gold. To him the metal was special, radiant andmissing Oxford comma beautiful. The hues generated a joy in him that he could not describe, and he longed to craft it into something befitting its splendour. He was delighted when he found the ore glittering away in a hidden dragonkin vault in Ghornfell's central region.\n\nHe was never any good with a sword, and his magical prowess wouldn’t frighten a kebbit. Yet crossbows, those he could wield. He was a skilled marksman, and could knock an apple from a chinchompa’s head before it exploded.\n\nThe crossbow, blue as the ocean, caused much mockery from his companions, yet their mockery soon died as he speared a bolt through the heart of a dragon. Something all of their weapons had failed to do.\n\nHe was just disappointed that the dragon’s scales were green and went searching for that ever elusive blue."
+        },
+        "stations": [
+          "Fletching Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 2
+      },
+      {
+        "name": "Disgleiried Shortbow",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Ranged"
+            },
+            {
+              "label": "Attack style",
+              "value": "Shortbow"
+            },
+            {
+              "label": "Base damage",
+              "value": "33"
+            },
+            {
+              "label": "Special action",
+              "value": "Rapid fire ( 40)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Repair cost",
+              "value": "An elegant shortbow, in the style of Disgleiried elves."
+            },
+            {
+              "label": "Weight",
+              "value": "10.0 kg"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Fletching Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 10,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Wool Thread",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wool_Thread.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Shortbow",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Disgleiried shortbow is a power level 4 shortbow that can be crafted on the fletching bench after unlocking A Scrap Conveying Elegance vestige.\n\n(Journal)\nAs with most ecosystems, the removal of one element begat the arrival of another. With the fairies gone to another land, there was a vacuum that the elves could not fill quickly enough. They were simply not numerous enough to protect all of the region that was once named Illumina, now Disgleiried.\n\nGarou moved in from Ghornfell. Once one tribe found out that the troublesome fairies had left, word spread, and more tribes arrived. In comparison to the Stormtouched Highlands, or the swamps, Illumina was idyllic - it was a place for garou to thrive. And thrive they did, arriving in numbers that damaged the natural equilibrium of the region, and led to clashes with the elves.\n\nThe elf leader tried diplomacy, but there was no single garou tribe to deal with. An agreement with one might lead to war with another, such were the enmities between the garou. It was impossible, and the elf leader felt echoes of her old life in Kandarin. She remembered what it was like to attempt peace with humans, to try to maintain what little land they had in the shadow of grasping hands.\n\nThey fought the garou, moving stealthily into the camps and bringing death by shortbow. Then they would return to the outpost, ready to meet the garou forces that arrived with revenge on their minds. This pattern continued for months, but it was untenable. Something needed to change.\n\nThe elf leader saw that the only course of action was to join her fellow elves. She would leave a small force in the outpost - to guard the pathway to the New Lands, more than anything - and leave Disgleiried forever."
         },
         "stations": [
           "Fletching Bench"
@@ -3188,7 +3494,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Durability",
-              "value": "1, 300"
+              "value": "1,300"
             },
             {
               "label": "Repair cost",
@@ -3885,7 +4191,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 24,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Sacred Oil",
@@ -4237,7 +4543,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Splitbark wand is a power level 5 magic weapon. It can be crafted at a mystic forge using 6 hollow bark, 3 sacred oil, 2 fine thread, and 3 vault shard.\n\n(Journal)\nBrynmoor's School of Magic was little more than scattered rubble. There is very little as flammable as a wizards' school, thick as it is with books, potions and staves.\n\nRescue parties saved who and what they could, but seven casualties were tallied. They were mostly wizards whose luck had run out, who were practicing spells that left them incapacitated. They were in the midst of astral projection or alterations of the mind when the fire swept through.\n\nUnder the rubble, however, the rescue parties found something unusual. There was a room that wasn't on any plans, located beneath Arnuld's Sanctum. It wasn't particularly large: only a handful of wizards could have stood upright within it. But in that room was a plaque, lacquered to protect it from fire. On it was written \"You have passed my trial. I have underestimated my fellow wizards. Take what is earned - Holly Arnuld\".\n\nOn the walls, around the plaque, was row upon row of wands. Splitbark and maple wands in their hundreds."
+          "description": "The splitbark wand is a power level 5 magic weapon. It can be crafted at a mystic forge using 6 hollow bark, 3 sacred oil, 2 fine thread, and 3 vault shard.\n\n(Journal)\nBrynmoor's School of Magic was little more than scattered rubble. There is very little as flammable as a wizards' school, thick as it is with books, potions and staves.\n\nRescue parties saved who and what they could, but seven casualties were tallied. They were mostly wizards whose luck had run out, who were practicing spells that left them incapacitated. They were in the midst of astral projection or alterations of the mind when the fire swept through.\n\nUnder the rubble, however, the rescue parties found something unusual. There was a room that wasn't on any plans, located beneath Arnuld's Sanctum. It wasn't particularly large: only a handful of wizards could have stood upright within it. But in that room was a plaque, lacquered to protect it from fire. On it was written \"You have passed my trial. I have underestimated my fellow wizards. Take what is earned - Holly Arnuld\".\n\nOn the walls, around the plaque, was row upon row of wands. Splitbark and maple wands in their hundreds."
         },
         "stations": [
           "Mystic Forge"
@@ -4511,7 +4817,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 4,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Fine Thread",
@@ -5302,7 +5608,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 16,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Fine Thread",
@@ -6226,7 +6532,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Maple wand is a power level 6 magic weapon. It can be crafted at a mystic forge using 8 maple logs, 3 mithril bar, 2 glass vessel, and 8 infernal fragment.\n\n(Journal)\nThe Brynmoor School of Magic fell to fire, and it didn't rally in another location. The school, it was said, had been losing money, and the wizards saw the fire as an opportunity to count their insurance money and cut any further losses. The students were left to apprentice elsewhere, if they could find the work, or practice their magic in other, ill-thought-out manners.\n\nUpon the death of a foremost wizard, an old dean of the School of Magic, a chest was wheeled out. Inside were hundreds of sticks, wrapped in cloth. The wizard's family believed them to be incense sticks or diffusers - scented with holly berries, as per a decoration on the stick's base. The family sold them for a single gold piece each. A poster was attached to the front of the chest with the words 'Fire Sale - Incense Sticks' .\n\nIt is hard to describe the carnage that followed. The sticks were not incense but splitbark and maple wands, and those wands were intensely powerful. They were infused not with the smell of holly berries, but with the elements of fire, water, air and earth. When lit, they reacted explosively, and when held, they fired chaotically. Brynmoor was alight that night, and everyone had a different story of what happened to them, from stoves encased in rock to clothes blown clean off by air magic.\n\nMost of the wands were discarded or destroyed. But a few found their way into the hands of commoners - those who were not allowed, or could not afford, to practice magic. Street urchins, scullery maids, chimney sweeps. Each of them had the beginnings of magic in their hands."
+          "description": "The maple wand is a power level 6 magic weapon. It can be crafted at a mystic forge using 8 maple logs, 3 mithril bar, 2 glass vessel, and 8 infernal fragment.\n\n(Journal)\nThe Brynmoor School of Magic fell to fire, and it didn't rally in another location. The school, it was said, had been losing money, and the wizards saw the fire as an opportunity to count their insurance money and cut any further losses. The students were left to apprentice elsewhere, if they could find the work, or practice their magic in other, ill-thought-out manners.\n\nUpon the death of a foremost wizard, an old dean of the School of Magic, a chest was wheeled out. Inside were hundreds of sticks, wrapped in cloth. The wizard's family believed them to be incense sticks or diffusers - scented with holly berries, as per a decoration on the stick's base. The family sold them for a single gold piece each. A poster was attached to the front of the chest with the words 'Fire Sale - Incense Sticks' .\n\nIt is hard to describe the carnage that followed. The sticks were not incense but splitbark and maple wands, and those wands were intensely powerful. They were infused not with the smell of holly berries, but with the elements of fire, water, air and earth. When lit, they reacted explosively, and when held, they fired chaotically. Brynmoor was alight that night, and everyone had a different story of what happened to them, from stoves encased in rock to clothes blown clean off by air magic.\n\nMost of the wands were discarded or destroyed. But a few found their way into the hands of commoners - those who were not allowed, or could not afford, to practice magic. Street urchins, scullery maids, chimney sweeps. Each of them had the beginnings of magic in their hands."
         },
         "stations": [
           "Mystic Forge"
@@ -7526,7 +7832,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The zamorak staff is a power level 6 staff that can be crafted with a mystic forge. This staff and its recipe are unlocked after completing What's Theirs is Mine!, the nodestone quest in Dowdun Reach. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect, Burning Ambition, increases Burning damage caused by fire magic by 33%. At power level 6, that's an increase from 15 to 20 per tick, and at power level 7 an increase from 17 to 23 per tick. Burning damage ticks once every second for 6 seconds. This weapon's special action, Flames of Zamorak, uses 18 stamina and charges up an attack that then slams the staff down to cause a significant area of effect of damage that also instantly causes Burning on enemies. This attack deals 18 base rune damage, or 123 damage (plus Burning) at power level 6 with a rune damage modifier of 6.8 and 150 damage (plus Burning) at power level 7 with a rune damage modifier of 8.3. However, due to the other effect, Elemental Imbalance, this weapon deals only half damage with air magic, water magic, and earth magic.\n\nThis staff is therefore incredibly powerful as long as only fire magic is being used. Even being 0.4 - 0.5 rune damage modifier lower than the staff of light and necromancer's staff, the Burning damage will surpass the rune damage. Not to mention, the special action deals an exceptional amount of damage all around the user, instantly Burning enemies as well, which covers a staff's weakness when multiple enemies get close. However, using any other form of magic is a significant damage loss, and unfortunately a number of enemies are resistant to fire and Burning (like the knights and mages of Dowdun Reach) or completely immune (like the KotHaar). Assuming one can manage the weight and inventory slot, taking this staff for fire magic and another for the others is a viable strategy. Also, although the fire cape doesn't have great synergy (since it requires blocking or taking damage to cause Burning and only melee kills on Burning targets restore stamina), the zamorak cape on the other hand will cause Afterimage to explode, for those mages with a penchant for explosives.\n\n(Journal)\nThere are myths and anecdotes about Zamorak appearing to the inhabitants of Dowdun Reach. Few truly believe them. Zamorak is not one for hiding his presence: he's more theatrical than that.\n\nIt may be hard to believe, but some have tried to 'summon' Zamorak to Dowdun Reach. Call it the hubris of a demon summoner: a student feels they have mastered the art of summoning demons, so believes the next rung on the ladder is god. Never mind that Zamorak has no ounce of demon within him.\n\nZamorak can be accused of many things, but he does have a sense of humour. These attempts have been greeted with a gift. He has been known to kick a bloodveld through the portal, or another creature he has to hand. It gives the demon summoner a little spot-test."
+          "description": "The Zamorak staff is a power level 6 staff that can be crafted with a mystic forge. This staff and its recipe are unlocked after completing What's Theirs is Mine!, the nodestone quest in Dowdun Reach. It can be ascended at the mystic forge using ascension cores.\n\nIts special effect, Burning Ambition, increases Burning damage caused by fire magic by 33%. At power level 6, that's an increase from 15 to 20 per tick, and at power level 7 an increase from 17 to 23 per tick. Burning damage ticks once every second for 6 seconds. This weapon's special action, Flames of Zamorak, uses 33 Energy and charges up an attack that then slams the staff down to cause a significant area of effect of damage that also instantly causes Burning on enemies. This attack deals 18 base rune damage, or 123 damage (plus Burning) at power level 6 with a rune damage modifier of 6.8 and 150 damage (plus Burning) at power level 7 with a rune damage modifier of 8.3. However, due to the other effect, Elemental Imbalance, this weapon deals only half damage1 with air magic, water magic, and earth magic.\n\n1As of the v1.1 Luminance Update, Air, Water, and Earth attacks made with the Zamorak Staff cause appropriate on-hit stagger to enemies, but do not deal any damage to them.\n\nThis staff is therefore incredibly powerful as long as only fire magic is being used. Even being 0.4 - 0.5 rune damage modifier lower than the staff of light and necromancer's staff, the Burning damage will surpass the rune damage. Not to mention, the special action deals an exceptional amount of damage all around the user, instantly Burning enemies as well, which covers a staff's weakness when multiple enemies get close. However, using any other form of magic is a significant damage loss, and unfortunately a number of enemies are resistant to fire and Burning (like the knights and mages of Dowdun Reach) or completely immune (like the KotHaar). Assuming one can manage the weight and inventory slot, taking this staff for fire magic and another for the others is a viable strategy. Also, although the fire cape doesn't have great synergy (since it requires blocking or taking damage to cause Burning and only melee kills on Burning targets restore stamina), the Zamorak cape on the other hand will cause Afterimage to explode, for those mages with a penchant for explosives.\n\n(Journal)\nThere are myths and anecdotes about Zamorak appearing to the inhabitants of Dowdun Reach. Few truly believe them. Zamorak is not one for hiding his presence: he's more theatrical than that.\n\nIt may be hard to believe, but some have tried to 'summon' Zamorak to Dowdun Reach. Call it the hubris of a demon summoner: a student feels they have mastered the art of summoning demons, so believes the next rung on the ladder is god. Never mind that Zamorak has no ounce of demon within him.\n\nZamorak can be accused of many things, but he does have a sense of humour. These attempts have been greeted with a gift. He has been known to kick a bloodveld through the portal, or another creature he has to hand. It gives the demon summoner a little spot-test."
         },
         "stations": [
           "Mystic Forge"
@@ -8693,7 +8999,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Master wand is a power level 7 magic weapon. It can be crafted at a mystic forge using 8 yew logs, 3 refined obsidian, 2 infinity cloth, 2 dragonstone, and 2 gypsum wax.\n\n(Journal)\nHolly Arnuld was buried with a Master Wand on her chest and her hand clasping it. Her last wishes, found in her desk, made it clear that the wand was to be placed as close to her heart as possible. A few other preparations were to be made, like the timing of the funeral, and her closest companions made them.\n\nAs Holly was lowered into the ground at her funeral, her friends, fellow teachers and class raised their wands to the sky. It was respectful and somber, as was Brynmoor tradition.\n\nJust as the congregation was looking to disperse, the coffin shook, and the seams around the lid brightened. The coffin blew open and a flurry of fire spells exploded from the Master Wand. A nearby tree was set alight. Students had to use their jackets to stamp out fires on the lawn. Everyone claimed to hear cackling from the coffin, yet - when a brave teacher stooped over to have a look - Holly was still in repose, blackened a little with soot.\n\nIt turned out that Holly was buried with a magical mechanism on her chest, timed to trigger at the end of the funeral. The cackling was the whirring and sputtering of the mechanism. The machine acted as a catalyst for the wand, and - well - you know the rest."
+          "description": "The master wand is a power level 7 magic weapon. It can be crafted at a mystic forge using 8 yew logs, 3 refined obsidian, 2 infinity cloth, 2 dragonstone, and 2 gypsum wax.\n\n(Journal)\nHolly Arnuld was buried with a Master Wand on her chest and her hand clasping it. Her last wishes, found in her desk, made it clear that the wand was to be placed as close to her heart as possible. A few other preparations were to be made, like the timing of the funeral, and her closest companions made them.\n\nAs Holly was lowered into the ground at her funeral, her friends, fellow teachers and class raised their wands to the sky. It was respectful and somber, as was Brynmoor tradition.\n\nJust as the congregation was looking to disperse, the coffin shook, and the seams around the lid brightened. The coffin blew open and a flurry of fire spells exploded from the Master Wand. A nearby tree was set alight. Students had to use their jackets to stamp out fires on the lawn. Everyone claimed to hear cackling from the coffin, yet - when a brave teacher stooped over to have a look - Holly was still in repose, blackened a little with soot.\n\nIt turned out that Holly was buried with a magical mechanism on her chest, timed to trigger at the end of the funeral. The cackling was the whirring and sputtering of the mechanism. The machine acted as a catalyst for the wand, and - well - you know the rest."
         },
         "stations": [
           "Mystic Forge"
@@ -9350,7 +9656,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Ancestral Staff is a Power level 8 magic weapon. it can be crafted at a Mystic Forge using 12 Magic Logs, 6 Harmonised Compound, 2 Vis Cloth, 3 Dragonstone, and 2 Draconic Vis Wax\n\n(Journal)\nAvisk weighed the staff in his hands. The Kobalios he had killed lay on the ground beside him, deflating into a pool of anima. Like a waterskin purged of its contents, he thought.\n\nThe Kobalio's staff fascinated him greatly. He knew that he was standing here, holding it, in this chamber of the Wellspring. But he couldn't shake the sensation that he was somewhere else, too. There was two of him, somehow; one here, and one not here.\n\nAvisk knew of a sensation called 'phantom limbs', where one could lose a limb, from an accident, perhaps, but still feel that the limb was present. It was an adequate description for what he was feeling now: except, he felt like his body was elsewhere, and he was its phantom mind.\n\nAvisk dropped the staff and the sensation dropped with it. A grin spread across Avisk's face. Oh yes, this was a discovery that deserved some investigation."
+          "description": "The ancestral staff is a power level 8 magic weapon. it can be crafted at a mystic forge using 12 magic logs, 6 harmonised compound, 2 vis cloth, 3 dragonstone, and 2 draconic vis wax\n\n(Journal)\nAvisk weighed the staff in his hands. The Kobalios he had killed lay on the ground beside him, deflating into a pool of anima. Like a waterskin purged of its contents, he thought.\n\nThe Kobalio's staff fascinated him greatly. He knew that he was standing here, holding it, in this chamber of the Wellspring. But he couldn't shake the sensation that he was somewhere else, too. There was two of him, somehow; one here, and one not here.\n\nAvisk knew of a sensation called 'phantom limbs', where one could lose a limb, from an accident, perhaps, but still feel that the limb was present. It was an adequate description for what he was feeling now: except, he felt like his body was elsewhere, and he was its phantom mind.\n\nAvisk dropped the staff and the sensation dropped with it. A grin spread across Avisk's face. Oh yes, this was a discovery that deserved some investigation."
         },
         "stations": [
           "Mystic Forge"
@@ -9453,7 +9759,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Ancestral wand is a power level 8 magic weapon. It can be crafted at a mystic forge using 8 magic logs, 5 harmonised compound, 2 vis cloth, 2 dragonstone, and 2 draconic vis wax.\n\n(Journal)\nHolly Arnuld , the famed 'wand wizard', only had one blood relative, yet she found out about this relative's existence entirely by accident.\n\nFrustrated at final-year students stealing her wands, Holly determined to discover a failsafe. She would create a spell that would respect the Bond of Blood: a spell that could be applied to her favourite wands to ensure only she used them. If someone without her blood tried to hold her Ancestral Wand, for example, then they would feel a burning pain.\n\nThe magic worked, but not quite as intended. 'Perfection is the enemy', as she would say. Her Ancestral Wand was bound to Arnuld blood, but it had not chosen Holly as the one who should wield it. There was another Arnuld out there, in the wilds, and the Ancestral Wand stubbornly decided that it belonged to THEM.\n\nHolly hated that the next step was borrowed from a child's fairy tale, but there was no other choice. She invited people to come up and try to hold the wand. If they could do so without feeling pain, then she would recognise them as a relative and bequeath half of her estate. Hundreds of townsfolk tried, until a young orphan held the wand with no after-effect. Holly took her under her wing. The Ancestral Wand had a new owner.\n\nHolly Arnuld tinkered with the Bond of Blood spell over the years, creating a variant that would eventually be used in her memorial chamber: Arnuld's Sanctum."
+          "description": "The ancestral wand is a power level 8 magic weapon. It can be crafted at a mystic forge using 8 magic logs, 5 harmonised compound, 2 vis cloth, 2 dragonstone, and 2 draconic vis wax.\n\n(Journal)\nHolly Arnuld , the famed 'wand wizard', only had one blood relative, yet she found out about this relative's existence entirely by accident.\n\nFrustrated at final-year students stealing her wands, Holly determined to discover a failsafe. She would create a spell that would respect the Bond of Blood: a spell that could be applied to her favourite wands to ensure only she used them. If someone without her blood tried to hold her Ancestral Wand, for example, then they would feel a burning pain.\n\nThe magic worked, but not quite as intended. 'Perfection is the enemy', as she would say. Her Ancestral Wand was bound to Arnuld blood, but it had not chosen Holly as the one who should wield it. There was another Arnuld out there, in the wilds, and the Ancestral Wand stubbornly decided that it belonged to THEM.\n\nHolly hated that the next step was borrowed from a child's fairy tale, but there was no other choice. She invited people to come up and try to hold the wand. If they could do so without feeling pain, then she would recognise them as a relative and bequeath half of her estate. Hundreds of townsfolk tried, until a young orphan held the wand with no after-effect. Holly took her under her wing. The Ancestral Wand had a new owner.\n\nHolly Arnuld tinkered with the Bond of Blood spell over the years, creating a variant that would eventually be used in her memorial chamber: Arnuld's Sanctum."
         },
         "stations": [
           "Mystic Forge"
@@ -9866,7 +10172,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Magic Longbow is a power level 8 longbow.\n\n(Journal)\nThe garou spoke in hushed tones about a hunter in the eastern reaches of the Fractured Plains. They knew well enough not to approach her: she would keep to hunting game, unless the garou posed a threat. If a young garou was unwise enough to rush her, she would punch an arrow through their throat.\n\nThe hunter wouldn't hide herself particularly. While she was hooded, her weapon of choice was a magic longbow, and it would surge with energy like a lightning bolt in the Highlands. The hunter knew that she could not be touched; that the garou could watch her all they wanted.\n\nAll the garou could do was share stories about her. Trackers said that she moved without leaving a trail - something that meant she was neither human or goblin. Others claimed that they heard soft music in her territory and promptly forgot why they were there. One garou even claimed to see a shadow of the hunter - a version completely in black."
+          "description": "A magic longbow is a power level 8 longbow.\n\n(Journal)\nThe garou spoke in hushed tones about a hunter in the eastern reaches of the Fractured Plains. They knew well enough not to approach her: she would keep to hunting game, unless the garou posed a threat. If a young garou was unwise enough to rush her, she would punch an arrow through their throat.\n\nThe hunter wouldn't hide herself particularly. While she was hooded, her weapon of choice was a magic longbow, and it would surge with energy like a lightning bolt in the Highlands. The hunter knew that she could not be touched; that the garou could watch her all they wanted.\n\nAll the garou could do was share stories about her. Trackers said that she moved without leaving a trail - something that meant she was neither human or goblin. Others claimed that they heard soft music in her territory and promptly forgot why they were there. One garou even claimed to see a shadow of the hunter - a version completely in black."
         },
         "stations": [
           "Fletching Bench"
@@ -9973,7 +10279,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Magic Shortbow is a power level 8 ranged weapon that requires a Fletching Bench to craft. To unlock the recipe, players need to have craft a Rune Bar.\n\n(Journal)\nA warning for a very particularly kind of ranger: magic wood has a tendency to twinkle. Now, if you're the creed to hide in the shadows, then you might want to reconsider the magic shortbow. It is phenomenally accurate and a delight to use, but it doesn't half draw attention.\n\nOf course, you can embrace the problem. I remembers stories about The Glittering Assassin in Varrock. The last thing you would see before dying is something fabulous in your peripheral vision."
+          "description": "A magic shortbow is a power level 8 ranged weapon that requires a fletching bench to craft. To unlock the recipe, players need to have craft a rune bar.\n\n(Journal)\nA warning for a very particularly kind of ranger: magic wood has a tendency to twinkle. Now, if you're the creed to hide in the shadows, then you might want to reconsider the magic shortbow. It is phenomenally accurate and a delight to use, but it doesn't half draw attention.\n\nOf course, you can embrace the problem. I remembers stories about The Glittering Assassin in Varrock. The last thing you would see before dying is something fabulous in your peripheral vision."
         },
         "stations": [
           "Fletching Bench"
@@ -10268,7 +10574,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Rune Dagger is a power level 8 one-handed melee weapon that can be crafted on the Blacksmith's Bench after crafting a Rune Bar.\n\n(Journal)\nKuldra's generals were prone to a spot of gallows humour. In the evenings, over a drink or two, they would argue about Kuldra's heads and which of them they would prefer to be killed by. Their tone would only be half-joking. They had all been in the presence of Kuldra when she was displeased, and saw the looks of those who had displeased her. They knew (from the expressions of the damned) which head caused the slowest, most painful death.\n\nThe poison head was the one they wished to avoid. They carried a rune dagger in their boots, in the event that they fell foul of it. It was better to die by one's own hand than perish by Kuldra's poison."
+          "description": "The rune dagger is a power level 8 one-handed melee weapon that can be crafted on the blacksmith's bench after crafting a rune bar.\n\n(Journal)\nKuldra's generals were prone to a spot of gallows humour. In the evenings, over a drink or two, they would argue about Kuldra's heads and which of them they would prefer to be killed by. Their tone would only be half-joking. They had all been in the presence of Kuldra when she was displeased, and saw the looks of those who had displeased her. They knew (from the expressions of the damned) which head caused the slowest, most painful death.\n\nThe poison head was the one they wished to avoid. They carried a rune dagger in their boots, in the event that they fell foul of it. It was better to die by one's own hand than perish by Kuldra's poison."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -10598,7 +10904,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Rune Mace is a power level 8 one-handed melee weapon that can be crafted on the Blacksmith's Bench after crafting a Rune Bar.\n\n(Journal)\nIt's not hard to see why a place in Kuldra's army was tempting for a goblin. Back in Brynmoor or Ghornfell, the diet was dirty water and rats. Your armour would be stolen from the weakest goblin you could find, and your weapon was likely to be a femur bone (with any luck, not your own) or a bronze sword that was more rust than bronze.\n\nIn Kuldra's army, it was entirely possible to be promoted to wield rune armour or weapons (Kuldra was at least wise enough to know that goblins shouldn't be given sharp weapons, so most of the time they would wield a mace). Goblins became, well, liabilities. They were used to whacking each other and doing barely any damage at all. It was culturally engrained to boff each other on the head as a kind of wake up call. But a rune mace would make that wake up call rather messy, and a playful thwack would lead to arms flying off."
+          "description": "The rune mace is a power level 8 one-handed melee weapon that can be crafted on the blacksmith's bench after crafting a rune bar.\n\n(Journal)\nIt's not hard to see why a place in Kuldra's army was tempting for a goblin. Back in Brynmoor or Ghornfell, the diet was dirty water and rats. Your armour would be stolen from the weakest goblin you could find, and your weapon was likely to be a femur bone (with any luck, not your own) or a bronze sword that was more rust than bronze.\n\nIn Kuldra's army, it was entirely possible to be promoted to wield rune armour or weapons (Kuldra was at least wise enough to know that goblins shouldn't be given sharp weapons, so most of the time they would wield a mace). Goblins became, well, liabilities. They were used to whacking each other and doing barely any damage at all. It was culturally engrained to boff each other on the head as a kind of wake up call. But a rune mace would make that wake up call rather messy, and a playful thwack would lead to arms flying off."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -10818,7 +11124,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The rune sword is a power level 8 one-handed melee weapon that can be crafted on the Blacksmith's Bench after crafting a rune bar.\n\n(Journal)\nRunite is not readily available to everyone in Kuldra's army. Kuldra preferred that it - alongside magic wood - was reserved to the upper reaches of her army.\n\nIt is easy to look at her chaos of heads and think that she somehow represents disorder, but Kuldra instilled hierarchy in her troops. You needed to earn your place at the top of her troops, and she was consistent in what earned that place. You had to be inconspicuous enough to never draw her attention, and you needed to avoid anyone who might draw that attention. Suffer fools, and you suffer with them. Stand within metres of them, and you suffer even more dearly."
+          "description": "The rune sword is a power level 8 one-handed melee weapon that can be crafted on the blacksmith's bench after crafting a rune bar.\n\n(Journal)\nRunite is not readily available to everyone in Kuldra's army. Kuldra preferred that it - alongside magic wood - was reserved to the upper reaches of her army.\n\nIt is easy to look at her chaos of heads and think that she somehow represents disorder, but Kuldra instilled hierarchy in her troops. You needed to earn your place at the top of her troops, and she was consistent in what earned that place. You had to be inconspicuous enough to never draw her attention, and you needed to avoid anyone who might draw that attention. Suffer fools, and you suffer with them. Stand within metres of them, and you suffer even more dearly."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -11398,7 +11704,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 small animal fang"
+              "value": "1 small bone"
             },
             {
               "label": "Weight",
@@ -11424,14 +11730,14 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 4,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 4,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Coarse Thread",
@@ -11666,9 +11972,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Antler.png?563c3"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 2,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 }
               ],
               "output": {
@@ -11683,7 +11989,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The chieftain's blade is a power level 3 one-handed weapon, created by combining 10 bronze bars, 2 antlers, and 2 animal bones at a blacksmith's bench. The recipe is learned by consuming the vestige a corroded serrated blade, found in a chest atop the same plateau where you start the Heartstrings quest. It can be ascended at the mystic forge using ascension cores.\n\nIt has even lower damage ranges than the wooden training sword, making it the least valuable weapon to ascend.\n\n(Journal)\nMouldfinger never wanted to be chief, unlike the other goblins she aspired to be just a background character - happy and forgotten while she worked on her own things. She enjoyed working with wood, bone, and on those special occasions, metal.\n\nShe crafted a sword, a simple blade that was sturdy and strong, and the goblins went wild because of it. Seeing its sharpness, they became convinced it was magical or imbued with the power of their draconic overlord. it wasn't, it was just very well made.\n\nShe was made chieftain after the others challenged her, and her sharpened blade cut easily through their defenses. A fate she had never wanted, and a fate she would never escape."
+          "description": "The chieftain's blade is a power level 3 one-handed weapon, created by combining 10 bronze bars, 2 antlers, and 2 bones at a blacksmith's bench. The recipe is learned by consuming the vestige a corroded serrated blade, found in a chest atop the same plateau where you start the Heartstrings quest. It can be ascended at the mystic forge using ascension cores.\n\nIt has even lower damage ranges than the wooden training sword, making it the least valuable weapon to ascend.\n\n(Journal)\nMouldfinger never wanted to be chief, unlike the other goblins she aspired to be just a background character - happy and forgotten while she worked on her own things. She enjoyed working with wood, bone, and on those special occasions, metal.\n\nShe crafted a sword, a simple blade that was sturdy and strong, and the goblins went wild because of it. Seeing its sharpness, they became convinced it was magical or imbued with the power of their draconic overlord. it wasn't, it was just very well made.\n\nShe was made chieftain after the others challenged her, and her sharpened blade cut easily through their defenses. A fate she had never wanted, and a fate she would never escape."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -11813,6 +12119,1003 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Disgleiried Crossbow",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Bolt"
+            },
+            {
+              "label": "Attack style",
+              "value": "Crossbow"
+            },
+            {
+              "label": "Base damage",
+              "value": "37"
+            },
+            {
+              "label": "Reload speed",
+              "value": "2.0 seconds"
+            },
+            {
+              "label": "Special action",
+              "value": "Heavy bolt ( 50)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "10.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant crossbow, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Fletching Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Swamp Thread",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Swamp_Thread.png?d4d9c"
+                },
+                {
+                  "name": "Disgleiried Crossbow Limbs",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow_Limbs.png?7088b"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Crossbow",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "An Disgleiried crossbow is a power level 4 crossbow that can shoot blurite, iron, and bronze bolts. It is crafted at a fletching bench after unlocking the Shimmering Sawdust vestige.\n\n(Journal)\nThe elf leader armed herself with a crossbow, and pulled her hood tight over her head. She wished to look like one of her scouts, returning from patrol. She muddied her boots and picked at the hems to make them look worn.\n\nStepping up to the statue, she sang the song that she had been given. She hated to sing - it was a past-time that she had abandoned long ago - but today it was necessary. She made sure to keep as close to the required melody as possible.\n\nAs she sang, her eyes closed. And as she opened them, she found herself somewhere new. In many ways it reminded her of home, of Tirannwn, but she knew it was not. It had been so, so long since she had returned home, such that tears hit with her great force. She couldn't hold them back: she dropped to her knees and convulsed, racked with sobs."
+        },
+        "stations": [
+          "Fletching Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Dagger",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Stab"
+            },
+            {
+              "label": "Attack style",
+              "value": "Dagger"
+            },
+            {
+              "label": "Base damage",
+              "value": "29 - 74"
+            },
+            {
+              "label": "Attack combo",
+              "value": "7"
+            },
+            {
+              "label": "Block",
+              "value": "46"
+            },
+            {
+              "label": "Special action",
+              "value": "Lacerate ( 25)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "5 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A. elegant dagger, in the style of Disgleiried elves"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Wool Thread",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wool_Thread.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Dagger",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Disgleiried dagger is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Notches From A Killer's Hilt vestige.\n\n(Journal)\nThe elven leader sat with the leader of the fairies. Though they had just met, they found conversation easy and sincere. The fairy leader was named Princess Obia, and she had met elves before. The elf leader could scarcely believe it, but she hid her surprise: how was it possible that elves had arrived before them?\n\nThe elves that came before them were dark and cruel, she was told. They killed in the shadows and made raids on the fairies' storehouses. They weren't numerous, but they were coordinated: they made attacks at the same hour, but miles distant from each other.\n\nAs the elf leader listened to stories of warbands and thieves, she absently carved into an alien-looking fruit with her dagger. Princess Obia stopped talking and took the dagger in her hands. She smiled and said: \"keep your maces\", before slipping the dagger into a hidden pocket of her dress. It seemed that an alternative gift had been chosen."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Greataxe",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Slash"
+            },
+            {
+              "label": "Attack style",
+              "value": "Greataxe"
+            },
+            {
+              "label": "Base damage",
+              "value": "82 - 144"
+            },
+            {
+              "label": "Attack combo",
+              "value": "4"
+            },
+            {
+              "label": "Block",
+              "value": "46"
+            },
+            {
+              "label": "Special action",
+              "value": "Decimate ( 50)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "25.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant greataxe, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 10
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Greataxe",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Barest Whisper Of A Pommel vestige.\n\n(Journal)\nIt took two weeks for the elves to find and capture one of the so-called 'dark elves'. The elf leader waited for the prisoner to be brought in, and she seated herself on an executioner's block, head rested on the hilt of a greataxe. The message was clear, she hoped.\n\nThe bag was lifted from the prisoner's head and a flash of surprise passed over the dark elf's pale expression. The elf leader noted it, even though it was quickly replaced by a sneer.\n\nWhile the prisoner showed a glimpse of surprise, the elf leader momentarily showed one of disgust. The prisoner's form was not one that she recognised. The prisoner was undoubtedly elven, but it was like a sculptor had smudged their physiology into slightly different shapes. They were an abomination in elven form."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Greatsword",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Slash"
+            },
+            {
+              "label": "Attack style",
+              "value": "Greatsword"
+            },
+            {
+              "label": "Base damage",
+              "value": "62 - 107"
+            },
+            {
+              "label": "Attack combo",
+              "value": "4"
+            },
+            {
+              "label": "Block",
+              "value": "46"
+            },
+            {
+              "label": "Special action",
+              "value": "Whirlwind Slash ( 33)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "25.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant greatsword, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 10,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Hard Leather",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Wool Thread",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wool_Thread.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Greatsword",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the A Sense Of Weight vestige.\n\n(Journal)\nIt had been two years. No elf from the Nos Clan - for they had learned their true name now, not the misnomer of 'dark elf' - had been seen in that time. The assumption was that they had left Illumina and likely the entirety of Ashenfall. It was either that or her elves had failed to find traces in all of that time. She dared not consider THAT possibility.\n\nRidding Illumina of the Nos Clan was a pivotal element of the truce between elf and fairy. It was welcome equity, as the elf leader needed to broach something with Princess Obia. The elves needed to break one of the clauses of the truce. They needed more land, as more elves were arriving from the mainland.\n\nThe elf leader grabbed her greatsword for the discussion, just in case."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Longbow",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Ranged"
+            },
+            {
+              "label": "Attack style",
+              "value": "Longbow"
+            },
+            {
+              "label": "Base damage",
+              "value": "49"
+            },
+            {
+              "label": "Special action",
+              "value": "Power shot ( 50)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "15.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant longbow, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Fletching Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 40
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Wool Thread",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wool_Thread.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Longbow",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc"
+              },
+              "unlock": "A String of Sinew"
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Disgleiried longbow is a power level 4 longbow that can be crafted at a fletching bench after unlocking The Sight Of A Hawk vestige.\n\n(Journal)\nThe elf leader awoke to find the outpost surrounded by fairies. It was Princess Obia and all of her guards. More than that: it was her full entourage. The elf leader recognised the princess's chefs, skullery maids, hairdressers.\n\nHer elves looked to her with confusion. They held their longbows low, but didn't know whether to raise them. She could see the hands of the younger elves hovering over weapon hilts, then dropping to their side, in a state of bewildered alertness.\n\nThe elf leader smiled to them, and gestured for them to calm. She opened the outpost gates and moved towards Princess Obia. The fairies did not flinch; they were unconcerned with the approach. The elf leader allowed herself some relief: the fairies were more sullen than angry.\n\nPrincess Obia was lacking the energy that made her such a joy to be around. She explained why: the fairies had received the call from their queen. They were to leave Illumina, as well as the homes that they had built over thousands of years. They were to make the pilgrimage to a new land, where they were to protect a great treasure. Princess Obia was unclear on that last part, and the elf leader knew that it was useless to press.\n\nPrincess Obia and the elf leader shared an embrace. Obia said that she was taking the name of Illumina with her. She wondered whether the elf leader knew what they would call the region instead. The elf leader thought for a moment, and smiled. It would be the direct translation of Illumina into elvish. Their home would be re-named Disgleiried."
+        },
+        "stations": [
+          "Fletching Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Mace",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Crush"
+            },
+            {
+              "label": "Attack style",
+              "value": "Mace"
+            },
+            {
+              "label": "Base damage",
+              "value": "56 - 99"
+            },
+            {
+              "label": "Attack combo",
+              "value": "5"
+            },
+            {
+              "label": "Block",
+              "value": "33"
+            },
+            {
+              "label": "Special action",
+              "value": "Block Breaker ( 33)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "15.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant mace, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 8,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 8,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Mace",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3"
+              },
+              "unlock": "Remnants of a Shattered Skull"
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried mace is a power level 4 one-handed weapon that can be crafted using a blacksmith's bench after unlocking A Dappling Of Garou Blood vestige.\n\n(Journal)\nThe leader of the elves requested that a gift was to be prepared. Her people were to bring a chest full of weapons to the forces on the shore, to show that the elves wished the opposing faction no harm - but that the elves could equally defend themselves if the moment demanded. Maces were chosen, as they were a pure expression of strength, as well as showcasing elven smithing work.\n\nThe chest of maces was lowered into a boat, and the elven leader - alongside two of her closest guards - accompanied it. They rowed to the shore with the gift, torches lit in the darkness.\n\nAs the elven leader came to the shore, she realised her mistake. They had brought a gift of weighty, hulking maces to an aggressive force of fairies.\n\nAs the chest was opened, the fairies took one look at its contents and they fell about laughing."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Scimitar",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Slash"
+            },
+            {
+              "label": "Attack style",
+              "value": "Scimitar"
+            },
+            {
+              "label": "Base damage",
+              "value": "51 - 107"
+            },
+            {
+              "label": "Attack combo",
+              "value": "5"
+            },
+            {
+              "label": "Block",
+              "value": "52"
+            },
+            {
+              "label": "Special action",
+              "value": "Leaping Slash ( 25)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "15.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant scimitar, in the style of Disgleiried elves"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Padded Cloth",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Scimitar",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2"
+              },
+              "unlock": "Serrated Claw"
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried scimitar is a power level 4 scimitar, crafted at a blacksmith's bench, after unlocking A Flash Of Brilliance vestige.\n\n(Journal)\nThe truce between elves and fairies was etched in wood and then doused in sap, as was the fairy custom. It was deemed a fair deal: the elves were given land to build an outpost in the north of Illumina, in exchange for a myriad of promises. The elves were to investigate the 'dark elves' that preceded them, and protect the fairies from them if necessary. There was to be no increase in elf numbers beyond those that had already arrived. And the elves were to abide by the same laws of Illumina as the fairies.\n\nThe elf leader took the first task very seriously indeed. As she signed, her mind was on the dark elves. She wished to excuse herself from the ceremony as soon as possible, so that she could brief her taskforce, clad in sentry armour and wielding scimitars, and confirm their mission. They were to find one of these elves and bring them back to her as soon as possible."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Sword",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Slash"
+            },
+            {
+              "label": "Attack style",
+              "value": "Sword"
+            },
+            {
+              "label": "Base damage",
+              "value": "48 - 82"
+            },
+            {
+              "label": "Attack combo",
+              "value": "5"
+            },
+            {
+              "label": "Block",
+              "value": "33"
+            },
+            {
+              "label": "Special action",
+              "value": "Barge ( 25)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "10.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant sword, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Crafting Table",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 10,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Hard Leather",
+                  "qty": 5,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Sword",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd"
+              },
+              "unlock": "An Educational Blade"
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Disgleiried sword is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Tumbles Down Sword Hilt vestige.\n\n(Journal)\nThe elves that made landfall in Illumina didn't receive the welcome that they expected. As their ships moved into the bay, they were pelted with rocks and buffeted by illusion magic. All sorts of hallucinations appeared on their decks, designed to intimidate and bewilder them. The elves even felt the water's waves become more boisterous, as if their opponents had control over the tides themselves.\n\nThe elves unsheathed their swords and prepared for battle. But their leader understood the situation in ways that the other elves did not. They were not being attacked, they were being turned away. They weren't facing someone who was angry, they were facing someone scared. She told them to stand down and make a show of lowering their swords."
+        },
+        "stations": [
+          "Crafting Table"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Warhammer",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171",
+        "tier": "",
+        "tierRank": null,
+        "chest": "weapons",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Weapon"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Damage type",
+              "value": "Slash"
+            },
+            {
+              "label": "Attack style",
+              "value": "Warhammer"
+            },
+            {
+              "label": "Base damage",
+              "value": "76 - 119"
+            },
+            {
+              "label": "Attack combo",
+              "value": "4"
+            },
+            {
+              "label": "Block",
+              "value": "46"
+            },
+            {
+              "label": "Special action",
+              "value": "Quake ( 50)"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "25.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant warhammer, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 10
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Warhammer",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried warhammer is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Not Quite A Warhammer vestige.\n\n(Journal)\nThe elf leader returned to her people with a rotten log, festooned with mushrooms. It was not the result she wanted from Princess Obia. But it was something that she had promised to explore.\n\nHer chef carved off the mushrooms and crushed them in a pestle and mortar, as per the Princess's instructions. It was summarily mixed with ranarr paste. The elf leader then called on her trusted smith and craftswoman, Saer. She was commissioned - with much convincing, it should be added, since Saer didn't want such an overly prestigious job - to create a statue of the elf leader's likeness, to be placed in the centre of the Outpost. Saer got to work immediately, using her trademark warhammer to form the statue's shape.\n\nThe elf leader didn't like the request much, either - to others, it might seem like a request borne of vanity, but she knew that it was a request borne of subterfuge. The statue was to hide something.\n\nSaer was then instructed to paint the statue in the mushroom paste. After this last touch, the elf leader was called, and no other elf was to be summoned. Saer would depart the outpost, and the elf leader would complete the last requirement on Princess Obia's checklist."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Dorgeshuun Crossbow",
         "img": "https://dragonwilds.runescape.wiki/images/Dorgeshuun_Crossbow.png?aaf68",
         "tier": "",
@@ -11921,7 +13224,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\n\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build Bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\n\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.\n\n(Journal)\nThe cave goblins are a practical sort, using materials more readily available underground than any that might require potential damage to their subterranean dwellings, such as mining. This crossbow is made from bones, traditionally of creatures found beneath the surface.\n\nZanik once used this crossbow to defeat a deadly spectre in the underworld. A being infused with some dread malign power, that threatened the denizens of Um. Normal weapons had no effect on the creature, yet for some reason the bone bolts fired by this crossbow were enough to unravel its material form, banishing it back to the darkness."
+          "description": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench using bone crossbow limbs. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\n\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build Bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\n\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.\n\n(Journal)\nThe cave goblins are a practical sort, using materials more readily available underground than any that might require potential damage to their subterranean dwellings, such as mining. This crossbow is made from bones, traditionally of creatures found beneath the surface.\n\nZanik once used this crossbow to defeat a deadly spectre in the underworld. A being infused with some dread malign power, that threatened the denizens of Um. Normal weapons had no effect on the creature, yet for some reason the bone bolts fired by this crossbow were enough to unravel its material form, banishing it back to the darkness."
         },
         "stations": [
           "Fletching Bench"
@@ -12108,12 +13411,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "3/29"
+              "rarity": "1/19.67"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "The Dragon crossbow is a power level 9 ranged weapon that can be received after completing the Scorned Wilderness raid and opening the Queenslayer's Reward Pack. Unlike many other weapons in the game, this crossbow is both uncraftable and has a passive full durability.\n\n(Journal)\nBrakka presented the cache of weapons to the other dragonkin. For himself he chose the kiteshield: he didn't care much for combat, and he felt a strange kinship with its resilience.\n\nAvisk chose a scimitar with a growl. He turned the metal in his hands and licked it. Brakka knew Avisk well enough that Avisk would be more interested in the material and its properties for his studies. Avisk chose the scimitar simply because it contained the greatest weight of the metal.\n\nRasthin was next and chose a crossbow and some bolts. She walked immediately to her workbench and began exposing the metal to the elements. She lit a bolt on fire and seemed satisfied that the fire failed to extinguish.\n\nLacrussa took a kiteshield. She tossed it to the corner, disinterested with these trinkets.\n\nBrakka didn't know what to expect from Viika. He wondered whether they would turn down the gift, perhaps, or pick a kiteshield - something of a more pacifist bent.\n\nViika picked the dragon crossbow. \"I know someone who will have need of this,\" they said."
+          "description": "The dragon crossbow is a power level 9 ranged weapon that can be received after completing the Scorned Wilderness raid and opening the Queenslayer's reward pack. Unlike many other weapons in the game, this crossbow is both uncraftable and has a passive full durability.\n\n(Journal)\nBrakka presented the cache of weapons to the other dragonkin. For himself he chose the kiteshield: he didn't care much for combat, and he felt a strange kinship with its resilience.\n\nAvisk chose a scimitar with a growl. He turned the metal in his hands and licked it. Brakka knew Avisk well enough that Avisk would be more interested in the material and its properties for his studies. Avisk chose the scimitar simply because it contained the greatest weight of the metal.\n\nRasthin was next and chose a crossbow and some bolts. She walked immediately to her workbench and began exposing the metal to the elements. She lit a bolt on fire and seemed satisfied that the fire failed to extinguish.\n\nLacrussa took a kiteshield. She tossed it to the corner, disinterested with these trinkets.\n\nBrakka didn't know what to expect from Viika. He wondered whether they would turn down the gift, perhaps, or pick a kiteshield - something of a more pacifist bent.\n\nViika picked the dragon crossbow. \"I know someone who will have need of this,\" they said."
         },
         "step": 7,
         "band": 0,
@@ -12187,7 +13490,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "3/29"
+              "rarity": "1/19.67"
             }
           ],
           "shops": [],
@@ -12253,7 +13556,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "2 animal bones"
+              "value": "2 bones"
             },
             {
               "label": "Weight",
@@ -12279,9 +13582,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 10,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Ash Logs",
@@ -12521,9 +13824,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Antler.png?563c3"
                 },
                 {
-                  "name": "Animal Bone",
-                  "qty": 2,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "name": "Bones",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 }
               ],
               "output": {
@@ -12549,7 +13852,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Hunter Stagbow",
-        "img": "https://dragonwilds.runescape.wiki/images/Hunter_Stagbow_%28Journal%29.png?83c2f",
+        "img": "https://dragonwilds.runescape.wiki/images/Hunter_Stagbow.png?64f4d",
         "tier": "",
         "tierRank": null,
         "chest": "weapons",
@@ -12582,7 +13885,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Special action",
-              "value": "Power shot"
+              "value": "Power shot ( 50)"
             },
             {
               "label": "Special effect",
@@ -12844,12 +14147,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "3/29"
+              "rarity": "1/19.67"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "Kuldra's Wrath is a power level 9 wand obtained by opening the Queenslayer's Reward Pack. Unlike many other weapons in the game, this wand is both uncraftable and has a passive full durability.\n\n(Journal)\nWhen Kuldra was no bigger than a terrorbird, the dragonkin Viika would play with her. They had bonded - the dragon and the seer. It is hard to imagine that this was the same Kuldra whose five heads would eventually loom over Ashenfall.\n\nTheir early relationship had but one frosty moment. Viika's eyes glazed over and they grabbed a stick and thrust it into Kuldra's paw. Kuldra screamed and tried to rip the stick out, but it was a splinter that her teeth couldn't reach. It had retreated too far into her body. The playmates were pulled apart, with Viika screaming fragmented nonsense about \"bringing a weapon to the world\" and \"I did what must be done, yet also did not\".\n\nKuldra was confused about the sudden betrayal. She retreated into the pile of rags that she had made into a nest. Later, Viika approached Kuldra with an upturned palm, their thoughts more lucid. They asked Kuldra for forgiveness, and Kuldra gave it happily.\n\nBut while they returned to being friends, Kuldra was unable to remove the splinter. It itched and ached as it pushed further into her bloodstream."
+          "description": "Kuldra's Wrath is a power level 9 wand obtained by opening the Queenslayer's reward pack. Unlike many other weapons in the game, this wand is both uncraftable and has a passive full durability.\n\n(Journal)\nWhen Kuldra was no bigger than a terrorbird, the dragonkin Viika would play with her. They had bonded - the dragon and the seer. It is hard to imagine that this was the same Kuldra whose five heads would eventually loom over Ashenfall.\n\nTheir early relationship had but one frosty moment. Viika's eyes glazed over and they grabbed a stick and thrust it into Kuldra's paw. Kuldra screamed and tried to rip the stick out, but it was a splinter that her teeth couldn't reach. It had retreated too far into her body. The playmates were pulled apart, with Viika screaming fragmented nonsense about \"bringing a weapon to the world\" and \"I did what must be done, yet also did not\".\n\nKuldra was confused about the sudden betrayal. She retreated into the pile of rags that she had made into a nest. Later, Viika approached Kuldra with an upturned palm, their thoughts more lucid. They asked Kuldra for forgiveness, and Kuldra gave it happily.\n\nBut while they returned to being friends, Kuldra was unable to remove the splinter. It itched and ached as it pushed further into her bloodstream."
         },
         "step": 7,
         "band": 0,
@@ -13537,9 +14840,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Fine_Thread.png?577f3"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 10,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Green Dragonhide Leather",
@@ -14745,7 +16048,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Bronze Med Helm is a power level 3 armour piece. It can be crafted at an Armour Bench using 4 Bronze Bar, 2 Hard Leather, and 1 Wool Thread. The recipe for this item is obtained by purchasing the Deluxe Edition and by having a bronze bar in the player's inventory for the first time.\n\n(Journal)\nSometimes you just want to wear a cube on your head and call it fashion. There's no shame in that, we all have our quirks. Why, I like to strut around my house with a raven-shaped walking cane and top hat on and no one's calling me weird - true, it's because anyone that does so is kneecapped and thrown into my basement oubliette, but they learn from their mistakes over time.\n\nHaha, did I say basement oubliette? I meant something entirely sane and normal, you don't need to worry.\n\nNow, these bronze helms are the very peak of rectangular fashion and, for just a few bronze bars, they're very cost-effective."
+          "description": "The bronze med helm is a power level 3 armour piece. It can be crafted at an armour bench using 4 bronze bar, 2 hard leather, and 1 wool thread. The recipe for this item is obtained by purchasing the Deluxe Edition and by having a bronze bar in the player's inventory for the first time.\n\n(Journal)\nSometimes you just want to wear a cube on your head and call it fashion. There's no shame in that, we all have our quirks. Why, I like to strut around my house with a raven-shaped walking cane and top hat on and no one's calling me weird - true, it's because anyone that does so is kneecapped and thrown into my basement oubliette, but they learn from their mistakes over time.\n\nHaha, did I say basement oubliette? I meant something entirely sane and normal, you don't need to worry.\n\nNow, these bronze helms are the very peak of rectangular fashion and, for just a few bronze bars, they're very cost-effective."
         },
         "stations": [
           "Armour Bench"
@@ -15115,6 +16418,96 @@ window.WILDS_STORAGE = [
         },
         "stations": [
           "Crafting Table"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Disgleiried Shield",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Shield"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "15 April 2025"
+            },
+            {
+              "label": "Block",
+              "value": "46"
+            },
+            {
+              "label": "Durability",
+              "value": "1,900"
+            },
+            {
+              "label": "Weight",
+              "value": "10.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A elegant shield, in the style of Disgleiried elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 8,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Shield",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Disgleiried Shield is a power level 4 shield that can be crafted at a blacksmith's bench after unlocking A Mirrored Shieldback Vestige.\n\n(Journal)\nThere was a time when the elves of Illumina would leave their small corner of Ashenfall and aim to explore the rest of it. They did so in typical elven fashion: quietly, in shadow, and in small numbers. Their leader felt that, at the very least, they should see their new home with elven eyes, rather than rely on the tales of fairies.\n\nThe Whispering Swamp was their first wilderness to explore. They recognised its value - protecting Illumina from those who would stray onto their shared land - but now they needed to find a path through it.\n\nIt pushed the elven trackers to their limits. They traditionally delighted in the subtleties of tracking and orienteering: of searching nature for the finest of clues. But the Whispering Swamp was an overload of the senses. It stank, it wouldn't stop whispering in their ears, and the roiling mist keep clearing their tracks. Subtlety had no place there.\n\nAnd then there was the abyssal demon. The elves playfully referred to it as Lywaeth, or 'our pet'. The first elf blundered into it, thinking it was bracken, but no elf has made that mistake since. They come with their shields, and give it as wide a berth as possible."
+        },
+        "stations": [
+          "Blacksmith's Bench"
         ],
         "step": 7,
         "band": 0,
@@ -16018,7 +17411,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "2 animal bones"
+              "value": "2 bones"
             },
             {
               "label": "Weight",
@@ -16040,9 +17433,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 10,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Leather",
@@ -17447,7 +18840,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Iron Med Helm is a power level 4 armour piece. It can be crafted at an Armour Bench using 4 Iron Bar, 4 Hard Leather, 1 Padded Cloth, and 1 Vault Shard. The recipe for this item is obtained from purchasing the Deluxe Edition and by having an iron bar in the player's inventory for the first time.\n\n(Journal)\nBronze, it's so last region, isn't it? It's weak, it's gaudy. Why, you can do so much better than that. Iron, that's the future: a ferromagnetic cage around your cranium is guaranteed to prevent almost some damage to your squishy brain.\n\nStrangely, none of the residents of Brynmoor wore medium helms: they all went straight for full helms. Probably because they wanted to protect their face from deadly weapons, the cowards."
+          "description": "The iron med helm is a power level 4 armour piece. It can be crafted at an armour bench using 4 iron bar, 4 hard leather, 1 padded cloth, and 1 vault shard. The recipe for this item is obtained from purchasing the Deluxe Edition and by having an iron bar in the player's inventory for the first time.\n\n(Journal)\nBronze, it's so last region, isn't it? It's weak, it's gaudy. Why, you can do so much better than that. Iron, that's the future: a ferromagnetic cage around your cranium is guaranteed to prevent almost some damage to your squishy brain.\n\nStrangely, none of the residents of Brynmoor wore medium helms: they all went straight for full helms. Probably because they wanted to protect their face from deadly weapons, the cowards."
         },
         "stations": [
           "Armour Bench"
@@ -18713,7 +20106,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 12,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Draconic Leather",
@@ -18823,7 +20216,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 12,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Draconic Leather",
@@ -18938,7 +20331,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 8,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Draconic Leather",
@@ -19053,7 +20446,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 8,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Draconic Leather",
@@ -19599,7 +20992,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 6,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Fine Cloth",
@@ -19718,7 +21111,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 12,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Fine Cloth",
@@ -19837,7 +21230,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 16,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Fine Cloth",
@@ -20419,7 +21812,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 6,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Fine Cloth",
@@ -21109,7 +22502,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Steel Med Helm is a power level 5 helmet. It can be crafted at an Armour Bench using 4 Steel Bar, 4 Draconic Leather, 1 Fine Cloth, 1 Sacred Oil, and 2 Vault Shard. The recipe for this item is obtained by purchasing the Deluxe Edition and having a steel bar in the player's inventory for the first time.\n\n(Journal)\nWith just a little bit of coal and a much better set up, you can replace your pathetic iron helmets with the much more durable steel. Steel is shinier, sturdier and just all round better for you than iron, so go ahead and hurl that iron helm off a cliff and embrace your new look in galvanised steel.\n\nIn Fellhollow the local warriors experimented with medium helms. They were lighter, easier to make and seemed like a really good idea. Oh, sure, they looked bizarre, a strange sort of cube wrapped around one's face, but there was no denying the... err... the...drip? is that what kids say these days? I lose track.\n\nAnyway, steel, it's better than iron and no less, well, square."
+          "description": "The steel med helm is a power level 5 helmet. It can be crafted at an armour bench using 4 steel bar, 4 draconic leather, 1 fine cloth, 1 sacred oil, and 2 vault shard. The recipe for this item is obtained by purchasing the Deluxe Edition and having a steel bar in the player's inventory for the first time.\n\n(Journal)\nWith just a little bit of coal and a much better set up, you can replace your pathetic iron helmets with the much more durable steel. Steel is shinier, sturdier and just all round better for you than iron, so go ahead and hurl that iron helm off a cliff and embrace your new look in galvanised steel.\n\nIn Fellhollow the local warriors experimented with medium helms. They were lighter, easier to make and seemed like a really good idea. Oh, sure, they looked bizarre, a strange sort of cube wrapped around one's face, but there was no denying the... err... the...drip? is that what kids say these days? I lose track.\n\nAnyway, steel, it's better than iron and no less, well, square."
         },
         "stations": [
           "Armour Bench"
@@ -22296,7 +23689,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Mithril Med Helm is a power level 6 helmet. It can be crafted at an Armour Bench using 4 Mithril Bar, 4 Cursed Leather, 1 Mystic Cloth, and 1 Demonic Oil. The recipe for this item is obtained by purchasing the Deluxe Edition and having a mithril bar in the player's inventory for the first time.\n\n(Journal)\nThe warriors of Dowdun Reach were skilled in the manipulation of mithril metal. They made swords, axes, and great hammers that could crush their enemies flat. They crafted impressive suits of armour, though they favoured the more sinister-looking black armour than the mystical-looking mithril.\n\nOne Zamorakian blacksmith, a man called Bob, like so many people on Gielinor, crafted the first mithril medium helm to very little fanfare. He would wear it at every meeting, he would show it off at all the big events, all to impress the women of the keep. You can imagine how well that went.\n\nNot very well, for clarity's sake."
+          "description": "The mithril med helm is a power level 6 helmet. It can be crafted at an armour bench using 4 mithril bar, 4 cursed leather, 1 mystic cloth, and 1 demonic oil. The recipe for this item is obtained by purchasing the Deluxe Edition and having a mithril bar in the player's inventory for the first time.\n\n(Journal)\nThe warriors of Dowdun Reach were skilled in the manipulation of mithril metal. They made swords, axes, and great hammers that could crush their enemies flat. They crafted impressive suits of armour, though they favoured the more sinister-looking black armour than the mystical-looking mithril.\n\nOne Zamorakian blacksmith, a man called Bob, like so many people on Gielinor, crafted the first mithril medium helm to very little fanfare. He would wear it at every meeting, he would show it off at all the big events, all to impress the women of the keep. You can imagine how well that went.\n\nNot very well, for clarity's sake."
         },
         "stations": [
           "Armour Bench"
@@ -23919,7 +25312,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Adamant Med Helm is a power level 7 helmet. It can be crafted at an Armour Bench using 4 Adamant Bar, 4 Scorch Leather, 1 Desert Cloth, 1 Refined Obsidian, 1 Gypsum Wax, and 1 Garou Weave. The recipe for this item is obtained by purchasing the Deluxe Edition and having an adamant bar in the player's inventory for the first time.\n\n(Journal)\nThe Moon Garou have crafted impressive suits of armour. Stylish, elegant, and sturdy. One of their blacksmiths experimented with the medium helm, and earned much mockery from his tribe.\n\nTrue, the helm was sturdy and turned aside arrow and blade alike, but it lacked the grace and style of the traditional adamant armour, given that it was so very, very square.\n\nStill, he would be most glad to have crafted it, for on one sandstorm-heavy evening, it was the only thing that saved him when the kalphites attacked. They were brutal, they were cruel, they tore apart the rest of his caravan in moments, yet his helm stood strong against the maw of one of their number, and they abandoned him when they realised how much effort eating him would be."
+          "description": "The adamant med helm is a power level 7 helmet. It can be crafted at an armour bench using 4 adamant bar, 4 scorch leather, 1 desert cloth, 1 refined obsidian, 1 gypsum wax, and 1 garou weave. The recipe for this item is obtained by purchasing the Deluxe Edition and having an adamant bar in the player's inventory for the first time.\n\n(Journal)\nThe Moon Garou have crafted impressive suits of armour. Stylish, elegant, and sturdy. One of their blacksmiths experimented with the medium helm, and earned much mockery from his tribe.\n\nTrue, the helm was sturdy and turned aside arrow and blade alike, but it lacked the grace and style of the traditional adamant armour, given that it was so very, very square.\n\nStill, he would be most glad to have crafted it, for on one sandstorm-heavy evening, it was the only thing that saved him when the kalphites attacked. They were brutal, they were cruel, they tore apart the rest of his caravan in moments, yet his helm stood strong against the maw of one of their number, and they abandoned him when they realised how much effort eating him would be."
         },
         "stations": [
           "Armour Bench"
@@ -26920,7 +28313,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The black dragonhide body is a Power level 8 ranged armour piece crafted with an armour bench.\n\n(Journal)\nThe scales of a black dragon are sturdy things, capable of deflecting all but the strongest attacks. It’s not so much that they’re harder than other scales, but that the creature that bore them is so determined to survive that that tenacity passes on to one who wears it.\n\nThere were a few garou hunters that were skilled enough to challenge a black dragon, but only one was ever strong enough to skin an entire one and wear its scales as armour. Her name was Scathach, and she was the very model of garou savagery.\n\nShe wielded a great spear and, where other garou would sneak, she would leap, proudly, into battle against the dragons, to prove that the garou were just as deadly as the dragons, if not more so.\n\nWhen her spear pierced the heart of a mighty dragon, she would let out a howl that would terrify even the bravest of souls."
+          "description": "The black dragonhide body is a power level 8 ranged armour piece crafted with an armour bench.\n\n(Journal)\nThe scales of a black dragon are sturdy things, capable of deflecting all but the strongest attacks. It’s not so much that they’re harder than other scales, but that the creature that bore them is so determined to survive that that tenacity passes on to one who wears it.\n\nThere were a few garou hunters that were skilled enough to challenge a black dragon, but only one was ever strong enough to skin an entire one and wear its scales as armour. Her name was Scathach, and she was the very model of garou savagery.\n\nShe wielded a great spear and, where other garou would sneak, she would leap, proudly, into battle against the dragons, to prove that the garou were just as deadly as the dragons, if not more so.\n\nWhen her spear pierced the heart of a mighty dragon, she would let out a howl that would terrify even the bravest of souls."
         },
         "stations": [
           "Armour Bench"
@@ -27652,7 +29045,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 Rune Bar"
+              "value": "1 rune bar"
             },
             {
               "label": "Weight",
@@ -27711,7 +29104,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The rune Helm is a power level 8 armour piece.\n\n(Journal)\nIt is perhaps fitting that the first pieces of rune equipment were worn by the creator of runes themselves, Guthix. Of course, rune metal is not made of runes, and indeed has no actual connection to runes at all, but Guthix, for all his many qualities, was not the greatest of wordsmiths.\n\nThe god journeyed deep into Ashenfall, where he discovered the Wellspring and the strange metal that glistened nearby from the rocks. It has a soft blue-ish hue that was both subtle and entrancing in different ways and he became intrigued. Using techniques he had learned from the dwarves, Guthix attempted to fashion the metal into equipment, yet it resisted his every effort and refused to be anything more than a strange, glittery sort of ore.\n\nThere was magic there, in the ore. It resisted pickaxes, it repelled weaponry, it practically jeered at Guthix, telling him that it was the most interesting metal around. Yet no matter what he tried, he could not tame it.\n\nUntil he discovered luminite, and then everything changed."
+          "description": "The rune helm is a power level 8 armour piece.\n\n(Journal)\nIt is perhaps fitting that the first pieces of rune equipment were worn by the creator of runes themselves, Guthix. Of course, rune metal is not made of runes, and indeed has no actual connection to runes at all, but Guthix, for all his many qualities, was not the greatest of wordsmiths.\n\nThe god journeyed deep into Ashenfall, where he discovered the Wellspring and the strange metal that glistened nearby from the rocks. It has a soft blue-ish hue that was both subtle and entrancing in different ways and he became intrigued. Using techniques he had learned from the dwarves, Guthix attempted to fashion the metal into equipment, yet it resisted his every effort and refused to be anything more than a strange, glittery sort of ore.\n\nThere was magic there, in the ore. It resisted pickaxes, it repelled weaponry, it practically jeered at Guthix, telling him that it was the most interesting metal around. Yet no matter what he tried, he could not tame it.\n\nUntil he discovered luminite, and then everything changed."
         },
         "stations": [
           "Armour Bench"
@@ -27826,7 +29219,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Rune Platebody is a power level 8 armour piece that can be crafted on the Armour Bench. To unlock the recipe, players need to have a Rune Bar crafted.\n\n(Journal)\nIt is perhaps fitting that the first pieces of rune equipment were worn by the creator of runes themselves, Guthix. Of course, rune metal is not made of runes, and indeed has no actual connection to runes at all, but Guthix, for all his many qualities, was not the greatest of wordsmiths.\n\nLuminite, somehow, limited the metal's reaction to other metals, but only within the smelting phase. It allowed the construction of bars, which in turn allowed the construction of plates which could be fitted together to form armour.\n\nIt took several weeks, for Guthix's blacksmithing skills had long fallen to atrophy, but the god was able to fashion himself a full suit of rune metal. Just in time for the Dweller to attack."
+          "description": "A rune platebody is a power level 8 armour piece that can be crafted on the armour bench. To unlock the recipe, players need to have a rune bar crafted.\n\n(Journal)\nIt is perhaps fitting that the first pieces of rune equipment were worn by the creator of runes themselves, Guthix. Of course, rune metal is not made of runes, and indeed has no actual connection to runes at all, but Guthix, for all his many qualities, was not the greatest of wordsmiths.\n\nLuminite, somehow, limited the metal's reaction to other metals, but only within the smelting phase. It allowed the construction of bars, which in turn allowed the construction of plates which could be fitted together to form armour.\n\nIt took several weeks, for Guthix's blacksmithing skills had long fallen to atrophy, but the god was able to fashion himself a full suit of rune metal. Just in time for the Dweller to attack."
         },
         "stations": [
           "Armour Bench"
@@ -27886,7 +29279,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 Rune Bar"
+              "value": "1 rune bar"
             },
             {
               "label": "Weight",
@@ -27945,7 +29338,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Rune Platelegs are a power level 8 armour piece. Players will need to receive a rune bar in their inventory to unlock the platelegs.\n\n(Journal)\nIt is perhaps fitting that the first pieces of rune equipment were worn by the creator of runes themselves, Guthix. Of course, rune metal is not made of runes, and indeed has no actual connection to runes at all, but Guthix, for all his many qualities, was not the greatest of wordsmiths.\n\nThe Dweller was a beast that had nestled into the Wellspring and the energies had transformed it into something more than it was. What had previously been nothing but an unpleasantly large arthropod, was now a great lumbering beast full of hunger and fury. The anima had twisted it into something resembling th e colossi and it roared out of the Wellspring straight for the god of balance.\n\nYet, for all his desires for a peaceful existence, Guthix had the warrior's heart and he was more than a match for the Dweller. Though the battle shattered mountains and diverted rivers, the Dweller soon found itself sliced in twain by the god's terrible sword.\n\nHe cast the body into the deepest depths of the ocean, in fear that it might one day return."
+          "description": "Rune platelegs are a power level 8 armour piece. Players will need to receive a rune bar in their inventory to unlock the platelegs.\n\n(Journal)\nIt is perhaps fitting that the first pieces of rune equipment were worn by the creator of runes themselves, Guthix. Of course, rune metal is not made of runes, and indeed has no actual connection to runes at all, but Guthix, for all his many qualities, was not the greatest of wordsmiths.\n\nThe Dweller was a beast that had nestled into the Wellspring and the energies had transformed it into something more than it was. What had previously been nothing but an unpleasantly large arthropod, was now a great lumbering beast full of hunger and fury. The anima had twisted it into something resembling th e colossi and it roared out of the Wellspring straight for the god of balance.\n\nYet, for all his desires for a peaceful existence, Guthix had the warrior's heart and he was more than a match for the Dweller. Though the battle shattered mountains and diverted rivers, the Dweller soon found itself sliced in twain by the god's terrible sword.\n\nHe cast the body into the deepest depths of the ocean, in fear that it might one day return."
         },
         "stations": [
           "Armour Bench"
@@ -28145,7 +29538,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Runite Med Helm is a power level 8 helmet. It can be crafted at an Armour Bench using 4 Rune Bar, 4 Black Dragon Leather, 1 Vis Cloth, 1 Harmonised Compound, and 1 Draconic Vis Wax. The recipe for this item is obtained by purchasing the Deluxe Edition and having a runite bar in the player's inventory for the first time.\n\n(Journal)\nThe first suit of rune armour was worn by the god Guthix, after many months of failed blacksmithing attempts. For all his might, skill and wisdom, Guthix, it seemed, was remarkably poor at anything practical and that delighted him in ways he couldn't share. For Guthix had never really wanted to be a god. Though he took his responsibilities seriously, he had ascended in an act of vengeance, not by deliberate intent. In his transcendence, he had lost much of what made him happier in his mortal life. Failures, it seems, could spark as much joy as success, for one learns and grows from the experience and such growth defines who we are.\n\nThe rune medium helm is one of the first pieces he crafted. You can tell because it looks like a brick with delusions of grandeur."
+          "description": "The runite med helm is a power level 8 helmet. It can be crafted at an armour bench using 4 rune bar, 4 black dragon leather, 1 vis cloth, 1 harmonised compound, and 1 draconic vis wax. The recipe for this item is obtained by purchasing the Deluxe Edition and having a runite bar in the player's inventory for the first time.\n\n(Journal)\nThe first suit of rune armour was worn by the god Guthix, after many months of failed blacksmithing attempts. For all his might, skill and wisdom, Guthix, it seemed, was remarkably poor at anything practical and that delighted him in ways he couldn't share. For Guthix had never really wanted to be a god. Though he took his responsibilities seriously, he had ascended in an act of vengeance, not by deliberate intent. In his transcendence, he had lost much of what made him happier in his mortal life. Failures, it seems, could spark as much joy as success, for one learns and grows from the experience and such growth defines who we are.\n\nThe rune medium helm is one of the first pieces he crafted. You can tell because it looks like a brick with delusions of grandeur."
         },
         "stations": [
           "Armour Bench"
@@ -28402,6 +29795,231 @@ window.WILDS_STORAGE = [
         "stations": [
           "Mystic Forge"
         ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ancient Ceremonial Legs",
+        "img": "https://dragonwilds.runescape.wiki/images/Ancient_Ceremonial_Legs.png?132c0",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "9"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+36"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+39"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+41"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-50% Stamina Regen Delay"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+10% Magic Attack Speed"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+15% Magic Crit Chance"
+            },
+            {
+              "label": "Durability",
+              "value": "1,750"
+            },
+            {
+              "label": "Weight",
+              "value": "6.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "You feel more out of control while wearing them. It's in the Zarosian style."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Queenslayer's Reward Pack",
+              "qty": "1",
+              "rarity": "1/11.8"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The ancient ceremonial legs are a power level 9 magic armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nFor a time, the Empty Lord saw no purpose in Ashenfall. He saw it as a byproduct, a continent created by accident in a fit of creativity by the Elder Gods. If the Elder Gods deemed it vestigial, then he would too.\n\nStill, curiosity comes to even the Empty Lord. He asked Nex to activate her Sleeper on Ashenfall.\n\nZaros marveled at the magic that Nex had wrought with the help of the elemental power stones. He toyed and pulled at the shadow magic within the Sleeper elf's mind. But while Nex merely questioned her Sleepers, the Empty Lord wished to take it a step further. He placed himself behind the eyes of the Sleeper, and claimed their body.\n\nZaros forged ancient, ceremonial armour for the elf, a mark of respect to his general. He also disconnected the elf's distasteful affinity to Seren. Then he walked the continent. He moved from region to region, feeling for its seams. Where was there gaps in the fabric for him to exert his control? Where was power strongest, thickest?\n\nZaros had planned to throw the vessel upon the rocks, to be rid of it once his puppetry had run its course. But, instead, he brought it to Kuldra. He watched through the elf's eyes as the five-headed dragon reared and then pounced, rending the body and swallowing his newly made armour whole.\n\nWith the connection lost, Zaros closed his eyes and mulled over his next steps. Eventually, he was resolved: his purpose would be away from Ashenfall."
+        },
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ancient Ceremonial Mask",
+        "img": "https://dragonwilds.runescape.wiki/images/Ancient_Ceremonial_Mask.png?281a6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "9"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+25"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+26"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+25"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-50% Stamina Regen Delay"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+10% Magic Attack Speed"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+15% Magic Crit Chance"
+            },
+            {
+              "label": "Durability",
+              "value": "1,750"
+            },
+            {
+              "label": "Weight",
+              "value": "6.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A mask that seems to stare into your souls. It's in the Zarosian style."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Queenslayer's Reward Pack",
+              "qty": "1",
+              "rarity": "1/11.8"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The ancient ceremonial mask is a power level 9 magic armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nFor a time, the Empty Lord saw no purpose in Ashenfall. He saw it as a byproduct, a continent created by accident in a fit of creativity by the Elder Gods. If the Elder Gods deemed it vestigial, then he would too.\n\nThat decision would come to trouble him. Was he too quick to dismiss the vast landmass? The question gnawed at a doubt that the Empty Lord would carry for centuries: if the Elder Gods were wrong about Ashenfall, then they were fallible. And if he found value in the region, then his standards were beneath that of the Elders.\n\nBut the doubt itched and scratched. He could bear it no more. He approached Nex and gave her a mission that would remain secret from even his most trusted advisers. She was to activate her Sleeper on Ashenfall."
+        },
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ancient Ceremonial Top",
+        "img": "https://dragonwilds.runescape.wiki/images/Ancient_Ceremonial_Top.png?83869",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "9"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+60"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+62"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+68"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-50% Stamina Regen Delay"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+10% Magic Attack Speed"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+15% Magic Crit Chance"
+            },
+            {
+              "label": "Durability",
+              "value": "1,750"
+            },
+            {
+              "label": "Weight",
+              "value": "6.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "It seems to cast more shadow than is natural. It's in the Zarosian style."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Queenslayer's Reward Pack",
+              "qty": "1",
+              "rarity": "1/11.8"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The ancient ceremonial top is a power level 9 magic armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nFor a time, the Empty Lord saw no purpose in Ashenfall. He saw it as a byproduct, a continent created by accident in a fit of creativity by the Elder Gods. If the Elder Gods deemed it vestigial, then he would too.\n\nBut doubt weighed heavy on Zaros, and he took Nex aside. Nex had been monitoring the younger gods, as had been her charge. For this task, she used her Sleepers: thralls to her shadow magic.\n\nThe Sleepers were a spy network, of a kind. They were people of standing within the ranks of the younger gods, but they didn't need to be turned or converted. Her bodyguards abducted them in the night. She then claimed a portion of their mind with her shadow aspect, and tasked her bodyguards with returning them - oblivious - back to their beds. In the nights that followed, Nex would visit them in their dreams, where she would interrogate them for information that could be turned to her Lord. The Sleepers had no knowledge of their own part in this transaction.\n\nOne of her Sleepers came to Ashenfall. She kept this development quiet from Zaros, knowing that he had no interest in the region and thus might deem it an act of disloyalty.\n\nBut he came to her that night and asked for the Sleeper to be activated."
+        },
         "step": 7,
         "band": 0,
         "rank": 99
@@ -29566,12 +31184,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "5/29"
+              "rarity": "1/11.8"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "The Dragon Full Helm is a power level 9 melee helm armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's Reward Pack.\n\n(Journal)\nOnly the dragonkin know the process to create true dragon armour. Others can perhaps manipulate the base metal, orikalkum, but they lack something in the process that turns the metal into true dragon metal, a far stronger source. In aeons past, on their original world, dragon armour was worn by the Ortius Chen, the mighty warriors of what was once a great dragonkin army.\n\nIn the revision before, this army swept across worlds subjugating the other races, few in number as they were. The other races were weaker, smaller, and less self-aware, a trait that made them perfect to work in dragonkin mines. There life was harsh, cruel and often short, and the dragonkin masters had little sense of pity.\n\nAll, save one.\n\nNastralla was a seer whose visions pierced the flow of time and allowed them to witness the entire lifespan of the dragonkin’s cruelty. They saw worlds before dragonkin invasion and the worlds after and they found it abhorrent. They were not alone."
+          "description": "The dragon full helm is a power level 9 melee helm armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nOnly the dragonkin know the process to create true dragon armour. Others can perhaps manipulate the base metal, orikalkum, but they lack something in the process that turns the metal into true dragon metal, a far stronger source. In aeons past, on their original world, dragon armour was worn by the Ortius Chen, the mighty warriors of what was once a great dragonkin army.\n\nIn the revision before, this army swept across worlds subjugating the other races, few in number as they were. The other races were weaker, smaller, and less self-aware, a trait that made them perfect to work in dragonkin mines. There life was harsh, cruel and often short, and the dragonkin masters had little sense of pity.\n\nAll, save one.\n\nNastralla was a seer whose visions pierced the flow of time and allowed them to witness the entire lifespan of the dragonkin’s cruelty. They saw worlds before dragonkin invasion and the worlds after and they found it abhorrent. They were not alone."
         },
         "step": 7,
         "band": 0,
@@ -29621,7 +31239,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "3/29"
+              "rarity": "1/19.67"
             },
             {
               "source": "Regicide Reward Pack",
@@ -29701,12 +31319,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "2/29"
+              "rarity": "1/29.5"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "Dragon Med Helm is a power level 9 armour piece that can be received by opening the Queenslayer's Reward Pack. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability.\n\n(Journal)\nTo look at the legacy of the dragonkin, you would assume their creations are each of them wonderous. They built mighty cities of shimmering stone, they crafted alchemical horrors that the world fears to this day, and they created dragon armour, one of the mightiest feats of blacksmithing ever known.\n\nSo, you would be forgiven with looking at the dragon medium helm in confusion.\n\nOh, yes, there's a strong twinge of nostalgia to it. Something about its blocky shape reminds you of the good old days, way back when. A simpler time, when everything was cubes and angles, and definition was an alien concept to be utterly abhorred. Yet, in the scintillating radiance of Ashenfall's blooming sunlight, it all just seems a little... square?\n\nStill, it will deflect arrows and swords with great aplomb, and you'll be the envy of all those peasants that didn't get the deluxe edition of the game. So, all in all, you're winning here."
+          "description": "Dragon med helm is a power level 9 armour piece that can be received by opening the Queenslayer's reward pack. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability.\n\n(Journal)\nTo look at the legacy of the dragonkin, you would assume their creations are each of them wonderous. They built mighty cities of shimmering stone, they crafted alchemical horrors that the world fears to this day, and they created dragon armour, one of the mightiest feats of blacksmithing ever known.\n\nSo, you would be forgiven with looking at the dragon medium helm in confusion.\n\nOh, yes, there's a strong twinge of nostalgia to it. Something about its blocky shape reminds you of the good old days, way back when. A simpler time, when everything was cubes and angles, and definition was an alien concept to be utterly abhorred. Yet, in the scintillating radiance of Ashenfall's blooming sunlight, it all just seems a little... square?\n\nStill, it will deflect arrows and swords with great aplomb, and you'll be the envy of all those peasants that didn't get the deluxe edition of the game. So, all in all, you're winning here."
         },
         "step": 7,
         "band": 0,
@@ -29776,12 +31394,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "5/29"
+              "rarity": "1/11.8"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "The Dragon Platebody is a power level 9 armour piece worn on the chest. Unlike many other armour pieces in the game, this chestpiece is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's Reward Pack.\n\n(Journal)\nOnly the dragonkin know the process to create true dragon armour. Others can perhaps manipulate the base metal, orikalkum, but they lack something in the process that turns the metal into true dragon metal, a far stronger source. In aeons past, on their original world, dragon armour was worn by the Ortius Chen, the mighty warriors of what was once a great dragonkin army.\n\nWhile those in power were often callous and inconsiderate of the other races, there were plenty of dragonkin that did not consider empathy to be a vestigial weakness. They saw the cruelty and they hated that it was perpetrated in their name, so they joined with Nastalla and broke into the vaults of the Ortius Chen.\n\nWhat came next was one of the bloodiest wars in a forgotten history. Dragonkin against dragonkin, dragon metal crashing against its kin. The Ortius Chen were trained and skilled, but the rebels fought with a fire that the Ortius Chen could not match – the flames of conviction."
+          "description": "The dragon platebody is a power level 9 armour piece worn on the chest. Unlike many other armour pieces in the game, this chestpiece is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nOnly the dragonkin know the process to create true dragon armour. Others can perhaps manipulate the base metal, orikalkum, but they lack something in the process that turns the metal into true dragon metal, a far stronger source. In aeons past, on their original world, dragon armour was worn by the Ortius Chen, the mighty warriors of what was once a great dragonkin army.\n\nWhile those in power were often callous and inconsiderate of the other races, there were plenty of dragonkin that did not consider empathy to be a vestigial weakness. They saw the cruelty and they hated that it was perpetrated in their name, so they joined with Nastalla and broke into the vaults of the Ortius Chen.\n\nWhat came next was one of the bloodiest wars in a forgotten history. Dragonkin against dragonkin, dragon metal crashing against its kin. The Ortius Chen were trained and skilled, but the rebels fought with a fire that the Ortius Chen could not match – the flames of conviction."
         },
         "step": 7,
         "band": 0,
@@ -29851,12 +31469,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Queenslayer's Reward Pack",
               "qty": "1",
-              "rarity": "5/29"
+              "rarity": "1/11.8"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "The Dragon Platelegs are a power level 9 armour piece worn on the legs. Unlike many other armour pieces in the game, these leggings are uncraftable and have a passive full durability. It can only be obtained as a rare drop from the Queenslayer's Reward Pack.\n\n(Journal)\nOnly the dragonkin know the process to create true dragon armour. Others can perhaps manipulate the base metal, orikalkum, but they lack something in the process that turns the metal into true dragon metal, a far stronger source. In aeons past, on their original world, dragon armour was worn by the Ortius Chen, the mighty warriors of what was once a great dragonkin army.\n\nNo ledger records the outcome of the battle, for what would be the point? Though, dear reader, let me enlighten you – the rebels won. The slaves were freed and across the entirety of creation came a great song of freedom.\n\nA song so loud that it woke the sleeping Elder Gods, and their dread work began.\n\nThe rebels did not make it to this universe, they stayed behind to defend their wards from the Great Revision. In their last moments, they fought back against the creators of the universe, in the hope that it might save those they had learned to call friends.\n\nThey failed, and the dragonkin that grace this reality do not mourn their absence."
+          "description": "The dragon platelegs are a power level 9 armour piece worn on the legs. Unlike many other armour pieces in the game, these leggings are uncraftable and have a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nOnly the dragonkin know the process to create true dragon armour. Others can perhaps manipulate the base metal, orikalkum, but they lack something in the process that turns the metal into true dragon metal, a far stronger source. In aeons past, on their original world, dragon armour was worn by the Ortius Chen, the mighty warriors of what was once a great dragonkin army.\n\nNo ledger records the outcome of the battle, for what would be the point? Though, dear reader, let me enlighten you – the rebels won. The slaves were freed and across the entirety of creation came a great song of freedom.\n\nA song so loud that it woke the sleeping Elder Gods, and their dread work began.\n\nThe rebels did not make it to this universe, they stayed behind to defend their wards from the Great Revision. In their last moments, they fought back against the creators of the universe, in the hope that it might save those they had learned to call friends.\n\nThey failed, and the dragonkin that grace this reality do not mourn their absence."
         },
         "step": 7,
         "band": 0,
@@ -30194,7 +31812,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "The Dragonslayer's Cape is a prestigious back slot item crafted at the Armour Bench following the defeat of Queen Kuldra in the Regicide quest. Featuring a deep purple drape with intricate gold trim, its centrepiece tapestry depicts Queen Kuldra perched atop floating, shattered landmasses.\n\n(Journal)\nA seer once dreamed about brave warriors who walked across Ashenfall in another time. An age both past and present, where the rules of the world were different. These great heroes challenged and slew an echo of Velgar, saving a land that never was.\n\nWhile the seer’s memory of that dream fades with each passing moment, she was able to embroider the event into a cape, so that all might know of these legends from another time."
+          "description": "The Dragonslayer's cape is a prestigious back slot item crafted at the armour bench following the defeat of Queen Kuldra in the Regicide quest. Featuring a deep purple drape with intricate gold trim, its centrepiece tapestry depicts Queen Kuldra perched atop floating, shattered landmasses.\n\n(Journal)\nA seer once dreamed about brave warriors who walked across Ashenfall in another time. An age both past and present, where the rules of the world were different. These great heroes challenged and slew an echo of Velgar, saving a land that never was.\n\nWhile the seer’s memory of that dream fades with each passing moment, she was able to embroider the event into a cape, so that all might know of these legends from another time."
         },
         "stations": [
           "Armour Bench"
@@ -30665,7 +32283,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Gilded Paladin Cape is a cape that requires no materials to craft and can be crafted at the Crafting Table and the Mystic Forge.\n\nThe recipe for this item is obtained by purchasing the Deluxe Edition.\n\n(Journal)\nThe Wise Old Man has a saying that feels applicable here: 'modesty is overrated'. His argument is that we celebrate modesty and assume that there's some kind of value to it, but it rarely, if ever, has any value at all. No one has cashed in their modesty for a great benefit. Modesty isn't the cornerstone of any great achievement in the world. Some people may like you a little more, but - and this is the Wise Old Man we're quoting, mind you - 'being liked is overrated for all the same reasons'.\n\nWhat the WOM is saying is that you shouldn't feel guilty wearing your gold cape. Modesty is overrated. Enjoy yourself!"
+          "description": "The gilded Paladin cape is a cape that requires no materials to craft and can be crafted at the crafting table and the mystic forge.\n\nThe recipe for this item is obtained by purchasing the Deluxe Edition.\n\n(Journal)\nThe Wise Old Man has a saying that feels applicable here: 'modesty is overrated'. His argument is that we celebrate modesty and assume that there's some kind of value to it, but it rarely, if ever, has any value at all. No one has cashed in their modesty for a great benefit. Modesty isn't the cornerstone of any great achievement in the world. Some people may like you a little more, but - and this is the Wise Old Man we're quoting, mind you - 'being liked is overrated for all the same reasons'.\n\nWhat the WOM is saying is that you shouldn't feel guilty wearing your gold cape. Modesty is overrated. Enjoy yourself!"
         },
         "stations": [
           "Crafting Table",
@@ -30776,7 +32394,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The gilded paladin chestpiece is a power level 4 melee armour piece that can be crafted with an armour bench or a Crafting Table. The recipe for this item is obtained from purchasing the Deluxe Edition and crafting a Gold Bar.\n\n(Journal)\nAll that glitters is gold, is factually inaccurate but a fun song lyric. However, golden armour is most certainly glittering. Forged from gold bars, melted down and refined into plate armour, there are few who can deny the sheer audaciousness of an outfit like this.\n\nThe second person to wear gold armour was knight commander Sir Leigh, who donned the glittering monstrosity out of misplaced loyalty to his liege. His belief was that at least he could act as a decoy for those that would aim straight for the king. He had attempted to coopt other knights to don similar garb, but the expense of such equipment grew too costly to attempt it."
+          "description": "The gilded Paladin chestpiece is a power level 4 melee armour piece that can be crafted with an armour bench or a crafting table. The recipe for this item is obtained from purchasing the Deluxe Edition and crafting a gold bar.\n\n(Journal)\nAll that glitters is gold, is factually inaccurate but a fun song lyric. However, golden armour is most certainly glittering. Forged from gold bars, melted down and refined into plate armour, there are few who can deny the sheer audaciousness of an outfit like this.\n\nThe second person to wear gold armour was knight commander Sir Leigh, who donned the glittering monstrosity out of misplaced loyalty to his liege. His belief was that at least he could act as a decoy for those that would aim straight for the king. He had attempted to coopt other knights to don similar garb, but the expense of such equipment grew too costly to attempt it."
         },
         "stations": [
           "Armour Bench"
@@ -30886,7 +32504,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The gilded paladin helmet is a power level 4 melee armour piece that is crafted with an armour bench or the Crafting Table. The recipe for this item is obtained from purchasing the Deluxe Edition as well as crafting a Gold Bar.\n\n(Journal)\nAll that glitters is gold, is factually inaccurate but a fun song lyric. However, golden armour is most certainly glittering. Forged from gold bars, melted down and refined into plate armour, there are few who can deny the sheer audaciousness of an outfit like this.\n\nGolden armour was first created by the King of Bramblemead, who felt that he really needed to stand out as much as possible when riding into battle: a stance that demonstrated a complete failure to understand even the most basic of military tactics.\n\nHis version had the armour encrusted with glittering gemstones that only further served to make him the most desirable target on the battlefield."
+          "description": "The gilded Paladin helmet is a power level 4 melee armour piece that is crafted with an armour bench or the crafting table. The recipe for this item is obtained from purchasing the Deluxe Edition as well as crafting a gold bar.\n\n(Journal)\nAll that glitters is gold, is factually inaccurate but a fun song lyric. However, golden armour is most certainly glittering. Forged from gold bars, melted down and refined into plate armour, there are few who can deny the sheer audaciousness of an outfit like this.\n\nGolden armour was first created by the King of Bramblemead, who felt that he really needed to stand out as much as possible when riding into battle: a stance that demonstrated a complete failure to understand even the most basic of military tactics.\n\nHis version had the armour encrusted with glittering gemstones that only further served to make him the most desirable target on the battlefield."
         },
         "stations": [
           "Armour Bench"
@@ -30996,7 +32614,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The gilded paladin legs is a power level 4 melee armour piece that can be crafted with an armour bench or a crafting table. The recipe for this item is obtained from purchasing the Deluxe Edition and crafting a gold bar.\n\n(Journal)\nAll that glitters is gold, is factually inaccurate but a fun song lyric. However, golden armour is most certainly glittering. Forged from gold bars, melted down and refined into plate armour, there are few who can deny the sheer audaciousness of an outfit like this.\n\nNeedless to say, the fate of Sir Leigh is entirely predictable. Even though his armour lacked the gemstones of his sovereign, it was still armour forged from solid gold. This meant that not only did it lack the defensive capabilities of sturdier metal, but it also meant that every opponent went straight for him.\n\nHe was torn to shreds, and his armour sold off in pieces.\n\nHis sacrifice, however, did save the king’s life. After witnessing the horrid destruction of his most loyal commander, the king decided that future battles would be waged in steel armour… very very thick steel armour… and, preferably, from very far away."
+          "description": "The gilded Paladin legs is a power level 4 melee armour piece that can be crafted with an armour bench or a crafting table. The recipe for this item is obtained from purchasing the Deluxe Edition and crafting a gold bar.\n\n(Journal)\nAll that glitters is gold, is factually inaccurate but a fun song lyric. However, golden armour is most certainly glittering. Forged from gold bars, melted down and refined into plate armour, there are few who can deny the sheer audaciousness of an outfit like this.\n\nNeedless to say, the fate of Sir Leigh is entirely predictable. Even though his armour lacked the gemstones of his sovereign, it was still armour forged from solid gold. This meant that not only did it lack the defensive capabilities of sturdier metal, but it also meant that every opponent went straight for him.\n\nHe was torn to shreds, and his armour sold off in pieces.\n\nHis sacrifice, however, did save the king’s life. After witnessing the horrid destruction of his most loyal commander, the king decided that future battles would be waged in steel armour… very very thick steel armour… and, preferably, from very far away."
         },
         "stations": [
           "Armour Bench"
@@ -31272,7 +32890,7 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Melee Armour"
+              "value": "Basic Item"
             },
             {
               "label": "Released",
@@ -31341,7 +32959,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A KGP Hat is a helmet-type armour that is unlocked by studying the Scrap Mired in Subterfuge vestige.\n\nThe vestige can be purchased from the Façade's Front shop for 30.\n\n(Journal)\nThe results of the qualitative interrogation are on your desk, Sir.\n\nAs you know, we asked ten human prisoners about the latest round of penguin disguises. We asked them to score each disguise out of 10 in three categories: Unexpectedness, Likelihood of Discovery, and Ability to Confound. This gave each disguise a number out of 30. The higher the score, the more dastardly the disguise.\n\nThe executive summary, Sir, is that one disguise scored significantly higher than the others. It is the penguin suit, sir. There is no disguise more unexpected, more confounding, than a penguin disguised as a penguin. Humans simply cannot fathom it.\n\nI send you the helmet of the disguise, Sir, so that you can marvel at the audacity."
+          "description": "A KGP hat is a helmet-type armour that is unlocked by studying the scrap mired in subterfuge vestige.\n\nThe vestige can be purchased from the Façade's Front shop for 30.\n\n(Journal)\nThe results of the qualitative interrogation are on your desk, Sir.\n\nAs you know, we asked ten human prisoners about the latest round of penguin disguises. We asked them to score each disguise out of 10 in three categories: Unexpectedness, Likelihood of Discovery, and Ability to Confound. This gave each disguise a number out of 30. The higher the score, the more dastardly the disguise.\n\nThe executive summary, Sir, is that one disguise scored significantly higher than the others. It is the penguin suit, sir. There is no disguise more unexpected, more confounding, than a penguin disguised as a penguin. Humans simply cannot fathom it.\n\nI send you the helmet of the disguise, Sir, so that you can marvel at the audacity."
         },
         "stations": [
           "Crafting Table"
@@ -31404,9 +33022,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Leather.png?d4d9c"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 6,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 }
               ],
               "output": {
@@ -31425,6 +33043,341 @@ window.WILDS_STORAGE = [
         },
         "stations": [
           "Crafting Table"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Light Dancer Hood",
+        "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+9"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+10"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+12"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-50% Stamina Regen Delay"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+10% Magic Attack Speed"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+15% Magic Crit Chance"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A fetching hood, styled after crystal-growing elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Padded Cloth",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Toadflax",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Toadflax.png?dfc4f"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Light Dancer Hood",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Light Dancer Hood is a power level 4 Magic piece that is crafted with an armour bench after unlocking the Fabric Turning In The Air vestige.\n\n(Journal)\nCrystal-singing is not a skill that every elf possesses, and the ability varies even among that sub-group. The majority are Resonators, able to shape crystal material that has already been sung from seed. Some Resonators can be trained to be Singers, learning to work with seeds and shards. To be a Light Dancer, however - well, you have to be born with that skill.\n\nLight Dancers don't just shape the crystal with their voice - they shape it with their movement. The song will be the accelerant, what starts the process, but the light-dancing is what directs its flow. The crystal will curl into shapes that match the light dancer's movement, and the twist of fingers or the subtlety of an expression will create filigree.\n\nThe abilities of a light dancer tend to surface in an elf's pre-pubescence. All elves are expected to attend crystal-singing lessons at that age, mostly to understand the process, but it is also helpful to find and filter out the Resonators and Singers. A precious few, however, achieve a sensation that is rare among elves: the crystal-singing overcomes them, to the point that they move and dance with the effort. Some elves say that this is Seren working through them; others believe it to be a moment of pure joy and beauty, as if the Light Dancer is in a state of elven euphoria.\n\nWhatever it may be, it is most definitely the last day of school for that Light Dancer. They are taken from their education and brought to the Ithell Clan, where their skill is nurtured."
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Light Dancer Legs",
+        "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+14"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+15"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+18"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-50% Stamina Regen Delay"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+10% Magic Attack Speed"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+15% Magic Crit Chance"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A fetching legs, styled after crystal-growing elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Padded Cloth",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Toadflax",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Toadflax.png?dfc4f"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Light Dancer Legs",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Light Dancer legs is a power level 4 Magic piece that is crafted with an armour bench after unlocking the Cloth Dancing Between Your Fingers vestige.\n\n(Journal)\nCrystal-singing is not a skill that every elf possesses, and the ability varies even among that sub-group. The majority are Resonators, able to shape crystal material that has already been sung from seed. Some Resonators can be trained to be Singers, learning to work with seeds and shards. To be a Light Dancer, however - well, you have to be born with that skill.\n\nSeren once dabbled with bringing Light Dancers into the frontlines of her armies. It did not last long: she found it distasteful even as she made the decision to attempt it.\n\nThey had two different roles. The first Light Dancers were to be embedded into units. They were to adapt to the shifting state of the battlefield. If the unit was ambushed by mounted warriors, the Light Singer would shift the unit's weapons into pikes. If the unit were faced with magic-users, they would convert the pikes into crystal bows. The Light Dancers were walking combat-triangles, amending the make-up of their fellow fighters alongside the undulations of battle.\n\nThe second lot of Light Dancers were free to roam the battlefield, unattached to any unit. In the days before the battle, they had planted seeds and shards into the ground, dormant but ready. And when waves of enemies attacked, they would anticipate those attacks by growing the seeds into spikes, walls and trenches. Their dances would push crystal into the flesh of their opponents.\n\nReports came back that evening from her generals. They attributed 100 enemy deaths to every Light Dancer. They were monumentally effective. But Seren asked how many Light Dancers themselves had fared that day. The generals, slightly sheepishly, admitted that they had all died. Not a single Light Singer survived.\n\nThe enemy had quickly learned that the Light Dancers were the real targets."
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Light Dancer Robes",
+        "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Magic Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+23"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+24"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+30"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-50% Stamina Regen Delay"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+10% Magic Attack Speed"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+15% Magic Crit Chance"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A fetching robes, styled after crystal-growing elves."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Padded Cloth",
+                  "qty": 8,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 30,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Toadflax",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Toadflax.png?dfc4f"
+                },
+                {
+                  "name": "Snapdragon Seeds",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snapdragon_Seeds.png?61023"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Light Dancer Robes",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Light Dancer Robes is a power level 4 Magic piece that is crafted with an armour bench after unlocking A Whispering Swatch vestige.\n\n(Journal)\nCrystal-singing is not a skill that every elf possesses, and the ability varies even among that sub-group. The majority are Resonators, able to shape crystal material that has already been sung from seed. Some Resonators can be trained to be Singers, learning to work with seeds and shards. To be a Light Dancer, however - well, you have to be born with that skill.\n\nAsk an elf to name a Light Dancer, and they will often return with 'Seirian'. He was a male Light Dancer when it was far more common to be female. He felt like the entirety of Prifddinas was watching him, either waiting for him to fail to confirm their prejudices, or to do something notable that they could gossip about. He felt a great burden, like he was carrying meaning around with him in everything he did, in every task he failed, in every structure that he created. He felt like he was a patchwork of all the young elf boys that he saw while wandering the city.\n\nThis feeling grew and grew in him until he was expected to sing his Final Year piece. The crowds gathered in the Ithell chamber.\n\nAs Light Dancers will tell you, the music and movement happens on a sub-conscious level. You learn to channel it or direct it, but ultimately the structures you create are at the whims of whatever state of mind you are in during that moment. Light Dancing is a pure expression of that person, as that person feels when the dance. The crystal seed bloomed and twisted with Sierian's steps, turning into a spire. It spiraled upwards, creating a structure of such huge proportions that it collapsed a portion of the ceiling. Few crystal singers could generate so much matter from a single seed.\n\nBut it wasn't the size of the piece that made the gathered crowd gasp. It was what the statue depicted. For it was a huge Tower of Voices, ringed with eyes. Something in Seirian's magic made the eyes open and shut, blinking as they stared at the audience. There was one eye for each spectator.\n\nWhile there was a murmur of confusion, it was scattered with applause. Some of the Ithell lecturers abstained from giving a score to the piece, believing some blasphemy had occurred, but Seren herself addressed them later that day in the real Tower of Voices. She told them that she found the piece to be beautiful, and that it came from a pure heart. She asked for it to be moved to the Max Guild, and that the lecturers welcome Seirian into the Light Dancers.\n\nBut they were late. Seirian returned to the Tower of Eyes that evening, once the crowds died down. He reverted the spire to a simpler form, feeling pride - and a little embarrassment - as he did so. For the first time, the elves of Prifddinas had seen what burned within him, instead of whatever else they had seen before. That was enough; he didn't want a moment's expression to become permanent. He didn't want something made from love to loom over everyone."
+        },
+        "stations": [
+          "Armour Bench"
         ],
         "step": 7,
         "band": 0,
@@ -32270,7 +34223,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "2 Rough Cloth"
+              "value": "2 rough cloth"
             },
             {
               "label": "Weight",
@@ -32329,7 +34282,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Penguin Body is an armour piece that is unlocked by studying the Tuxedo Patch vestige, which also unlocks the Penguin Legs.\n\nThe vestige can be purchased from the Façade's Front shop for 15.\n\n(Journal)\nThe penguin disguise is a success, Sir. We left it outside of the dwarven smith's house, and he took it inside. We have successfully infiltrated his dwelling.\n\nI must confess though, Sir, that we forgot to hide within the penguin disguise beforehand. This is a setback, but we can take positives from duping the dwarf and showing who is the intellectual superior."
+          "description": "A penguin body is an armour piece that is unlocked by studying the tuxedo patch vestige, which also unlocks the penguin legs.\n\nThe vestige can be purchased from the Façade's Front shop for 15.\n\n(Journal)\nThe penguin disguise is a success, Sir. We left it outside of the dwarven smith's house, and he took it inside. We have successfully infiltrated his dwelling.\n\nI must confess though, Sir, that we forgot to hide within the penguin disguise beforehand. This is a setback, but we can take positives from duping the dwarf and showing who is the intellectual superior."
         },
         "stations": [
           "Crafting Table"
@@ -32398,7 +34351,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Penguin Cape is a type of cape that is unlocked after studying the Prestigious Prototype vestige.\n\nThe vestige can be obtained through Façade's Front for 30.\n\n(Journal)\nRequisition Request: 1 Penguin Cape.\n\nReasoning: The humans seem to have a fascination with flappy cloth on their back. For full assimilation into human society, our own cape is requested. Ideally, it should have some form of special effect. If that is not possible, all cape-bearing penguins must shout \"I have activated my special effect\" and \"ooh, that special effect really saved me there\" on rotation. This is imperative.\n\nStrozzapretti has done her homework, and has reported that the capes also confer status on the owner. Those who wear capes demand more respect from their human brethren. I have asked her to experiment with wearing two capes to see if the effect is doubled. She is to report back tomorrow."
+          "description": "A penguin cape is a type of cape that is unlocked after studying the prestigious prototype vestige.\n\nThe vestige can be obtained through Façade's Front for 30.\n\n(Journal)\nRequisition Request: 1 Penguin Cape.\n\nReasoning: The humans seem to have a fascination with flappy cloth on their back. For full assimilation into human society, our own cape is requested. Ideally, it should have some form of special effect. If that is not possible, all cape-bearing penguins must shout \"I have activated my special effect\" and \"ooh, that special effect really saved me there\" on rotation. This is imperative.\n\nStrozzapretti has done her homework, and has reported that the capes also confer status on the owner. Those who wear capes demand more respect from their human brethren. I have asked her to experiment with wearing two capes to see if the effect is doubled. She is to report back tomorrow."
         },
         "stations": [
           "Crafting Table"
@@ -32497,7 +34450,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Penguin Helmet is an armour piece that is unlocked by studying the Coral Nubbin vestige.\n\nThe vestige can be purchased from the Façade's Front shop for 15.\n\n(Journal)\nThe results of the qualitative interrogation are on your desk, Sir.\n\nAs you know, we asked ten human prisoners about the latest round of penguin disguises. We asked them to score each disguise out of 10 in three categories: Unexpectedness, Likelihood of Discovery, and Ability to Confound. This gave each disguise a number out of 30. The higher the score, the more dastardly the disguise.\n\nThe executive summary, Sir, is that one disguise scored significantly higher than the others. It is the penguin suit, sir. There is no disguise more unexpected, more confounding, than a penguin disguised as a penguin. Humans simply cannot fathom it.\n\nI send you the helmet of the disguise, Sir, so that you can marvel at the audacity."
+          "description": "A penguin helmet is an armour piece that is unlocked by studying the coral nubbin vestige.\n\nThe vestige can be purchased from the Façade's Front shop for 15.\n\n(Journal)\nThe results of the qualitative interrogation are on your desk, Sir.\n\nAs you know, we asked ten human prisoners about the latest round of penguin disguises. We asked them to score each disguise out of 10 in three categories: Unexpectedness, Likelihood of Discovery, and Ability to Confound. This gave each disguise a number out of 30. The higher the score, the more dastardly the disguise.\n\nThe executive summary, Sir, is that one disguise scored significantly higher than the others. It is the penguin suit, sir. There is no disguise more unexpected, more confounding, than a penguin disguised as a penguin. Humans simply cannot fathom it.\n\nI send you the helmet of the disguise, Sir, so that you can marvel at the audacity."
         },
         "stations": [
           "Crafting Table"
@@ -32541,7 +34494,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 Rough Cloth"
+              "value": "1 rough cloth"
             },
             {
               "label": "Weight",
@@ -32600,7 +34553,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Penguin Legs are a set of armour that is unlocked by studying the Tuxedo Patch vestige, which also unlocks the Penguin Body.\n\nThe vestige can be purchased from the Façade's Front shop for 15.\n\n(Journal)\nThe dwarven smith is taunting us, Sir, and it cannot be allowed to continue. Not only has he claimed the penguin disguise, but he was seen WEARING it to a party. It is an insult beyond comprehension. Imagining his squat gingery legs stepping into our elegant form is enough to make me cough up dry bones.\n\nNow, if it were the legs of that tall human with the sword? That, I think you would agree, could be forgiven, Sir."
+          "description": "Penguin legs are a set of armour that is unlocked by studying the tuxedo patch vestige, which also unlocks the penguin body.\n\nThe vestige can be purchased from the Façade's Front shop for 15.\n\n(Journal)\nThe dwarven smith is taunting us, Sir, and it cannot be allowed to continue. Not only has he claimed the penguin disguise, but he was seen WEARING it to a party. It is an insult beyond comprehension. Imagining his squat gingery legs stepping into our elegant form is enough to make me cough up dry bones.\n\nNow, if it were the legs of that tall human with the sword? That, I think you would agree, could be forgiven, Sir."
         },
         "stations": [
           "Crafting Table"
@@ -32963,7 +34916,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Prayer Cape",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/Prayer_Cape.png?1c9f8",
         "tier": "",
         "tierRank": null,
         "chest": "armour",
@@ -32972,7 +34925,15 @@ window.WILDS_STORAGE = [
           "stats": [
             {
               "label": "Type",
-              "value": "Upcoming (not in the game yet)"
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Versions",
+              "value": "Regular, Trimmed"
             },
             {
               "label": "Melee defence",
@@ -32985,11 +34946,19 @@ window.WILDS_STORAGE = [
             {
               "label": "Magic defence",
               "value": "+2"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride."
             }
           ],
           "recipes": [
             {
-              "station": "Crafting Table",
+              "station": "Mystic Forge",
               "skills": [
                 {
                   "name": "Artisan",
@@ -33000,7 +34969,7 @@ window.WILDS_STORAGE = [
               "output": {
                 "name": "Prayer Cape",
                 "qty": 1,
-                "img": ""
+                "img": "https://dragonwilds.runescape.wiki/images/Prayer_Cape.png?1c9f8"
               },
               "unlock": ""
             }
@@ -33008,11 +34977,16 @@ window.WILDS_STORAGE = [
           "usedIn": [],
           "sources": [],
           "shops": [],
-          "perks": [],
-          "description": "The Prayer cape is an upcoming Cape of Accomplishment that may require 99 Prayer to craft and wear."
+          "perks": [
+            {
+              "name": "Prayer Cape",
+              "desc": "While worn, increases the recharge rate of Prayer Point charges."
+            }
+          ],
+          "description": "The Prayer cape is a Cape of Accomplishment that requires 99 Prayer to craft and wear.\n\nIt's Special Effect states: While worn, increases the recharge rate of Prayer Point charges."
         },
         "stations": [
-          "Crafting Table"
+          "Mystic Forge"
         ],
         "step": 7,
         "band": 0,
@@ -33403,7 +35377,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 animal bone"
+              "value": "1 bones"
             },
             {
               "label": "Weight",
@@ -33425,9 +35399,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 4,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Leather",
@@ -33507,7 +35481,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 animal bone"
+              "value": "1 bones"
             },
             {
               "label": "Weight",
@@ -33529,9 +35503,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 8,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Leather",
@@ -33556,6 +35530,576 @@ window.WILDS_STORAGE = [
         "stations": [
           "Crafting Table"
         ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Roving Scout Body",
+        "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+24"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+28"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+24"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "+44% Stealth Speed"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "-33% Ranged Attack Stamina Cost"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Weal Point Damage"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A lightweight body, styled after the ranger elves of Disgleiried."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Hard Leather",
+                  "qty": 10,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Padded Cloth",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Snapdragon",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snapdragon.png?6c8ad"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 30,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Roving Scout Body",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The roving scout body is a power level 4 Ranged piece that is crafted with an armour bench after unlocking the A Cuff With Wanderlust Vestige.\n\n(Journal)\nAs the elves approached Ashenfall on their ships, they sent out roving scouts. These were to make landfall at various points on the continent, to determine their suitability for a small settlement.\n\nA one-person boat arrived at an island at night. Its single oarsman was wary and decidedly unhopeful. This was not one of the more promising regions: it was dominated by a huge tower that was clearly made by a formidable power, and it bristled with magic and electricity. If the tower was unattended, then the island was chaotic and dangerous. If the tower WAS attended, then the inhabitants were to be feared. There was only a sliver of hope between those two possibilities: the owner of the tower may be a friend. So, one solitary elf arrived at night, hoping that the darkness would hide the rest of their fleet.\n\nThe brave general climbed a nearby steeple and lit a torch. They raised it above their heads and shouted to the tower. The message was memorised, agreed by the elves that morning: \"I am a visitor, brought to your island by the winds of Seren. Who lives here? Will you grant me hospitality?\"\n\nThere was a silence, and then a roaring laugh, joined by another and then another. Great wings beat in the darkness, and a form rose from the tower. The wings spanned such a distance that the light of the magic and electricity was eclipsed, if for a moment.\n\nThe brave general seated himself on the rock, knowing that his two questions had already been answered. The fleet silently moved on, turning their back on the tower. And the great winged being clawed down towards the general's steeple."
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Roving Scout Chaps",
+        "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+15"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+17"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+15"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "+44% Stealth Speed"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "-33% Ranged Attack Stamina Cost"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Weal Point Damage"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A lightweight chaps, styled after the ranger elves of Disgleiried."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Hard Leather",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Padded Cloth",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Snapdragon",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snapdragon.png?6c8ad"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Roving Scout Chaps",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The roving scout chaps is a power level 4 Ranged piece that is crafted with an armour bench after unlocking An Unseemly Seam Vestige.\n\n(Journal)\nAs the elves approached Ashenfall on their ships, they sent out roving scouts. These were to make landfall at various points on the continent, to determine their suitability for a small settlement.\n\nA contingent of small ships were sent to a gloomy-looking shore. From their moorings, the elves climbed some rocks and surveyed the region that they had found.\n\nThey were not prepared for the scene that greeted them. Wisps of mist surrounded and enveloped a human settlement. People convulsed on the floor, gripped in some kind of change - a horrid transformation. They screamed and stumbled, clawing at boulders, trying to dig their fingernails into sheer rock. Livestock screamed and plants withered. It was a massacre, yet with no enemy.\n\nSeveral of the elves dropped to their knees, heaving out their stomachs. Elves have a connection to the soil that few other races can understand, and to feel it being overcome and hollowed out made them nauseous. Their senses were buffeted with wave after wave of pain and sadness.\n\nThe scouts huddled together and returned to their boats. A fear gripped them: how far had this sickness spread? Was their promised land to be a damned place?"
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Roving Scout Cowl",
+        "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+10"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+11"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+10"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "+44% Stealth Speed"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "-33% Ranged Attack Stamina Cost"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Weal Point Damage"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A lightweight cowl, styled after the ranger elves of Disgleiried."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Hard Leather",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Padded Cloth",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Padded_Cloth.png?d4d9c"
+                },
+                {
+                  "name": "Snapdragon",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snapdragon.png?6c8ad"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Roving Scout Cowl",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The roving scout cowl is a power level 4 Ranged piece that is crafted with an armour bench after unlocking the The Forever Rolling Button vestige.\n\n(Journal)\nAs the elves approached Ashenfall on their ships, they sent out roving scouts. These were to make landfall at various points on the continent, to determine their suitability for a small settlement.\n\nOne dropped anchor at the foot of some mountains and found passage to a verdant, hopeful land. The scouts gripped each other tightly: this was precisely the kind of place that they had been searching for. The entire region was even ringed by mountains, making it defensible - a smart place to make a home. They made camp and resolved to return to the ships with the good news on the next day.\n\nBut overnight, they had a visitor. She woke the scout leader and asked that they rouse the others. The visitor was strikingly beautiful, elegant in her robes, and she filled them each with awe. Those who were old enough to remember Seren couldn't help but draw comparisons.\n\nThe visitor took the scout leader by the hand as she talked. The visitor was calm but added weight to her words. This region was for her people. Her people had been exposed to countless wars and death, and the region was her gift to them. She loved her people with all her heart.\n\nThe scout leader tensed as the visitor's grip clearly tightened. The visitor continued. She recognised who the elves were: they were good people, destined for greatness, and that they had seen their own share of war and death. But she could not let them stay here. For the sake of her people, and for the sake of the elves, she insisted that the elves forget this place. If they did not, then she would fight them with every drop of her essence. She grew brighter in that moment, shimmering in the light of Zanaris, before she left the party behind.\n\nThe roving scouts discussed their intentions in the morning. They would return to the fleet and tell their leader that the mountains hid a region that was covered in sand. There was no hope in this place."
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Royal Dragonhide Body",
+        "img": "https://dragonwilds.runescape.wiki/images/Royal_Dragonhide_Body.png?36d64",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "9"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+62"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+66"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+62"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "+40% Stealth Speed"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "-33% Ranged Attack Stamina Cost"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Weak Point Damage"
+            },
+            {
+              "label": "Durability",
+              "value": "1,750"
+            },
+            {
+              "label": "Weight",
+              "value": "12.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Queenslayer's Reward Pack",
+              "qty": "1",
+              "rarity": "1/11.8"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The royal dragonhide body is a power level 9 Ranged helm armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nWhere there are creatures of power, there are those who will worship them. Kuldra is no different.\n\nThere was once a garou named Plamasai. He bartered for the scales that had been shed by Kuldra. With enough of them in his keeping, he began to work his craft. He tanned the hides, sewing them together to form an armour. He wished to make something that approximated the form and beauty of Kuldra.\n\nPlamasai trembled with nerves as he entered the courtyard of people. He put a crate down and stepped on it, making sure that everyone could see the armour that he made for himself. Then he spoke, pouring his love for Kuldra into every word. He was not there to convert anyone to a particular cause: he just wanted a forum to articulate something that had been burning inside of him.\n\nHe talked for barely ten minutes before a hooded group of a few individuals clustered around him, and one of them stabbed him through the gaps in the armour. Like those who ransacked Kuldra’s scaled in the first place, they tore at his armour and took it for themselves."
+        },
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Royal Dragonhide Coif",
+        "img": "https://dragonwilds.runescape.wiki/images/Royal_Dragonhide_Coif.png?60c7d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "9"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "25"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "26"
+            },
+            {
+              "label": "Magic defence",
+              "value": "25"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "+40% Stealth Speed"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "-33% Ranged Attack Stamina Cost"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Weak Point Damage"
+            },
+            {
+              "label": "Durability",
+              "value": "1,750"
+            },
+            {
+              "label": "Weight",
+              "value": "6.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Queenslayer's Reward Pack",
+              "qty": "1",
+              "rarity": "1/11.8"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The royal dragonhide coif is a power level 9 Ranged helm armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nWhere there are creatures of power, there are those who will worship them. Kuldra is no different\n\nShe had shed her scaled for only the third time in her life. She pulled at the unwanted layer with her teeth, each head shearing off large swathes of the thick, shimmering matter. It was tossed aside without any consideration of who might want it or use it.\n\nLike vermin they came. A group of skulking hunched goblins and garou arrived at the pile and took from it. They grabbed in a panic, pushing and shoving each other as they suffed it under their arms. Then they scuttled away.\n\nMost stored it, stealing the odd moment where they could stare at it and feel somehow closer to Kuldra. They would touch and smell and taste. But there was one who had something approximating a plan."
+        },
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Royal Dragonhide Legs",
+        "img": "https://dragonwilds.runescape.wiki/images/Royal_Dragonhide_Legs.png?bb29e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Ranged Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "9"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+37"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+39"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+37"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "+40% Stealth Speed"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "-33% Ranged Attack Stamina Cost"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Weak Point Damage"
+            },
+            {
+              "label": "Durability",
+              "value": "1,750"
+            },
+            {
+              "label": "Weight",
+              "value": "9.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Queenslayer's Reward Pack",
+              "qty": "1",
+              "rarity": "1/11.8"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The royal dragonhide legs is a power level 9 Ranged helm armour piece. Unlike many other armour pieces in the game, this helmet is both uncraftable and has a passive full durability. It can only be obtained as a rare drop from the Queenslayer's reward pack.\n\n(Journal)\nWhere there are creatures of power, there are those who will worship them. Kuldra is no different.\n\nThe leader of the Five Acolytes wore the dragonhide armour that was stolen from Plamasai. There was no disagreement: she was the best of them.\n\nThe plan was made. The leader would wear the armour and step into the presence of Kuldra. The dragon would be overwhelmed by the beauty of the armour, be touched by the act of worship, and make the Five Acolytes her inner circle.\n\nDisgust wasn’t a feeling that Kuldra had experienced before, but she felt it as the leader of the Five Acolyte stepped into her chamber. She disliked the feeling, and vowed never to feel it again. The leader of the Five Acolyte, of course, never felt anything again. She was split in half and swallowed so that the blasphemous armour could never be seen again.\n\nFrom that moment on, Kuldra swallowed her sheddings, rather than leave them behind."
+        },
         "step": 7,
         "band": 0,
         "rank": 99
@@ -33702,6 +36246,351 @@ window.WILDS_STORAGE = [
         },
         "stations": [
           "Crafting Table"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Stoic Sentry Helmet",
+        "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+12"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+10"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+9"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-33% Block Stamina Cost"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+50% Crit Chance After Blocking"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Damage To Staggered Targets"
+            },
+            {
+              "label": "Durability",
+              "value": "1500"
+            },
+            {
+              "label": "Weight",
+              "value": "8.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A robust helmet, styled after the guards of Fynedfa."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Hard Leather",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Harralander",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harralander.png?68a6b"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 12,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Stoic Sentry Helmet",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The stoic sentry helmet is a power level 4 melee armour piece that is crafted with an armour bench after unlocking the Robust Stitches and Hems vestige.\n\n(Journal)\nGuarding the Homeward Shrine was a privilege tinged with shame. Only the greatest warriors became Stoic Sentries. They were chosen, and the post could not be denied. They would guard it as both an entrance and exit, but they could not move from it. They held firm, knowing that their battle, should they see one, would be the final one of the war.\n\nThe Stoic Sentries weren't always this way. When they were first formed as a division, their role was a symbol of opportunity. They would protect the Homeward Shrine as roving scouts entered the New Lands and explored what lay on the other side. The Sentries would be filled with optimism, eager to ask the returning scouts what lay on the other side. The scouts returned with new fruits, new herbs like ranarr and snape grass, and every day was a discovery. They would go home to their families with armfuls of bounty from the New Lands.\n\nIn that better time, the 'Home' of Homeward Shrine was out there, in the New Lands. The elves projected their future on that place, wondering when they might leave the region of Illumina completely."
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Stoic Sentry Platebody",
+        "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+30"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+24"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+23"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-33% Block Stamina Cost"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+50% Crit Chance After Blocking"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Damage To Staggered Targets"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "16.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A robust platebody, styled after the guards of Fynedfa."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 10,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Hard Leather",
+                  "qty": 5,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Harralander",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harralander.png?68a6b"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 30,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Stoic Sentry Platebody",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The stoic sentry platebody is a power level 4 melee armour piece that is crafted with an armour bench after unlocking the Stubbornly Stained Leather vestige.\n\n(Journal)\nGuarding the Homeward Shrine was a privilege tinged with shame. Only the greatest warriors became Stoic Sentries. They were chosen, and the post could not be denied. They would guard it as both an entrance and exit, but they could not move from it. They held firm, knowing that their battle, should they see one, would be the final one of the war.\n\nLife in Disgleiried had lost its colour in recent years. The fairies had gone, taking the name of Illumina with them, and the elves remained. But garou had arrived in their place, and they were haughty neighbours. The cat-people seemed to live for testing the boundaries between things: they would explore the limits of elven patience; they would encroach onto outpost territory to see what would generate a reaction. If they gained ground, they would smirk and push further.\n\nThe elves of the outpost knew what came next. Many of them had seen it before, in older lives.\n\nThe decision was made. The Stoic Sentries would be left to guard the outpost with blood and blade. But the other elves were to pass through the Homeward Shrine, to make a home in the New Lands. Though it had not been explored fully, it had shown itself to be a welcoming, beautiful place. They would make a good home there."
+        },
+        "stations": [
+          "Armour Bench"
+        ],
+        "step": 7,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Stoic Sentry Platelegs",
+        "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71",
+        "tier": "",
+        "tierRank": null,
+        "chest": "armour",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Melee Armour"
+            },
+            {
+              "label": "Power level",
+              "value": "4"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Melee defence",
+              "value": "+18"
+            },
+            {
+              "label": "Ranged defence",
+              "value": "+15"
+            },
+            {
+              "label": "Magic defence",
+              "value": "+14"
+            },
+            {
+              "label": "Set bonus 1",
+              "value": "-33% Block Stamina Cost"
+            },
+            {
+              "label": "Set bonus 2",
+              "value": "+50% Crit Chance After Blocking"
+            },
+            {
+              "label": "Set bonus 3",
+              "value": "+25% Damage To Staggered Targets"
+            },
+            {
+              "label": "Durability",
+              "value": "1,500"
+            },
+            {
+              "label": "Weight",
+              "value": "12.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A robust platelegs, styled after the guards of Fynedfa."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Armour Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 100
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 6,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Hard Leather",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Hard_Leather.png?d4d9c"
+                },
+                {
+                  "name": "Harralander",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harralander.png?68a6b"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 18,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Stoic Sentry Platelegs",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The stoic sentry platelegs is a power level 4 melee armour piece that is crafted with an armour bench after unlocking A Patch With Seren's Likeness vestige.\n\n(Journal)\nGuarding the Homeward Shrine was a privilege tinged with shame. Only the greatest warriors became Stoic Sentries. They were chosen, and the post could not be denied. They would guard it as both an entrance and exit, but they could not move from it. They held firm, knowing that their battle, should they see one, would be the final one of the war.\n\nIt all happened so suddenly. The Stoic Sentries had cleared out a garou camp that had strayed too close to the outpost, and were otherwise in good spirits. They had feasted, and the night shift had just begun their watch.\n\nBut the Midnight Burgeon did not come. The Midnight Burgeon was a confirmation from the other side of the Homeward Shrine that all was well. A Stoic Sentry from the New Lands would sing to the shrine, causing it to momentarily activate. On this side of the shrine, the Stoic Sentries would do the same. It was a simple handshake between the two sides to acknowledge that, yes, both were present and very much alive.\n\nThe general of the night-shift roused the day-shift general to discuss next steps. They performed the Burgeon several times on their side, but there was no reply. The day-shift general resolved to pass through the shrine. It was not their turn for the watch: they were not breaking their oath to remain and protect the outpost.\n\nBut before they could sing and initiate the transference, the Homeward Shrine burgeoned. But the shrine did not glow once and then return to normal: it remained active. Someone was coming through in the early hours of the morning. This was not protocol.\n\nThe alarms were sounded, and elves surrounded the Shrine, in armour and nightclothes. And through the Shrine came dozens of elves. Wounded were slung over shoulders. Blood smeared faces and armour. The Stoic Sentries from the New Lands had been attacked, and the elf leader had been taken."
+        },
+        "stations": [
+          "Armour Bench"
         ],
         "step": 7,
         "band": 0,
@@ -35641,7 +38530,13 @@ window.WILDS_STORAGE = [
             {
               "name": "Inspiring Ring of Prayer",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Prayer.png?18c9e",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Symbol of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d",
               "station": "Jeweler's Bench"
             }
           ],
@@ -36430,7 +39325,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Special effect",
-              "value": "Increases DAMAGE but reduces HEALTH while worn"
+              "value": "SPECIAL EFFECT Slightly increases the recharge rate of Prayer Point Charges ZAMORAK ALIGNMENT Removes the max health Penalty when using the Zamorak's Wrath prayer."
             },
             {
               "label": "Carry weight",
@@ -36438,7 +39333,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Durability",
-              "value": "2500"
+              "value": "2,500"
             },
             {
               "label": "Repair cost",
@@ -36496,11 +39391,18 @@ window.WILDS_STORAGE = [
               "unlock": "Corroded Jewellery"
             }
           ],
-          "usedIn": [],
+          "usedIn": [
+            {
+              "name": "Gilded Unholy Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Unholy_Sanctifier.png?f117c",
+              "station": "Build Menu"
+            }
+          ],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The unholy symbol is an amulet that can be crafted at a jeweler's bench. It provides a 15% increase in damage for all combat styles, but reduces health by 15%.\n\nThe vestige for the unholy symbol can be unlocked via the quest Wanted! that is given by Vannaka in Dowdun Reach.\n\n(Journal)\nFor those who wish to keep Zamorak close to their heart, we give you the unholy symbol. To complete the look, we recommend a black top, eyeliner, sticking your tongue out and making Zamorak horns with your hands."
+          "description": "The unholy symbol is an amulet that can be crafted at a jeweler's bench. It provides an increased passive Prayer Point recharge rate. It also removes the Max Health penalty when using the Zamorak's Wrath prayer.\n\nThe vestige for the unholy symbol can be unlocked via the quest Wanted! that is given by Vannaka in Dowdun Reach.\n\n(Journal)\nFor those who wish to keep Zamorak close to their heart, we give you the unholy symbol. To complete the look, we recommend a black top, eyeliner, sticking your tongue out and making Zamorak horns with your hands."
         },
         "stations": [
           "Jeweler's Bench"
@@ -37402,7 +40304,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Inspiring Ring of Prayer",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Prayer.png?18c9e",
         "tier": "",
         "tierRank": null,
         "chest": "jewellery",
@@ -37460,7 +40362,7 @@ window.WILDS_STORAGE = [
               "output": {
                 "name": "Inspiring Ring of Prayer",
                 "qty": 1,
-                "img": ""
+                "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Prayer.png?18c9e"
               },
               "unlock": ""
             }
@@ -37630,7 +40532,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Pescaling Amulet is an amulet that increase the chance of catching pristine fish by 5%.\n\nThe recipe is unlocked by purchasing and studying the Brine-Soaked Bauble vestige from the Façade's Front shop for 15.\n\n(Journal)\n\"Our formidable R&D department have discovered how a penguin may wear jewellery WITHOUT resorting to rings. They have invented something called the AMULET, and it brings all of the benefits of a ring, but without having to sew on clumsy human fingers. Its effect is somewhat different, but no less powerful.\n\nThis is yet another example of penguin ingenuity and intellectual dominance. Praise Acheron that you won the genetic lottery and were born a penguin!"
+          "description": "A Pescaling amulet is an amulet that increase the chance of catching pristine fish by 5%.\n\nThe recipe is unlocked by purchasing and studying the brine-soaked bauble vestige from the Façade's Front shop for 15.\n\n(Journal)\n\"Our formidable R&D department have discovered how a penguin may wear jewellery WITHOUT resorting to rings. They have invented something called the AMULET, and it brings all of the benefits of a ring, but without having to sew on clumsy human fingers. Its effect is somewhat different, but no less powerful.\n\nThis is yet another example of penguin ingenuity and intellectual dominance. Praise Acheron that you won the genetic lottery and were born a penguin!"
         },
         "stations": [
           "Crafting Table"
@@ -37708,7 +40610,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Pescaling Ring is a ring that reduces slowing down and reeling fish by 5 to 15%.\n\nThe recipe is unlocked by purchasing and studying the Brine-Soaked Band vestige from the Façade's Front shop for 15.\n\n(Journal)\nComrades! I have had it up to here with your complaints about the Pescaling Ring and how it does not fit onto your flippers! If the pitiful humans can wear rings on their protuberances then penguins can do the same. To claim otherwise is to say that penguins are less than humans, and that is punishable by DEATH.\n\nWear your ring with pride, comrades. Bunch your flippers, crush it onto your beaks, or swallow it whole. We are proud, ring-bearing people!"
+          "description": "A Pescaling ring is a ring that reduces slowing down and reeling fish by 5 to 15%.\n\nThe recipe is unlocked by purchasing and studying the brine-soaked band vestige from the Façade's Front shop for 15.\n\n(Journal)\nComrades! I have had it up to here with your complaints about the Pescaling Ring and how it does not fit onto your flippers! If the pitiful humans can wear rings on their protuberances then penguins can do the same. To claim otherwise is to say that penguins are less than humans, and that is punishable by DEATH.\n\nWear your ring with pride, comrades. Bunch your flippers, crush it onto your beaks, or swallow it whole. We are proud, ring-bearing people!"
         },
         "stations": [
           "Crafting Table"
@@ -37813,7 +40715,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Ring of Devotion",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Devotion.png?81260",
         "tier": "",
         "tierRank": null,
         "chest": "jewellery",
@@ -37865,7 +40767,7 @@ window.WILDS_STORAGE = [
               "output": {
                 "name": "Ring of Devotion",
                 "qty": 1,
-                "img": ""
+                "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Devotion.png?81260"
               },
               "unlock": ""
             }
@@ -37873,8 +40775,13 @@ window.WILDS_STORAGE = [
           "usedIn": [],
           "sources": [],
           "shops": [],
-          "perks": [],
-          "description": "The Ring of Devotion is a ring that can be crafted at a crafting table. While equipped, the ring increases max prayer point charges by 1."
+          "perks": [
+            {
+              "name": "Ring of Devotion",
+              "desc": "Increase max Prayer Point Charges by 1"
+            }
+          ],
+          "description": "The ring of devotion is a ring that can be crafted at a crafting table. While equipped, the ring increases max prayer point charges by 1.\n\n(Journal)\nIf you think that a simple ring of devotion might improve your abilities at Prayer, then you might have a Prayer Point.\n\nA bit of clerical humour for you there."
         },
         "stations": [
           "Crafting Table"
@@ -37964,7 +40871,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The ring of life is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players automatic teleportation to their bed or bed roll upon reaching 10% health. Once that happens, the ring becomes broken, requiring 2 Vault Core to repair. The player can save the repair cost of 2 Vault Cores by using magical mending upgrade requiring 90 Artisan on the ring. The recipe is unlocked through Death's Exchange for 800 soul fragments.\n\nThe ring is particularly useful playing in hard mode, as to not lose earned experience points in all skills when dying.\n\n*Note that the ring will currently save you from death no matter the amount of damage you take and will reduce your lifepoints to 1.\n\n(Journal)\nHarold has a job for you and won’t let something as trivial as your expired mortality get in the way. This piece of enchanted jewellery is primed to go off when you’re about to land on Death’s list, whisking you away to safety before the scythe needs to be swung.\n\nThere are many sorcerers that have studied these rings for years, going slowly mad as they try to uncover the secrets of immortality. If they could just learn the methods by which this ring operates, they could extend their lives indefinitely.\n\nOnly one wizard ever actually learned this secret, but he forgot the method by which this ring works, for it teleports you at the moment of your death. As the ring does not stop the aging process, this unfortunate mage now spends his eternity in perpetual teleportation – hurled through the abyss, never to take form again."
+          "description": "The ring of life is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players automatic teleportation to their bed or bed roll upon reaching 10% health. Once that happens, the ring becomes broken, requiring 2 Vault Core to repair. The player can save the repair cost of 2 Vault Cores by using magical mending upgrade requiring 90 Artisan on the ring. The recipe is unlocked through Death's Exchange for 800 soul fragments.\n\nThe ring is particularly useful when playing in hard mode, so as not to lose earned experience points in all skills when dying.\n\nNote that the ring will currently save you from death no matter the amount of damage you take and will reduce your lifepoints to 1.\n\n(Journal)\nHarold has a job for you and won’t let something as trivial as your expired mortality get in the way. This piece of enchanted jewellery is primed to go off when you’re about to land on Death’s list, whisking you away to safety before the scythe needs to be swung.\n\nThere are many sorcerers that have studied these rings for years, going slowly mad as they try to uncover the secrets of immortality. If they could just learn the methods by which this ring operates, they could extend their lives indefinitely.\n\nOnly one wizard ever actually learned this secret, but he forgot the method by which this ring works, for it teleports you at the moment of your death. As the ring does not stop the aging process, this unfortunate mage now spends his eternity in perpetual teleportation – hurled through the abyss, never to take form again."
         },
         "stations": [
           "Jeweler's Bench"
@@ -38058,6 +40965,93 @@ window.WILDS_STORAGE = [
         },
         "stations": [
           "Jeweler's Bench"
+        ],
+        "step": 1,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ring of Retribution",
+        "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Retribution.png?c26de",
+        "tier": "",
+        "tierRank": null,
+        "chest": "jewellery",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Trinket"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A ring filled with fury it can barely contain."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Crafting Table",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 0
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Clay Mould",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Mould.png?6b36b"
+                },
+                {
+                  "name": "Gold Bar",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Gold_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Ruby",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ruby.png?8aec0"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Ring of Retribution",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Retribution.png?c26de"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [
+            {
+              "name": "Ring of Retribution",
+              "desc": "When your health falls below a certain amount after taking damage, enemies around you are dealt damage.; The ring will break after each use."
+            }
+          ],
+          "description": "The ring of retribution is a ring that can be crafted at a jeweler's bench. When the player's health is below 50%, enemies who attack within a 3-metre radius of the player will be dealt 50 damage, knocking them down except bosses and minibosses.\n\n(Journal)\nMost religions have a policy on forgiveness. They will make a vague gesture towards forgiving thy neighbour, carrying no grievances, or other such. But dig around a bit, and you will find that those same religions have a taste for 'retribution'. They'll have trinkets and weapons that rain holy revenge on an opponent, like this one.\n\nPick a lane, eh?"
+        },
+        "stations": [
+          "Crafting Table"
         ],
         "step": 1,
         "band": 0,
@@ -38853,6 +41847,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Medium_Awning_Roof_%28Red%29.png?0905e",
               "station": "Build Menu"
+            },
+            {
+              "name": "Wintumber Wreath",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -39203,7 +42203,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Pristine Snivelling Sardines are a Power Level 2 fish and is a rare type of snivelling sardines that players can catch from Rod Fishing Spots in Umbral Sands."
+          "description": "Pristine snivelling sardines are a power level 2 fish and is a rare type of snivelling sardines that players can catch from rod fishing spots in Umbral Sands."
         },
         "stations": [
           "Compost Bin"
@@ -39660,6 +42660,21 @@ window.WILDS_STORAGE = [
               "source": "Net Fishing Spot",
               "qty": "3",
               "rarity": "10/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "60/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "2",
+              "rarity": "30/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "3",
+              "rarity": "10/100"
             }
           ],
           "shops": [],
@@ -39829,7 +42844,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Snivelling Sardine is a quest item that players will first need to catch during the quest, A Reel Downer. A yew rod and agony auntchovy are required to catch the snivelling sardine near Taliesin - The Fisher.\n\n(Journal)\nSardines travel in large shoals but even in the biggest communities, a poor fish can still feel lonely. Everyone feels better after a little cry."
+          "description": "A snivelling sardine is a quest item that players will first need to catch during the quest, A Reel Downer. A yew rod and agony auntchovy are required to catch the snivelling sardine near Taliesin - The Fisher.\n\n(Journal)\nSardines travel in large shoals but even in the biggest communities, a poor fish can still feel lonely. Everyone feels better after a little cry."
         },
         "stations": [
           "Campfire",
@@ -40079,7 +43094,74 @@ window.WILDS_STORAGE = [
               "value": "Tasty fruit."
             }
           ],
-          "recipes": [],
+          "recipes": [
+            {
+              "station": "",
+              "skills": [
+                {
+                  "name": "Cooking",
+                  "xp": 15
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Bones",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
+                }
+              ],
+              "output": {
+                "name": "Peach",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "",
+              "skills": [
+                {
+                  "name": "Cooking",
+                  "xp": 15
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Undead Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
+                }
+              ],
+              "output": {
+                "name": "Peach",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "",
+              "skills": [
+                {
+                  "name": "Cooking",
+                  "xp": 15
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Small Bones",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
+                }
+              ],
+              "output": {
+                "name": "Peach",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d"
+              },
+              "unlock": ""
+            }
+          ],
           "usedIn": [
             {
               "name": "Bowl of Peaches",
@@ -40127,7 +43209,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Peaches are a consumable food item that provides 15 sustenance. They are also a Power Level 3 ingredient, which means they can be cooked at a campfire or grill into dried peach starting at Cooking level 27, and not burnt into burnt peach at level 41. They can also be used to make bowl of peaches. They can be transmuted by casting Bones to Peaches on animal bones.\n\n(Journal)\nTry not to think too hard about the nature of transmutation as you consume this fruit. It's sweet, juicy and the pseudo-necromantic origins are only a little disturbing. Oh, sure, it tastes nice and it goes surprisingly well in a crumble, but it's a little unsettling when you get that unexpected crunch.\n\nBest not to think about it. Ignorance is bliss."
+          "description": "Peaches are a consumable food item that provides 15 sustenance. They are also a Power Level 3 ingredient, which means they can be cooked at a campfire or grill into dried peach starting at Cooking level 27, and not burnt into burnt peach at level 41. They can also be used to make bowl of peaches. They can be transmuted by casting Bones to Peaches on small Bones, bones, or undead bone.\n\n(Journal)\nTry not to think too hard about the nature of transmutation as you consume this fruit. It's sweet, juicy and the pseudo-necromantic origins are only a little disturbing. Oh, sure, it tastes nice and it goes surprisingly well in a crumble, but it's a little unsettling when you get that unexpected crunch.\n\nBest not to think about it. Ignorance is bliss."
         },
         "step": 3,
         "band": 0,
@@ -40338,11 +43420,26 @@ window.WILDS_STORAGE = [
               "source": "Net Fishing Spot",
               "qty": "3",
               "rarity": "10/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "60/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "2",
+              "rarity": "30/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "3",
+              "rarity": "10/100"
             }
           ],
           "shops": [],
           "perks": [],
-          "description": "Raw anchovies are a Power Level 3 raw ingredient, which means they can be cooked at a campfire or grill into seared anchovies starting at Cooking level 27, and not burnt into burnt anchovies at level 41. They can also be used to make anchovy bait. They can be gathered from net fishing spots with at least a wool net in Fractured Plains and Stormtouched Highlands.\n\n(Journal)\nSurprisingly good on pizza, these salty little fishes are a popular delicacy across Gielinor.\n\nYou could eat these by the handful if you didn’t mind the crunch. Traditionally cured in brine and turned into a deliciously salty snack. Goes very well on pizzas."
+          "description": "Raw anchovies are a Power Level 3 raw ingredient, which means they can be cooked at a campfire or grill into seared anchovies starting at Cooking level 27, and not burnt into burnt anchovies at level 41. They can also be used to make anchovy bait. They can be gathered from net fishing spots with at least a wool net in Fractured Plains, Stormtouched Highlands, and at the Scorned Wilderness.\n\n(Journal)\nSurprisingly good on pizza, these salty little fishes are a popular delicacy across Gielinor.\n\nYou could eat these by the handful if you didn’t mind the crunch. Traditionally cured in brine and turned into a deliciously salty snack. Goes very well on pizzas."
         },
         "step": 3,
         "band": 0,
@@ -40676,7 +43773,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-3",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -40763,7 +43860,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Bawling Beltfish is a quest item obtained during the quest, A Reel Downer. Players can only obtain the bawling beltfish with a yew rod and agony auntchovy in a rod fishing spot within Umbral Sands.\n\n(Journal)\nRaw Beltfish are a tricky customer. Itsmisspelled \"It's tough, but even the toughest fish need a good cry sometimes. Don't let their dark eyes fool you. One harsh word and it'll be blubbering with the best of them."
+          "description": "A bawling beltfish is a quest item obtained during the quest, A Reel Downer. Players can only obtain the bawling beltfish with a yew rod and agony auntchovy in a rod fishing spot within Umbral Sands.\n\n(Journal)\nRaw Beltfish are a tricky customer. Itsmisspelled \"It's tough, but even the toughest fish need a good cry sometimes. Don't let their dark eyes fool you. One harsh word and it'll be blubbering with the best of them."
         },
         "step": 3,
         "band": 0,
@@ -40948,7 +44045,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Depressed Desert Sole is a quest item that is obtained during the quest, A Reel Downer. Players will need a yew rod and agony auntchovy in their inventory whilst in Umbral Sands to catch a depressed desert sole.\n\n(Journal)\nFor a flatfish without much weight to it, the desert sole can’t half wail! It’s especially melancholic around this time of year. Best to stand back and let it cry itself out. You’d think something that spends its life at the bottom would be used to feeling low."
+          "description": "A depressed desert sole is a quest item that is obtained during the quest, A Reel Downer. Players will need a yew rod and agony auntchovy in their inventory whilst in Umbral Sands to catch a depressed desert sole.\n\n(Journal)\nFor a flatfish without much weight to it, the desert sole can’t half wail! It’s especially melancholic around this time of year. Best to stand back and let it cry itself out. You’d think something that spends its life at the bottom would be used to feeling low."
         },
         "stations": [
           "Campfire",
@@ -41066,7 +44163,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Pristine Depressed Desert Soles are a Power Level 7 fish and is a rare type of bawling beltfishes that players can catch from Rod Fishing Spots in Umbral Sands."
+          "description": "Pristine depressed desert soles are a power level 7 fish and is a rare type of bawling beltfishes that players can catch from rod fishing spots in Umbral Sands."
         },
         "stations": [
           "Ultra Compost Bin"
@@ -41175,7 +44272,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Pristine Depressed Desert Soles are a Power Level 7 fish and is a rare type of raw desert soles that players can catch from Rod Fishing Spots in Umbral Sands."
+          "description": "Pristine depressed desert soles are a power level 7 fish and is a rare type of raw desert soles that players can catch from rod fishing spots in Umbral Sands."
         },
         "stations": [
           "Ultra Compost Bin"
@@ -41331,6 +44428,11 @@ window.WILDS_STORAGE = [
               "source": "Net Fishing Spot",
               "qty": "1",
               "rarity": "1.5/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1.5/100"
             }
           ],
           "shops": [],
@@ -41377,7 +44479,12 @@ window.WILDS_STORAGE = [
             {
               "source": "Net Fishing Spot",
               "qty": "1",
-              "rarity": "Unknown"
+              "rarity": "1.5/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1.5/100"
             }
           ],
           "shops": [],
@@ -41855,6 +44962,21 @@ window.WILDS_STORAGE = [
               "source": "Net Fishing Spot",
               "qty": "3",
               "rarity": "10/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "60/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "2",
+              "rarity": "30/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "3",
+              "rarity": "10/100"
             }
           ],
           "shops": [],
@@ -42050,6 +45172,21 @@ window.WILDS_STORAGE = [
               "source": "Net Fishing Spot",
               "qty": "3",
               "rarity": "10/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "60/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "2",
+              "rarity": "30/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "3",
+              "rarity": "10/100"
             }
           ],
           "shops": [],
@@ -42143,6 +45280,21 @@ window.WILDS_STORAGE = [
             },
             {
               "source": "Net Fishing Spot",
+              "qty": "3",
+              "rarity": "10/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "60/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "2",
+              "rarity": "30/100"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
               "qty": "3",
               "rarity": "10/100"
             }
@@ -42499,7 +45651,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "An Inconsolable Catfish is a quest item that is obtained during the quest, A Reel Downer. Players will need a yew rod and agony auntchovy in their inventory whilst near a rod fishing spot in Umbral Sands.\n\n(Journal)\nYou’re going to struggle to prepare this properly if it can’t stop crying! Make sure you have a very sharp knife and several packs of tissues. Try not to get attached, it’s already having trouble letting go."
+          "description": "An inconsolable catfish is a quest item that is obtained during the quest, A Reel Downer. Players will need a yew rod and agony auntchovy in their inventory whilst near a rod fishing spot in Umbral Sands.\n\n(Journal)\nYou’re going to struggle to prepare this properly if it can’t stop crying! Make sure you have a very sharp knife and several packs of tissues. Try not to get attached, it’s already having trouble letting go."
         },
         "step": 3,
         "band": 0,
@@ -42558,7 +45710,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Pristine Inconsolable Catfishes are a Power Level 4 fish and is a rare type of inconsolable catfishes that players can catch from Rod Fishing Spots in Umbral Sands."
+          "description": "Pristine Inconsolable Catfishes are a power level 4 fish and is a rare type of inconsolable catfishes that players can catch from rod fishing spots in Umbral Sands."
         },
         "stations": [
           "Super Compost Bin"
@@ -42818,6 +45970,18 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Strong_Tea.png?900ec",
               "station": "Cooking Range"
+            },
+            {
+              "name": "Holy Water",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2",
+              "station": "Sanctifier"
+            },
+            {
+              "name": "Holy Water",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2",
+              "station": "Gilded Sanctifier"
             }
           ],
           "sources": [],
@@ -43679,7 +46843,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Weight",
-              "value": "1.0 kg"
+              "value": "0.2 kg"
             },
             {
               "label": "Stack limit",
@@ -45282,7 +48446,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1-2",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -45767,7 +48931,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -56423,7 +59587,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Burnt Cactus Steak is a burnt version of the seared cactus steak, giving players 20 soulscourge when eaten."
+          "description": "A burnt cactus steak is a burnt version of the seared cactus steak, giving players 20 Soulscourge when eaten."
         },
         "stations": [
           "Campfire",
@@ -56866,9 +60030,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Marrentil.png?7b31d"
                 },
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 },
                 {
                   "name": "Clay Vessel",
@@ -56939,7 +60103,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Weak Focused Attack potion grants the perk Focused Attack, which provides a 5-minute (300-second) +15% XP boost for the Attack skill. It is made with marrentil, small animal fang, and clay vessel in a brewing cauldron.\n\n(Journal)\nThis potion streamlines your vision and hones your reflexes. Your synapses surge with clarity and you find it easier to understand the nuance of the blade.\n\nThe Wild Knights relied heavily on these potions to train their new fighters during the decline of the Guthixian faith. With fewer numbers, it became more important to teach people quickly."
+          "description": "Weak Focused Attack potion grants the perk Focused Attack, which provides a 5-minute (300-second) +15% XP boost for the Attack skill. It is made with marrentil, small bones, and clay vessel in a brewing cauldron.\n\n(Journal)\nThis potion streamlines your vision and hones your reflexes. Your synapses surge with clarity and you find it easier to understand the nuance of the blade.\n\nThe Wild Knights relied heavily on these potions to train their new fighters during the decline of the Guthixian faith. With fewer numbers, it became more important to teach people quickly."
         },
         "stations": [
           "Brewing Cauldron"
@@ -57424,9 +60588,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Marrentil.png?7b31d"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Clay Vessel",
@@ -57497,7 +60661,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Weak Focused Mining potion grants the perk Focused Mining, which provides a 5-minute (300-second) +15% XP boost for the Mining skill. It is made with marrentil, animal bone, and clay vessel in a brewing cauldron.\n\n(Journal)\nThis potion makes it easier to swing a pickaxe. Your muscles are more relaxed and able to handle greater strain, making it easier to strike at the ore, learning its weak points.\n\nDruids used to whip up huge batches of this for visiting dwarves, who would mix it with beer for dubious results."
+          "description": "Weak Focused Mining potion grants the perk Focused Mining, which provides a 5-minute (300-second) +15% XP boost for the Mining skill. It is made with marrentil, bones, and clay vessel in a brewing cauldron.\n\n(Journal)\nThis potion makes it easier to swing a pickaxe. Your muscles are more relaxed and able to handle greater strain, making it easier to strike at the ore, learning its weak points.\n\nDruids used to whip up huge batches of this for visiting dwarves, who would mix it with beer for dubious results."
         },
         "stations": [
           "Brewing Cauldron"
@@ -59555,7 +62719,7 @@ window.WILDS_STORAGE = [
               "desc": "NEGATES and grants RESISTANCE to POISON effects"
             }
           ],
-          "description": "An antipoison potion applies the perk Antipoison II, which removes Poison effects and grants 66% resistance from future Poison effects, compared to 33% resistance from Antipoison. It is crafted with irit, poison ichor, and glass vessel.\n\n(Journal)\nJust because you're protected by antipoison, it doesn't mean that you should start glugging poison or poking yourself with poison-tipped arrows. Your body still needs to get rid of that poison, and it's not pleasant on the exit."
+          "description": "An antipoison potion applies the perk Antipoison II, which removes Poison effects and grants 66% resistance from future Poison effects, compared to 33% resistance from Lesser Antipoison. It is crafted with irit, poison ichor, and glass vessel.\n\n(Journal)\nJust because you're protected by antipoison, it doesn't mean that you should start glugging poison or poking yourself with poison-tipped arrows. Your body still needs to get rid of that poison, and it's not pleasant on the exit."
         },
         "stations": [
           "Brewing Cauldron"
@@ -59801,9 +62965,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Irit.png?ad481"
                 },
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 },
                 {
                   "name": "Glass Vessel",
@@ -59841,7 +63005,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Focused Attack potion grants the perk Focused Attack II, which provides a 5-minute (300-second) +30% XP boost for the Attack skill. It is made with an irit, a small animal fang, and a glass vessel in a brewing cauldron."
+          "description": "Focused Attack potion grants the perk Focused Attack II, which provides a 5-minute (300-second) +30% XP boost for the Attack skill. It is made with an irit, small bones, and a glass vessel in a brewing cauldron."
         },
         "stations": [
           "Brewing Cauldron"
@@ -60100,7 +63264,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Glass Vessel",
@@ -60788,7 +63952,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -60856,7 +64020,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -60919,7 +64083,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -60987,7 +64151,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -61055,7 +64219,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -61118,7 +64282,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -61181,7 +64345,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -61249,7 +64413,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -61312,7 +64476,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -61884,9 +65048,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Clean_Water.png?514e3"
                 },
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 }
               ],
               "output": {
@@ -61911,9 +65075,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Clean_Water.png?514e3"
                 },
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 }
               ],
               "output": {
@@ -61956,7 +65120,7 @@ window.WILDS_STORAGE = [
               "desc": "REDUCES the STAMINA cost of DODGING by 33%"
             }
           ],
-          "description": "Evasive infusion is a consumable drink item that provides 40 hydration and grants the perk Evasion, which reduces the stamina cost of dodging by 33% for 300 seconds. It is made with clean water and small animal fang in a stone range or a cooking range. However, a player must first interact with a stone range to learn the recipe.\n\n(Journal)\nSmaller creatures can be annoyingly good at getting out of harm's way. When boiling water infused with a small fang belonging to one of these critters, the evasive essence is pulled into the clean water, allowing the drinker to benefit from it."
+          "description": "Evasive infusion is a consumable drink item that provides 40 hydration and grants the perk Evasion, which reduces the stamina cost of dodging by 33% for 300 seconds. It is made with clean water and small bones in a stone range or a cooking range. However, a player must first interact with a stone range to learn the recipe.\n\n(Journal)\nSmaller creatures can be annoyingly good at getting out of harm's way. When boiling water infused with a small fang belonging to one of these critters, the evasive essence is pulled into the clean water, allowing the drinker to benefit from it."
         },
         "stations": [
           "Stone Range",
@@ -62020,9 +65184,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Clean_Water.png?514e3"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Harralander",
@@ -62052,9 +65216,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Clean_Water.png?514e3"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Harralander",
@@ -62102,7 +65266,7 @@ window.WILDS_STORAGE = [
               "desc": "REDUCES the STAMINA cost of PHYSICAL ATTACKS by 33%"
             }
           ],
-          "description": "Ferocious infusion is a consumable drink item that provides 40 hydration and grants the perk Ferocious Fighter, which reduces the stamina cost of physical attacks by 33% for 300 seconds. It is made with clean water, animal bone, and harralander in a stone range or cooking range. It can be learned after unlocking Teamonger at level 14 Cooking, and requires interacting with a stone range (not a cooking range) first.\n\n(Journal)\nBoiling away the tainted material in the water, while infusing it with an animal bone, causes the mixture to draw in some of the primal resonance of the bone. Drinking the infusion temporarily allows the drinker to feel some of that animalistic ferocity."
+          "description": "Ferocious infusion is a consumable drink item that provides 40 hydration and grants the perk Ferocious Fighter, which reduces the stamina cost of physical attacks by 33% for 300 seconds. It is made with clean water, bones, and harralander in a stone range or cooking range. It can be learned after unlocking Teamonger at level 14 Cooking, and requires interacting with a stone range (not a cooking range) first.\n\n(Journal)\nBoiling away the tainted material in the water, while infusing it with an animal bone, causes the mixture to draw in some of the primal resonance of the bone. Drinking the infusion temporarily allows the drinker to feel some of that animalistic ferocity."
         },
         "stations": [
           "Stone Range",
@@ -62531,7 +65695,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Stack limit",
-              "value": "50"
+              "value": "99"
             },
             {
               "label": "Description",
@@ -62695,7 +65859,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Stack limit",
-              "value": "99"
+              "value": "50"
             },
             {
               "label": "Description",
@@ -62735,7 +65899,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Super Focused Agility potion grants the perk Focused Agility II, which provides a 10-minute (600-second) +30% XP boost for the Agility skill. It is made by using a Focused Agility potion in an imbuing barrel.\n\n(Journal)\nThis potion gives you lumber tunnel vision, where the tunnel is made of tasteful wood rather than bricks. All there is - aside from the tunnel - is you and the tree, mano et arboro. One of the greatest, most heated rivalries of all time."
+          "description": "Super Focused Agility potion grants the perk Focused Agility II, which provides a 10-minute (600-second) +30% XP boost for the Agility skill. It is made by using a Focused Agility potion in an imbuing barrel. Unlike other super focused potions who stack to 99, this one stacks to 50 max\n\n(Journal)\nThis potion gives you lumber tunnel vision, where the tunnel is made of tasteful wood rather than bricks. All there is - aside from the tunnel - is you and the tree, mano et arboro. One of the greatest, most heated rivalries of all time."
         },
         "stations": [
           "Imbuing Barrel"
@@ -63345,7 +66509,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Stack limit",
-              "value": "99"
+              "value": "50"
             },
             {
               "label": "Description",
@@ -63391,7 +66555,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Super Focused Runecrafting potion grants the perk Focused Runecrafting II, which provides a 10-minute (600-second) +30% XP boost for the Runecrafting skill. It is made by using a Focused Runecrafting potion in an imbuing barrel.\n\n(Journal)\nI once met a magician and runecrafter who managed to heighten her senses through super focused runecrafting potions. Her party trick was to apply a blindfold and be handed several runes. She could tell you the exact runes by licking, sniffing and fondling the stones. I'm not entirely sure whether this was an ability gained from the potion, or if she was just oddly aware of the properties of runes.\n\nA bit of a downside was that, if you made her a meal, drink or even passed close to her, she would say \"ooh, that tastes a bit of air runes\" or \"you smell like a law rune\". It's hard to know what to do with that information."
+          "description": "Super Focused Runecrafting potion grants the perk Focused Runecrafting II, which provides a 10-minute (600-second) +30% XP boost for the Runecrafting skill. It is made by using a Focused Runecrafting potion in an imbuing barrel. Unlike any other super focused potions, this potion stacks to 50 as of current patch.\n\n(Journal)\nI once met a magician and runecrafter who managed to heighten her senses through super focused runecrafting potions. Her party trick was to apply a blindfold and be handed several runes. She could tell you the exact runes by licking, sniffing and fondling the stones. I'm not entirely sure whether this was an ability gained from the potion, or if she was just oddly aware of the properties of runes.\n\nA bit of a downside was that, if you made her a meal, drink or even passed close to her, she would say \"ooh, that tastes a bit of air runes\" or \"you smell like a law rune\". It's hard to know what to do with that information."
         },
         "stations": [
           "Imbuing Barrel"
@@ -63697,7 +66861,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             }
           ],
           "shops": [],
@@ -63764,7 +66928,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
-              "rarity": "1/26.5"
+              "rarity": "1/28.9"
             },
             {
               "source": "A Reel Downer Reward Pack",
@@ -63940,6 +67104,58 @@ window.WILDS_STORAGE = [
         "stations": [
           "Brewing Cauldron"
         ],
+        "step": 3,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "Tome of Agility - Vol 2",
+        "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Agility_-_Vol_2.png?5daa7",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Tome"
+            },
+            {
+              "label": "Released",
+              "value": "29 July 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A book filled with knowledge on how to move more efficiently. Awards a decent amount of Agility XP."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "1",
+              "rarity": "1/11.9"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/28.9"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Tome of Agility - Vol 2 is a skill tome that can be found occasionally through gameplay. When read, the tome gives 400 Agility experience."
+        },
         "step": 3,
         "band": 0,
         "rank": 5
@@ -64431,6 +67647,175 @@ window.WILDS_STORAGE = [
           "perks": [],
           "description": "Focused Fishing II is a perk given by drinking the Focused Fishing potion or the super Focused Fishing potion, increasing the experience gained when training the Fishing skill by 30% for 5 minutes (300 seconds) or 10 minutes (600 seconds) respectively."
         },
+        "step": 3,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Focused Prayer Potion",
+        "img": "https://dragonwilds.runescape.wiki/images/Focused_Prayer_Potion.png?394af",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Potion"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Duration",
+              "value": "300 seconds"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "PERK: Focused Prayer II; ; Grants a 30% XP BOOST for the Prayer Skill"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 0
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Snape Grass",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snape_Grass.png?d5620"
+                },
+                {
+                  "name": "Undead Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
+                },
+                {
+                  "name": "Sacred Oil",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492"
+                }
+              ],
+              "output": {
+                "name": "Focused Prayer Potion",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Focused_Prayer_Potion.png?394af"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Super Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Super_Focused_Prayer_Potion.png?71464",
+              "station": "Imbuing Barrel"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Focused Prayer potion grants the perk Focused Prayer II, which provides a 5-minute (300-second) +30% XP boost for the Prayer skill. It is made with Snape Grass, Undead Bone, and Sacred Oil in a brewing cauldron."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 3,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Lesser Focused Prayer Potion",
+        "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Prayer_Potion.png?aabc1",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Potion"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Duration",
+              "value": "600 seconds"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "PERK: Focused Prayer; ; Grants a 15% XP BOOST for the Prayer Skill"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 0
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Holy Water",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2"
+                },
+                {
+                  "name": "Snapdragon",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snapdragon.png?6c8ad"
+                },
+                {
+                  "name": "Bones",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
+                }
+              ],
+              "output": {
+                "name": "Lesser Focused Prayer Potion",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Prayer_Potion.png?aabc1"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Lesser Focused Prayer potion grants the perk Focused Prayer, which provides a 10-minute (600-second) +15% XP boost for the Prayer skill. It is made with snapdragon, bones, and holy water in a brewing cauldron."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
         "step": 3,
         "band": 0,
         "rank": 99
@@ -64959,6 +68344,82 @@ window.WILDS_STORAGE = [
         ]
       },
       {
+        "name": "Super Focused Prayer Potion",
+        "img": "https://dragonwilds.runescape.wiki/images/Super_Focused_Prayer_Potion.png?71464",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Potion"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Duration",
+              "value": "600 seconds"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "PERK: Focused Prayer II; ; Grants a 30% XP BOOST for the PRAYER Skill"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Imbuing Barrel",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 40
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Focused Prayer Potion",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Focused_Prayer_Potion.png?394af"
+                },
+                {
+                  "name": "Wild Anima",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Wild_Anima.png?dfc4f"
+                }
+              ],
+              "output": {
+                "name": "Super Focused Prayer Potion",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Super_Focused_Prayer_Potion.png?71464"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Super Focused Prayer potion grants the perk Focused Prayer II, which provides a 10-minute (600-second) +30% XP boost for the Prayer skill. It is made by using a Focused Prayer potion in an imbuing barrel.\n\n(Journal)\nIt's perfectly normal to feel doubt as you practice your faith. Are gods real? Does my god care about me? These are all questions that any fair-weather religious-type will ask themselves.\n\nIf you are one of those people, we have the perfect concoction. Whenever you start to feel that wobble of doubt, just chug down on a super focused prayer potion and BANG, the doubt is gone."
+        },
+        "stations": [
+          "Imbuing Barrel"
+        ],
+        "step": 3,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Tome of Agility - Vol 1",
         "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Agility_-_Vol_1.png?fe375",
         "tier": "",
@@ -65026,53 +68487,6 @@ window.WILDS_STORAGE = [
           "shops": [],
           "perks": [],
           "description": "Tome of Agility - Vol 1 is a skill tome. It can be received occasionally from chests. When read, the tome gives 100 Agility experience."
-        },
-        "step": 3,
-        "band": 0,
-        "rank": 99
-      },
-      {
-        "name": "Tome of Agility - Vol 2",
-        "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Agility_-_Vol_2.png?5daa7",
-        "tier": "",
-        "tierRank": null,
-        "chest": "potions",
-        "note": "",
-        "detail": {
-          "stats": [
-            {
-              "label": "Type",
-              "value": "Tome"
-            },
-            {
-              "label": "Released",
-              "value": "29 July 2026"
-            },
-            {
-              "label": "Weight",
-              "value": "2.0 kg"
-            },
-            {
-              "label": "Stack limit",
-              "value": "99"
-            },
-            {
-              "label": "Description",
-              "value": "A book filled with knowledge on how to move more efficiently. Awards a decent amount of Agility XP."
-            }
-          ],
-          "recipes": [],
-          "usedIn": [],
-          "sources": [
-            {
-              "source": "Chest (Scorned Wilderness)",
-              "qty": "1",
-              "rarity": "1/26.5"
-            }
-          ],
-          "shops": [],
-          "perks": [],
-          "description": "Tome of Agility - Vol 2 is a skill tome that can be found occasionally through gameplay. When read, the tome gives 400 Agility experience."
         },
         "step": 3,
         "band": 0,
@@ -65616,6 +69030,94 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Tome of Prayer - Vol 1",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Tome"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Tome of Prayer - Vol 1 is a skill tome that grants 100 Prayer experience."
+        },
+        "step": 3,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Tome of Prayer - Vol 2",
+        "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Prayer_-_Vol_2.png?fa6ee",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Tome"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "2",
+              "rarity": "1/28.9"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Tome of Prayer - Vol 2 is a skill tome that grants 400 Prayer experience."
+        },
+        "step": 3,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Tome of Ranged - Vol 1",
         "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Ranged_-_Vol_1.png?094a3",
         "tier": "",
@@ -66147,6 +69649,87 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Weak Focused Prayer Potion",
+        "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Prayer_Potion.png?cf81c",
+        "tier": "",
+        "tierRank": null,
+        "chest": "potions",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Potion"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Duration",
+              "value": "300 seconds"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "PERK: Focused Prayer; ; Grants a 15% XP BOOST for the PRAYER Skill"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 0
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Marrentil",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Marrentil.png?7b31d"
+                },
+                {
+                  "name": "Small Bones",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
+                },
+                {
+                  "name": "Holy Water",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2"
+                }
+              ],
+              "output": {
+                "name": "Weak Focused Prayer Potion",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Prayer_Potion.png?cf81c"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Weak Focused Prayer potion grants the perk Focused Prayer, which provides a 5-minute (300-second) +15% XP boost for the Prayer skill. It is made with marrentil, small bones, and holy water in a brewing cauldron.\n\n(Journal)\nIf you feel your righteousness and penitence running low, top them up with a weak focused prayer potion. You will feel your halo correct itself, your demon horns sharpen, and your cabbage leaves crisp up.\n\nAll denominations are accounted for - even Tuska."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 3,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Weapon Poison",
         "img": "https://dragonwilds.runescape.wiki/images/Weapon_Poison.png?3437b",
         "tier": "",
@@ -66350,6 +69933,18 @@ window.WILDS_STORAGE = [
               "name": "Bronze Medal",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Bronze_Medal.png?fe501",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Incense Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Incense_Burner.png?324b7",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Sanctifier.png?9b2cf",
               "station": "Build Menu"
             }
           ],
@@ -66776,6 +70371,84 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Gold_Medal.png?fab94",
               "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Holy Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Holy_Sanctifier.png?d69f5",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Sanctifier of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Sanctifier_of_Balance.png?1ddb0",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Unholy Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Unholy_Sanctifier.png?f117c",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Blessed Vessel",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Blessed_Vessel.png?05b5b",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Oil Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Oil_Burner.png?cacba",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Saradomin Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Saradomin_Altar.png?a5988",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Guthix Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Guthix_Altar.png?c8786",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Zamorak Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Zamorak_Altar.png?b8b6e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Saradomin",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Zamorak",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Religious Rug - Saradomin",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Religious_Rug_-_Saradomin.png?75ac8",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Religious Rug - Zamorak",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Religious_Rug_-_Zamorak.png?f60eb",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Religious Rug - Guthix",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Religious_Rug_-_Guthix.png?1e2e6",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -66888,6 +70561,12 @@ window.WILDS_STORAGE = [
               "name": "Silver Medal",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Silver_Medal.png?e16ba",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Blessed Vessel",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Blessed_Vessel.png?8d976",
               "station": "Build Menu"
             }
           ],
@@ -67635,12 +71314,17 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "4-8",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
               "qty": "4-8",
               "rarity": "1.46/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/1.2"
             }
           ],
           "shops": [
@@ -68414,7 +72098,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Runite ore is a basic Mining material mined from Runite Ore Nodes, which can be found all over the Scorned Wilderness region. Three ores can be smelted along 3 pieces of Luminite Ore in a blast furnace to produce Rune Bars.\n\n(Journal)\nYou might be surpised to hear that runite, as an ore, is soft. Like gold it is easily marked. Thank our ancestors that they didn't immediately toss the ore into a bin, though. They tinkered with alloys, working with luminite ore in the combustion process to create something remarkable.\n\nYou can see why they persisted. Runite ore has some funky properties - repelling materials, occasionally floating, spinning when you sing to it - that makes it an ore with clear potential."
+          "description": "Runite ore is a basic Mining material mined from runite ore nodes, which can be found all over the Scorned Wilderness region. Three ores can be smelted along 3 pieces of luminite ore in a blast furnace to produce rune bars.\n\n(Journal)\nYou might be surpised to hear that runite, as an ore, is soft. Like gold it is easily marked. Thank our ancestors that they didn't immediately toss the ore into a bin, though. They tinkered with alloys, working with luminite ore in the combustion process to create something remarkable.\n\nYou can see why they persisted. Runite ore has some funky properties - repelling materials, occasionally floating, spinning when you sing to it - that makes it an ore with clear potential."
         },
         "stations": [
           "Blast Furnace"
@@ -68612,7 +72296,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Luminite Ore is a Mining material that can be mined from Luminite Deposits, which are found within the Scorned Wilderness.\n\n(Journal)\nYou'd struggle to find a better catalyst than luminite ore. If it was a person it would be the life of the party, the guest who dances on the table, gets everyone enjoying themselves, and then promptly passes out upstairs. It burns brightly but briefly, enabling other ores - like runite - to realise their potential."
+          "description": "Luminite ore is a Mining material that can be mined from luminite deposits, which are found within the Scorned Wilderness.\n\n(Journal)\nYou'd struggle to find a better catalyst than luminite ore. If it was a person it would be the life of the party, the guest who dances on the table, gets everyone enjoying themselves, and then promptly passes out upstairs. It burns brightly but briefly, enabling other ores - like runite - to realise their potential."
         },
         "stations": [
           "Blast Furnace"
@@ -68919,7 +72603,7 @@ window.WILDS_STORAGE = [
             {
               "name": "Anvil",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Anvil.png?0a4a5",
               "station": "Build Menu"
             },
             {
@@ -69076,6 +72760,18 @@ window.WILDS_STORAGE = [
               "name": "Bronze Penguin Miniature",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Bronze_Penguin_Miniature.png?85b64",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Dowdun Reach Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Dowdun_Reach_Postbox.png?7fd2e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Umbral Sands Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Umbral_Sands_Postbox.png?b25fe",
               "station": "Build Menu"
             }
           ],
@@ -69422,6 +73118,72 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Iron_Med_Helm.png?78d70",
               "station": "Armour Bench"
+            },
+            {
+              "name": "Disgleiried Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Mace",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Sword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Disgleiried Scimitar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Greataxe",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Greatsword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Warhammer",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Stoic Sentry Helmet",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Disgleiried Shield",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
+              "station": "Blacksmith's Bench"
             }
           ],
           "sources": [
@@ -70837,12 +74599,24 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Runite_Med_Helm.png?1d50f",
               "station": "Armour Bench"
+            },
+            {
+              "name": "Elven Wall-Mounted Torch 2",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elven_Wall-Mounted_Torch_2.png?b7405",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Elven Wall-Mounted Torch 1",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elven_Wall-Mounted_Torch_1.png?8ce22",
+              "station": "Build Menu"
             }
           ],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Rune bars are a processed material created with three Runite Ore and three Luminite Ore inside a blast furnace.\n\n(Journal)\nMerchants often refer to rune bars as 'one in a thousand bars'. The term has arisen because, 99.9% of the time, rune bars are unremarkable. They are safe to store in chests, banks and inventories and you could leave them there for decades without something remarkable happening.\n\nBut there is always that one in a thousand. Nobody has worked out why, but - on occassion - a rune bar misbehaves. You might come back to a pile of rune bars and find that one ringleader has caused them to rearrange into a henge. Rune bars have been know to spontaneously combust, fire like a cannonball from a backpack or convert back to a rune bar after being made into gauntlets. It happens frequently enough that merchants will eye a rune bar with suspicion."
+          "description": "Rune bars are a processed material created with three runite ore and three luminite ore inside a blast furnace.\n\n(Journal)\nMerchants often refer to rune bars as 'one in a thousand bars'. The term has arisen because, 99.9% of the time, rune bars are unremarkable. They are safe to store in chests, banks and inventories and you could leave them there for decades without something remarkable happening.\n\nBut there is always that one in a thousand. Nobody has worked out why, but - on occassion - a rune bar misbehaves. You might come back to a pile of rune bars and find that one ringleader has caused them to rearrange into a henge. Rune bars have been know to spontaneously combust, fire like a cannonball from a backpack or convert back to a rune bar after being made into gauntlets. It happens frequently enough that merchants will eye a rune bar with suspicion."
         },
         "stations": [
           "Blast Furnace"
@@ -71241,6 +75015,24 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Pescaling_Amulet.png?1b3b0",
               "station": "Crafting Table"
+            },
+            {
+              "name": "Holy Symbol",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Symbol.png?2a73e",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Symbol of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Ring of Retribution",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Retribution.png?c26de",
+              "station": "Crafting Table"
             }
           ],
           "sources": [
@@ -71582,8 +75374,26 @@ window.WILDS_STORAGE = [
             {
               "name": "Inspiring Ring of Prayer",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Prayer.png?18c9e",
               "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Holy Symbol",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Symbol.png?2a73e",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Symbol of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Gilded Oil Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Oil_Burner.png?cacba",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -71957,6 +75767,42 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Suspicious_Penguin_Miniature_04.png?3cf16",
               "station": "Build Menu"
+            },
+            {
+              "name": "Incense Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Incense_Burner.png?324b7",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Sanctifier.png?9b2cf",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Wooden Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Wooden_Altar.png?1ac63",
+              "station": ""
+            },
+            {
+              "name": "Blessed Vessel",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Blessed_Vessel.png?8d976",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Dowdun Reach Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Dowdun_Reach_Postbox.png?7fd2e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Umbral Sands Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Umbral_Sands_Postbox.png?b25fe",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -72058,7 +75904,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Brynmoor)",
               "qty": "12-24",
-              "rarity": "1/16.7"
+              "rarity": "1/17.5"
             },
             {
               "source": "Chest (Stormtouched Highlands)",
@@ -72068,7 +75914,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Fractured Plains)",
               "qty": "12-24",
-              "rarity": "1/33.3"
+              "rarity": "1/35"
             },
             {
               "source": "Chest (Fractured Plains)",
@@ -72083,7 +75929,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "12-24",
-              "rarity": "1/14.8"
+              "rarity": "1/15.5"
             },
             {
               "source": "Soul Stone",
@@ -72152,12 +75998,27 @@ window.WILDS_STORAGE = [
             },
             {
               "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "94/100"
+            },
+            {
+              "source": "Buried Treasure (Brynmoor)",
               "qty": "3-10",
               "rarity": "90/100"
             },
             {
               "source": "Buried Treasure (Brynmoor)",
               "qty": "12-24",
+              "rarity": "20/100"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
               "rarity": "20/100"
             }
           ],
@@ -72351,6 +76212,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Ground_Limestone.png?b5af2",
               "station": "Grindstone"
+            },
+            {
+              "name": "Limestone Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Limestone_Altar.png?0ad3d",
+              "station": ""
             }
           ],
           "sources": [
@@ -72433,7 +76300,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-4",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -72500,6 +76367,54 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Ultra_Compost_Bin.png?19160",
               "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Holy Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Holy_Sanctifier.png?d69f5",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Sanctifier of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Sanctifier_of_Balance.png?1ddb0",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Unholy Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Unholy_Sanctifier.png?f117c",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Blessed Vessel",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Blessed_Vessel.png?05b5b",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Oil Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Oil_Burner.png?cacba",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Saradomin Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Saradomin_Altar.png?a5988",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Guthix Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Guthix_Altar.png?c8786",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Zamorak Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Zamorak_Altar.png?b8b6e",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -72511,7 +76426,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "3-6",
-              "rarity": "1/23"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -72586,7 +76501,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -72690,6 +76605,48 @@ window.WILDS_STORAGE = [
               "name": "Lougrim Memorial Shrine",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Lougrim_Memorial_Shrine.png?1933a",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Granite Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Granite_Altar.png?a1fd9",
+              "station": ""
+            },
+            {
+              "name": "God Statue - Saradomin (Small)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Saradomin",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Zamorak",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Guthix",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Zamorak (Small)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "God Statue - Guthix (Small)",
+              "qty": 1,
+              "img": "",
               "station": "Build Menu"
             }
           ],
@@ -73542,14 +77499,164 @@ window.WILDS_STORAGE = [
             {
               "name": "Inspiring Ring of Prayer",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Prayer.png?18c9e",
               "station": "Jeweler's Bench"
             },
             {
               "name": "Ring of Devotion",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Devotion.png?81260",
               "station": "Crafting Table"
+            },
+            {
+              "name": "Holy Symbol",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Symbol.png?2a73e",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Symbol of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Disgleiried Staff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Wand",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Mace",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Sword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Disgleiried Scimitar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Shortbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Longbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Crossbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Greataxe",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Greatsword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Warhammer",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Stoic Sentry Helmet",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Ring of Retribution",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Retribution.png?c26de",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Roving Scout Cowl",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Chaps",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Hood",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Robes",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Legs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Disgleiried Shield",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
+              "station": "Blacksmith's Bench"
             }
           ],
           "sources": [
@@ -73724,7 +77831,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "3-6",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -73832,7 +77939,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-5",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -74062,7 +78169,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -75425,7 +79532,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Ruby",
-        "img": "https://dragonwilds.runescape.wiki/images/Ruby_%28Journal%29.png?ec7a9",
+        "img": "https://dragonwilds.runescape.wiki/images/Ruby.png?8aec0",
         "tier": "",
         "tierRank": null,
         "chest": "stone",
@@ -75460,6 +79567,12 @@ window.WILDS_STORAGE = [
               "qty": 33,
               "img": "https://dragonwilds.runescape.wiki/images/Enchanted_Adamant_Bolt.png?a17e7",
               "station": "Fletching Bench"
+            },
+            {
+              "name": "Ring of Retribution",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Retribution.png?c26de",
+              "station": "Crafting Table"
             }
           ],
           "sources": [
@@ -75471,10 +79584,11 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Ruby is a gemstone that can be obtained from mining Mithril Ore. It can be found if the player has unlocked the Gem Prospector perk at level 16 Mining. It can be manually mined with an appropriate pickaxe, either directly or by using the Rocksplosion spell, which also requires the appropriate pickaxe.\n\n(Journal)\nTo the followers of Zamorak, the ruby was the perfect stone to bedazzle their finery, their weapons, or their very confused pets. The redness of the stone was seen as recognition of their god, and the sparklines of the gemstone was… well, sparkly and pretty, and everyone likes sparkles, even evil wizards."
+          "description": "Rubies is a gemstone that can be obtained from mining Mithril Ore Nodes. It can be found if the player has unlocked the Gem Prospector perk at level 16 Mining. It can be manually mined with an appropriate pickaxe, either directly or by using the Rocksplosion spell, which also requires the appropriate pickaxe.\n\n(Journal)\nTo the followers of Zamorak, the ruby was the perfect stone to bedazzle their finery, their weapons, or their very confused pets. The redness of the stone was seen as recognition of their god, and the sparklines of the gemstone was… well, sparkly and pretty, and everyone likes sparkles, even evil wizards."
         },
         "stations": [
-          "Fletching Bench"
+          "Fletching Bench",
+          "Crafting Table"
         ],
         "step": 0,
         "band": 2,
@@ -76503,6 +80617,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Lougrim_Memorial_Shrine.png?1933a",
               "station": "Build Menu"
+            },
+            {
+              "name": "Christmas Cracker",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -76804,13 +80924,31 @@ window.WILDS_STORAGE = [
             {
               "name": "Inspiring Ring of Prayer",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Inspiring_Ring_of_Prayer.png?18c9e",
               "station": "Jeweler's Bench"
             },
             {
               "name": "Ring of Devotion",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Devotion.png?81260",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Holy Symbol",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Symbol.png?2a73e",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Symbol of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d",
+              "station": "Jeweler's Bench"
+            },
+            {
+              "name": "Ring of Retribution",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ring_of_Retribution.png?c26de",
               "station": "Crafting Table"
             }
           ],
@@ -77003,12 +81141,6 @@ window.WILDS_STORAGE = [
               "station": "Brewing Cauldron"
             },
             {
-              "name": "Sacred Oil",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
-              "station": "Brewing Cauldron"
-            },
-            {
               "name": "Lesser Focused Artisan Potion",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Artisan_Potion.png?1e8fb",
@@ -77150,6 +81282,12 @@ window.WILDS_STORAGE = [
               "name": "Weak Focused Agility Potion",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Agility_Potion.png?91662",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Undead Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b",
               "station": "Brewing Cauldron"
             }
           ],
@@ -77496,6 +81634,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Maple_Wand.png?36220",
               "station": "Mystic Forge"
+            },
+            {
+              "name": "Elixir",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [],
@@ -77973,7 +82117,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Brynmoor)",
               "qty": "3-9",
-              "rarity": "1/17.9"
+              "rarity": "1/17.5"
             },
             {
               "source": "Chest (Stormtouched Highlands)",
@@ -77983,7 +82127,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Fractured Plains)",
               "qty": "3-9",
-              "rarity": "1/35.7"
+              "rarity": "1/35"
             },
             {
               "source": "Chest (Fractured Plains)",
@@ -77998,7 +82142,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "3-9",
-              "rarity": "1/15.9"
+              "rarity": "1/15.5"
             },
             {
               "source": "Rotridden Rat",
@@ -78344,17 +82488,17 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Brynmoor)",
               "qty": "2-4",
-              "rarity": "1/17.9"
+              "rarity": "1/17.5"
             },
             {
               "source": "Chest (Fractured Plains)",
               "qty": "2-4",
-              "rarity": "1/35.7"
+              "rarity": "1/35"
             },
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "2-4",
-              "rarity": "1/15.9"
+              "rarity": "1/15.5"
             },
             {
               "source": "Corrupted Raven",
@@ -78994,7 +83138,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-3",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -79250,7 +83394,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -79543,7 +83687,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Vis Fibres is a processed material created at an Advanced Spinning Wheel from Harmonised Compound and Ground Rune Essence\n\n(Journal)\nAshenfall is a fascinating experiment. It has largely developed on its own, away from the influences on the mainland. If people arrive on Ashenfall in great numbers, you can be sure that scientists will enjoy exploring how Ashenfall's independence has affected its wildlife, magic, geology and more.\n\nThose scientists will take particular glee in vis wax. On the mainland, it's thin, derived from runes and struggling to offer much value. Some wizards have used it to augment magical auras, but that's about it. On Ashenfall, though, the vis wax is thicker. So thick, in fact, that it can be concentrated and then spun into fibres. Fibres mean cloth, and cloth means magical armour. That gives it a combat use, and nothing excites a scientist more than military capability."
+          "description": "Vis fibres is a processed material created at an advanced spinning wheel from harmonised compound and ground rune essence\n\n(Journal)\nAshenfall is a fascinating experiment. It has largely developed on its own, away from the influences on the mainland. If people arrive on Ashenfall in great numbers, you can be sure that scientists will enjoy exploring how Ashenfall's independence has affected its wildlife, magic, geology and more.\n\nThose scientists will take particular glee in vis wax. On the mainland, it's thin, derived from runes and struggling to offer much value. Some wizards have used it to augment magical auras, but that's about it. On Ashenfall, though, the vis wax is thicker. So thick, in fact, that it can be concentrated and then spun into fibres. Fibres mean cloth, and cloth means magical armour. That gives it a combat use, and nothing excites a scientist more than military capability."
         },
         "stations": [
           "Advanced Spinning Wheel"
@@ -79690,7 +83834,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-4",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -80319,7 +84463,7 @@ window.WILDS_STORAGE = [
             {
               "name": "Anvil",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Anvil.png?0a4a5",
               "station": "Build Menu"
             },
             {
@@ -80693,6 +84837,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Penguin_Tapestry.png?3b6e7",
               "station": "Build Menu"
+            },
+            {
+              "name": "Festive Mistletoe (Red)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -81018,6 +85168,30 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Bronze_Med_Helm.png?f38b3",
               "station": "Armour Bench"
+            },
+            {
+              "name": "Disgleiried Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Shortbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Longbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Greatsword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee",
+              "station": "Blacksmith's Bench"
             }
           ],
           "sources": [
@@ -81254,7 +85428,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1-2",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -81448,7 +85622,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "3-6",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -81625,6 +85799,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Mithril_Med_Helm.png?78d70",
               "station": "Armour Bench"
+            },
+            {
+              "name": "Limestone Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Limestone_Altar.png?0ad3d",
+              "station": ""
             }
           ],
           "sources": [
@@ -81636,7 +85816,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -81769,6 +85949,24 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Master_Wand.png?fa08a",
               "station": "Mystic Forge"
+            },
+            {
+              "name": "Gilded Saradomin Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Saradomin_Altar.png?a5988",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Guthix Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Guthix_Altar.png?c8786",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Zamorak Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Zamorak_Altar.png?b8b6e",
+              "station": "Build Menu"
             }
           ],
           "sources": [],
@@ -82342,6 +86540,48 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Iron_Med_Helm.png?78d70",
               "station": "Armour Bench"
+            },
+            {
+              "name": "Disgleiried Scimitar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Roving Scout Cowl",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Chaps",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Hood",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Robes",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Legs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3",
+              "station": "Armour Bench"
             }
           ],
           "sources": [
@@ -82674,6 +86914,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Blightwood_Wand.png?ebeb7",
               "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Crossbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f",
+              "station": "Fletching Bench"
             }
           ],
           "sources": [],
@@ -82850,7 +87096,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Vis Cloth is a processed material created at a Loom and is primarily used for power level 8 armour.\n\n(Journal)\nVis cloth is not the most comfortable material to wear. It's waxy, leaving a thin magical residue on the skin when worn. Wizards have compared it to skinning and wearing a giant slug, which isn't the best of adverts. They have complained about peeling it from their skin after a day of magical combat. If you're a hirsute magical user, you should be warned that it can rip a layer of hair from you whenever you use it. The wizards of Ashenfall's past may have had long beards, but you can be sure that there wasn't a scrap of hair on the rest of their bodies."
+          "description": "Vis cloth is a processed material created at a loom and is primarily used for power level 8 armour.\n\n(Journal)\nVis cloth is not the most comfortable material to wear. It's waxy, leaving a thin magical residue on the skin when worn. Wizards have compared it to skinning and wearing a giant slug, which isn't the best of adverts. They have complained about peeling it from their skin after a day of magical combat. If you're a hirsute magical user, you should be warned that it can rip a layer of hair from you whenever you use it. The wizards of Ashenfall's past may have had long beards, but you can be sure that there wasn't a scrap of hair on the rest of their bodies."
         },
         "stations": [
           "Loom"
@@ -82962,6 +87208,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Bronze_Watering_Can.png?d0593",
               "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Granite Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Granite_Altar.png?a1fd9",
+              "station": ""
             }
           ],
           "sources": [],
@@ -83554,6 +87806,30 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Penguin_Body.png?1b3b0",
               "station": "Crafting Table"
+            },
+            {
+              "name": "Skill Tome (Standing) - Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Skill Tome - Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Dowdun Reach Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Dowdun_Reach_Postbox.png?7fd2e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Umbral Sands Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Umbral_Sands_Postbox.png?b25fe",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -83677,17 +87953,17 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Brynmoor)",
               "qty": "3-9",
-              "rarity": "1/17.9"
+              "rarity": "1/17.5"
             },
             {
               "source": "Chest (Fractured Plains)",
               "qty": "3-9",
-              "rarity": "1/35.7"
+              "rarity": "1/35"
             },
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "3-9",
-              "rarity": "1/15.9"
+              "rarity": "1/15.5"
             },
             {
               "source": "Desert Devil Kebbit",
@@ -84210,6 +88486,54 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Zombie_Cow_Trophy.png?8e1e6",
               "station": "Build Menu"
+            },
+            {
+              "name": "Disgleiried Sword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Disgleiried Greatsword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Stoic Sentry Helmet",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Cowl",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Chaps",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6",
+              "station": "Armour Bench"
             }
           ],
           "sources": [
@@ -84256,7 +88580,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "3-4",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -84802,7 +89126,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-3",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -85064,7 +89388,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Black dragon hide is a basic material dropped by Black dragons which can be tanned to create Black Dragon Leather.\n\n(Journal)\nAh, the last words of many a ranger: \"It's a black dragon! Hide!\".\n\nDad jokes aside, you really SHOULD hide from a black dragon. They have some kind of deep-seated grievance that means they are horrible to EVERYONE. And they're not the kind of bad person that can be ignored or left off invite lists; they will seek you out and immolate you for even thinking about them. They really are awful."
+          "description": "Black dragon hide is a basic material dropped by black dragons which can be tanned to create black dragon leather.\n\n(Journal)\nAh, the last words of many a ranger: \"It's a black dragon! Hide!\".\n\nDad jokes aside, you really SHOULD hide from a black dragon. They have some kind of deep-seated grievance that means they are horrible to EVERYONE. And they're not the kind of bad person that can be ignored or left off invite lists; they will seek you out and immolate you for even thinking about them. They really are awful."
         },
         "stations": [
           "Advanced Tannery"
@@ -85269,7 +89593,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Black Dragon Leather is a processed material created with one black dragon hide, one dragon blood and one ground rune essence in the advanced tannery that can be used to craft power level 8 equipment.\n\n(Journal)\nRangers are stealthy little blighters. They like nothing more than to crouch behind a mushroom and ping arrows at a target, preferably without being seen. That preference makes black dragon leather hugely attractive to a ranger. Not only does it bend nicely at the joints for the mushroom-crouching, it's highly durable and - best of all - it's black, which makes the whole subterfuge thing more likely to succeed. I've always suspected that rangers like the black as it makes them look a bit edgy, but that's unproven."
+          "description": "Black dragon leather is a processed material created with one black dragon hide, one dragon blood and one ground rune essence in the advanced tannery that can be used to craft power level 8 equipment.\n\n(Journal)\nRangers are stealthy little blighters. They like nothing more than to crouch behind a mushroom and ping arrows at a target, preferably without being seen. That preference makes black dragon leather hugely attractive to a ranger. Not only does it bend nicely at the joints for the mushroom-crouching, it's highly durable and - best of all - it's black, which makes the whole subterfuge thing more likely to succeed. I've always suspected that rangers like the black as it makes them look a bit edgy, but that's unproven."
         },
         "stations": [
           "Advanced Tannery"
@@ -85601,7 +89925,7 @@ window.WILDS_STORAGE = [
             {
               "seller": "Iasadair - The Merchant",
               "mode": "sell",
-              "cost": 45,
+              "cost": 80,
               "currency": "Garou Chit"
             }
           ],
@@ -85674,7 +89998,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "6-12",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -86042,7 +90366,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "4-8",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -86266,7 +90590,7 @@ window.WILDS_STORAGE = [
     "items": [
       {
         "name": "Animal Bone",
-        "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305",
+        "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2",
         "tier": "",
         "tierRank": null,
         "chest": "bones",
@@ -86296,6 +90620,18 @@ window.WILDS_STORAGE = [
           ],
           "recipes": [],
           "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            },
+            {
+              "name": "Peach",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d",
+              "station": ""
+            },
             {
               "name": "Leather Shield",
               "qty": 1,
@@ -86505,9 +90841,25 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Zombie_Cow_Trophy.png?8e1e6",
               "station": "Build Menu"
+            },
+            {
+              "name": "Lesser Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Prayer_Potion.png?aabc1",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [
+            {
+              "source": "Goblin Warrior",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Goblin Archer",
+              "qty": "1",
+              "rarity": "Always"
+            },
             {
               "source": "Deer",
               "qty": "2",
@@ -86524,29 +90876,79 @@ window.WILDS_STORAGE = [
               "rarity": "50/100"
             },
             {
+              "source": "Garou Berserker",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Garou Hunter",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Garou Druid",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Terrorbird",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Wolf",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Dire Wolf",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
               "source": "Sheep",
               "qty": "2",
               "rarity": "Always"
             },
             {
+              "source": "Ram",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Goblin Runt",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Goblin Bruiser",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
               "source": "Chest (Brynmoor)",
               "qty": "2-4",
-              "rarity": "1/17.9"
+              "rarity": "1/17.5"
             },
             {
               "source": "Chest (Fractured Plains)",
               "qty": "2-4",
-              "rarity": "1/35.7"
+              "rarity": "1/35"
             },
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "2-4",
-              "rarity": "1/15.9"
+              "rarity": "1/15.5"
             },
             {
               "source": "Zombie Cow",
               "qty": "1-3",
               "rarity": "50/100"
+            },
+            {
+              "source": "Dragon Wolf",
+              "qty": "1",
+              "rarity": "Always"
             },
             {
               "source": "Chest (Dowdun Reach)",
@@ -86578,7 +90980,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Bones are retrieved from killing animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Players can also receive it by casting Bark To Bones on a tree. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBones are not just the favoured materials of necromancers, they can be incredibly useful to a skilled survivalist as well. Designed to withstand great force, while still being as light as possible, bones make excellent components in an array of crafting recipes."
+          "description": "Bones are the remains of monsters with an animalistic or humanoid appearance, which give 10 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches, or cast Bark To Bones on a tree to receive bones.\n\nBones can be dropped by animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBit macabre really, isn't it? In your hands are the remains of a being that, in all likelihood, you offed yourself. And we're being charitable with 'macabre'. Some might say that, by stockpiling these bones, you're bordering on the psychotic.\n\nIt all depends what you do next, really. Bury the bones and 'some' might say that you've done a good deed. Make an ashtray with them, and Death would raise an absent eyebrow."
         },
         "step": 0,
         "band": 0,
@@ -86594,7 +90996,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Small Animal Fang",
-        "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3",
+        "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d",
         "tier": "",
         "tierRank": null,
         "chest": "bones",
@@ -86616,20 +91018,10 @@ window.WILDS_STORAGE = [
             {
               "label": "Stack limit",
               "value": "99"
-            },
-            {
-              "label": "Description",
-              "value": "Sharp little teeth used in weaponry."
             }
           ],
           "recipes": [],
           "usedIn": [
-            {
-              "name": "Compost",
-              "qty": 10,
-              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
-              "station": "Compost Bin"
-            },
             {
               "name": "Bronze Dagger",
               "qty": 1,
@@ -86677,6 +91069,24 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Zombie_Rat_Trophy.png?49a81",
               "station": "Build Menu"
+            },
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            },
+            {
+              "name": "Peach",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d",
+              "station": ""
+            },
+            {
+              "name": "Weak Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Prayer_Potion.png?cf81c",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [
@@ -86686,13 +91096,18 @@ window.WILDS_STORAGE = [
               "rarity": "Always"
             },
             {
-              "source": "Wolf",
-              "qty": "2",
+              "source": "Kebbit",
+              "qty": "1",
               "rarity": "Always"
             },
             {
-              "source": "Dire Wolf",
-              "qty": "4",
+              "source": "Chicken",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chinchompa",
+              "qty": "1",
               "rarity": "Always"
             },
             {
@@ -86701,29 +91116,29 @@ window.WILDS_STORAGE = [
               "rarity": "Always"
             },
             {
-              "source": "Plague King",
-              "qty": "3",
+              "source": "Magpie",
+              "qty": "1",
               "rarity": "Always"
             },
             {
-              "source": "Rat King",
-              "qty": "3",
+              "source": "Gyrfalcon",
+              "qty": "1",
               "rarity": "Always"
             },
             {
               "source": "Chest (Brynmoor)",
               "qty": "2-4",
-              "rarity": "1/17.9"
+              "rarity": "1/17.5"
             },
             {
               "source": "Chest (Fractured Plains)",
               "qty": "2-4",
-              "rarity": "1/35.7"
+              "rarity": "1/35"
             },
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "2-4",
-              "rarity": "1/15.9"
+              "rarity": "1/15.5"
             },
             {
               "source": "Rotridden Rat",
@@ -86733,6 +91148,11 @@ window.WILDS_STORAGE = [
             {
               "source": "Zombie Rat",
               "qty": "1-2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Desert Devil Kebbit",
+              "qty": "1",
               "rarity": "Always"
             },
             {
@@ -86759,6 +91179,11 @@ window.WILDS_STORAGE = [
               "source": "Buried Treasure (Brynmoor)",
               "qty": "2-4",
               "rarity": "20/100"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
             }
           ],
           "shops": [
@@ -86770,7 +91195,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Small animal fang is a basic item dropped by kebbits, rats, and wolves. Players can make fang arrows, evasive infusions, daggers, and potions with these fangs.\n\n(Journal)\nMuch more fun now that they've been removed from the mouth of a particularly angry critter. These teeth are surprisingly sharp and are capable of piercing some armour. Scholars argue that the anima twist of Ashenfall makes the teeth more durable, whereas hunters would claim that the animals here are just more naturally belligerent than others. They prefer to use more colourful language to describe them, however."
+          "description": "Small bones are the remains obtained from killing monsters, which give 5 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\n(Journal)\nIf you've eaten a rat, the least you can do is bury its bones. Its given you the gift of a sinewy, terrible meal; you can return the favour by quickening its journey to the Underworld. That's right, by burying bones, you are blessing their path to the afterlife. And Death does like it when he sees a super-powered rat-soul speeding past him."
         },
         "step": 0,
         "band": 0,
@@ -87110,7 +91535,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-3",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -87148,7 +91573,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Undead Bone",
-        "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793",
+        "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464",
         "tier": "",
         "tierRank": null,
         "chest": "bones",
@@ -87219,6 +91644,12 @@ window.WILDS_STORAGE = [
               "qty": 10,
               "img": "https://dragonwilds.runescape.wiki/images/Super_Compost.png?2471f",
               "station": "Super Compost Bin"
+            },
+            {
+              "name": "Peach",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d",
+              "station": ""
             },
             {
               "name": "Necrotic Bonemeal",
@@ -87321,6 +91752,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Zogre_Trophy.png?7e63c",
               "station": "Build Menu"
+            },
+            {
+              "name": "Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Focused_Prayer_Potion.png?394af",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [
@@ -87330,13 +91767,13 @@ window.WILDS_STORAGE = [
               "rarity": "Always"
             },
             {
-              "source": "Skeletal Archer",
-              "qty": "1-2",
+              "source": "Rotsworn Zombie",
+              "qty": "1",
               "rarity": "Always"
             },
             {
-              "source": "Zogre",
-              "qty": "4-8",
+              "source": "Skeletal Archer",
+              "qty": "1-2",
               "rarity": "Always"
             },
             {
@@ -87347,6 +91784,11 @@ window.WILDS_STORAGE = [
             {
               "source": "Skeletal Hoplite",
               "qty": "1-2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Rotridden Cow",
+              "qty": "1",
               "rarity": "Always"
             },
             {
@@ -87407,7 +91849,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Undead bones are drops from enemies in Fellhollow and Dowdun Reach.\n\n(Journal)\nYou may think an undead bone is no different from a normal bone, and in most cases that’s true. The animating forces of necromancy normally just puppet the bones, allowing them to be possessed by a spirit or controlled by some external force.\n\nThe undead of Fellhollow are different. They animated by the last remnants of their humanity, tiny bits of soul clinging on in tattered forms. They move because they need to and they shudder because they fear what happens when they stop.\n\nAs such, the bones of the Fellhollow dead have strange properties that a skilled craftsman can refine and find uses for.\n\nMorbid, yes, but inventive."
+          "description": "Undead bones are the remains obtained from killing undead enemies, which give 10 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\nThe enemies that drop these bones are found in Fellhollow and Dowdun Reach.\n\n(Journal)\nAh, semantics - aren't they delightful? If you kill an undead, reanimated skeleton, are the bones they drop undead too? Or do they revert to a 'bones' state, freed from whatever made them undead? It's enough to fuel a very boring, overly long pub conversation between philosophers."
         },
         "step": 0,
         "band": 0,
@@ -87577,7 +92019,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-4",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -87734,7 +92176,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Abyssal ashes are dropped from killing the abyssal demon. They currently have no crafting use, but can be scattered to gain 10 Prayer XP.\n\n(Journal)\nThe remnants of an abyssal demon. Fine ashes, infused with malice. Not great for the skin, despite what Doric will tell you."
+          "description": "Abyssal ashes are remains of an abyssal demon, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.\n\nThey currently have no known crafting use.\n\n(Journal)\nThe remnants of an abyssal demon. Fine ashes, infused with malice. Not great for the skin, despite what Doric will tell you."
         },
         "step": 0,
         "band": 0,
@@ -88170,12 +92612,6 @@ window.WILDS_STORAGE = [
           ],
           "usedIn": [
             {
-              "name": "Sacred Oil",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
-              "station": "Brewing Cauldron"
-            },
-            {
               "name": "Enchanted Steel Bolts",
               "qty": 33,
               "img": "https://dragonwilds.runescape.wiki/images/Enchanted_Steel_Bolts.png?6081c",
@@ -88210,6 +92646,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Fellhollow_Spectral_Magpie_Perch.png?8cc14",
               "station": "Build Menu"
+            },
+            {
+              "name": "Undead Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [
@@ -88403,7 +92845,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Ground Dragon Tooth is a processed material created at a grindstone from dragon tooth and is used in the creation of Draconic Vis Wax.\n\n(Journal)\nAlchemists and specialists in herbal remedies would be lying if they said they hadn't considered the medicinal properties of Kuldra. They imagine what it would be like if they could get hold of one of her teeth, crush it, and then use it in place of the traditional ground dragon tooth. Just how much of a kick would that give their concoctions? They're self-aware enough to know that it's just a fantasy, but they like to daydream about it anyway. Sure, it would be lovely to rid the world of a tyrant dragon, but think of the potions!"
+          "description": "Ground dragon tooth is a processed material created at a grindstone from dragon tooth and is used in the creation of draconic vis wax.\n\n(Journal)\nAlchemists and specialists in herbal remedies would be lying if they said they hadn't considered the medicinal properties of Kuldra. They imagine what it would be like if they could get hold of one of her teeth, crush it, and then use it in place of the traditional ground dragon tooth. Just how much of a kick would that give their concoctions? They're self-aware enough to know that it's just a fantasy, but they like to daydream about it anyway. Sure, it would be lovely to rid the world of a tyrant dragon, but think of the potions!"
         },
         "stations": [
           "Grindstone"
@@ -88765,7 +93207,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 3,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 }
               ],
               "output": {
@@ -88777,12 +93219,6 @@ window.WILDS_STORAGE = [
             }
           ],
           "usedIn": [
-            {
-              "name": "Sacred Oil",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
-              "station": "Brewing Cauldron"
-            },
             {
               "name": "Zombie Axe",
               "qty": 1,
@@ -88805,6 +93241,12 @@ window.WILDS_STORAGE = [
               "name": "Focused Artisan Potion",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Focused_Artisan_Potion.png?f3600",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Undead Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b",
               "station": "Brewing Cauldron"
             }
           ],
@@ -89298,7 +93740,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Vile ashes are a processed material required for making demonic oil and giant krill bait.\n\n(Journal)\nDemons do not leave bones behind on death. That would require a skeleton, a prospect that would make a demon queasy. Instead, demons are magical entities, composed of essence and energies. On death, they disperse, leaving an ashy composite.\n\nDon't be mistaken in thinking that it's similar to the ash left after a fire. Dab your tongue in Vile Ash and you'll soon understand where the \"vile\" comes from."
+          "description": "Vile ashes are remains of enemies, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.\n\nThe ashes are required for making demonic oil and giant krill bait.\n\n(Journal)\nA cute detail for those who are practicing Prayer: the more terrible the being, the viler their character, the harder it is to bury their bones or scatter their ashes. It's almost as if the ground pushes against them, resisting the return of their mass to the world. That resistance requires force of belief to overcome and - voila - you have an explanation for why you get an increased amount of XP from the whole process. Who says you can't explain every game mechanic with lore?\n\nDemons do not leave bones behind on death. That would require a skeleton, a prospect that would make a demon queasy. Instead, demons are magical entities, composed of essence and energies. On death, they disperse, leaving an ashy composite.\n\nDon't be mistaken in thinking that it's similar to the ash left after a fire. Dab your tongue in Vile Ash and you'll soon understand where the \"vile\" comes from."
         },
         "stations": [
           "Brewing Cauldron",
@@ -89386,7 +93828,7 @@ window.WILDS_STORAGE = [
         "rank": 99
       }
     ],
-    "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+    "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
   },
   {
     "key": "wood",
@@ -89613,7 +94055,7 @@ window.WILDS_STORAGE = [
             {
               "name": "Anvil",
               "qty": 1,
-              "img": "",
+              "img": "https://dragonwilds.runescape.wiki/images/Anvil.png?0a4a5",
               "station": "Build Menu"
             },
             {
@@ -91121,6 +95563,60 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Penguin_Tapestry.png?3b6e7",
               "station": "Build Menu"
+            },
+            {
+              "name": "Incense Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Incense_Burner.png?324b7",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Wooden Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Wooden_Altar.png?1ac63",
+              "station": ""
+            },
+            {
+              "name": "Blessed Vessel",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Blessed_Vessel.png?8d976",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Incense Sticks",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Incense_Sticks.png?20c44",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Skill Tome (Standing) - Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Skill Tome - Prayer",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Wintumber Wreath",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Dowdun Reach Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Dowdun_Reach_Postbox.png?7fd2e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Umbral Sands Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Umbral_Sands_Postbox.png?b25fe",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -91157,7 +95653,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Brynmoor)",
               "qty": "12-24",
-              "rarity": "1/16.7"
+              "rarity": "1/17.6"
             },
             {
               "source": "Chest (Stormtouched Highlands)",
@@ -91167,7 +95663,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Fractured Plains)",
               "qty": "12-24",
-              "rarity": "1/33.3"
+              "rarity": "1/35.2"
             },
             {
               "source": "Chest (Fractured Plains)",
@@ -91182,7 +95678,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Whispering Swamp)",
               "qty": "12-24",
-              "rarity": "1/14.8"
+              "rarity": "1/15.6"
             },
             {
               "source": "Dead Tree",
@@ -92077,6 +96573,24 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Brynmoor_Falcon_Perch.png?1e24e",
               "station": "Build Menu"
+            },
+            {
+              "name": "Textile Storage",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Textile_Storage.png?0b8b6",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Elegant Incense Sticks",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elegant_Incense_Sticks.png?67a89",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Wind Chime",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Wind_Chime.png?023fc",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -92422,6 +96936,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Fellhollow_Spectral_Magpie_Perch.png?8cc14",
               "station": "Build Menu"
+            },
+            {
+              "name": "Aromatic Incense Sticks",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Incense_Sticks.png?b8000",
+              "station": ""
             }
           ],
           "sources": [
@@ -92850,6 +97370,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Fishing_Rod_Rack.png?7bef0",
               "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Blessed Vessel",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Blessed_Vessel.png?05b5b",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -93021,7 +97547,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Magic logs are obtained by chopping down Magic Trees, with a Rune Logging Axe or better.\n\n(Journal)\nThey say that you can tell how old a tree is by cutting it down and counting the rings. That's true of most trees, but not the magic tree. A magic tree is coy about its age and prefers to hide its rings. All that's left is to guess a magic tree's age, and - as per the adage - a gentleman should never try to guess a magic tree's age. At least guess a few decades younger: they're sensitive to that sort of thing."
+          "description": "Magic logs are obtained by chopping down magic trees, with a rune logging axe or better.\n\n(Journal)\nThey say that you can tell how old a tree is by cutting it down and counting the rings. That's true of most trees, but not the magic tree. A magic tree is coy about its age and prefers to hide its rings. All that's left is to guess a magic tree's age, and - as per the adage - a gentleman should never try to guess a magic tree's age. At least guess a few decades younger: they're sensitive to that sort of thing."
         },
         "step": 5,
         "band": 0,
@@ -93035,6 +97561,119 @@ window.WILDS_STORAGE = [
             "units": 10
           }
         ]
+      },
+      {
+        "name": "Evergreen Logs",
+        "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a",
+        "tier": "",
+        "tierRank": null,
+        "chest": "wood",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Resource"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Elven Wall-Mounted Torch 2",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elven_Wall-Mounted_Torch_2.png?b7405",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Ultra Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Ultra_Compost.png?3b646",
+              "station": "Ultra Compost Bin"
+            },
+            {
+              "name": "Disgleiried Staff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Wand",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Mace",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Shortbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Longbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Crossbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Greataxe",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Warhammer",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Shield",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
+              "station": "Blacksmith's Bench"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Evergreen Tree",
+              "qty": "39-40",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Evergreen logs are obtained by chopping down evergreen trees. A bronze logging axe (or better) is required.\n\n(Journal)\nFear the evergreen. When the arboreal reckoning happens, they will be the ones at the frontline. Their needles will bristle, looking for supple human flesh to plunge into. They will idly toss and catch their cones, ready to send them arcing towards their enemies. And unlike their weak deciduous cousins, they're ready to fight in all seasons."
+        },
+        "step": 6,
+        "band": 0,
+        "rank": 99,
+        "bandLabel": "Logs"
       },
       {
         "name": "Ash Plank",
@@ -93612,6 +98251,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Pristine_Snivelling_Sardine_Trophy.png?2de0a",
               "station": "Build Menu"
+            },
+            {
+              "name": "Granite Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Granite_Altar.png?a1fd9",
+              "station": ""
             }
           ],
           "sources": [],
@@ -93801,6 +98446,18 @@ window.WILDS_STORAGE = [
               "name": "Decorative Penguin Coin",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Decorative_Penguin_Coin.png?d3100",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Limestone Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Limestone_Altar.png?0ad3d",
+              "station": ""
+            },
+            {
+              "name": "Church Pew",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Church_Pew.png?e3368",
               "station": "Build Menu"
             }
           ],
@@ -94123,6 +98780,30 @@ window.WILDS_STORAGE = [
               "name": "Moon Garou Chair 01",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Moon_Garou_Chair_01.png?7d783",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Oil Burner",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Oil_Burner.png?cacba",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Saradomin Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Saradomin_Altar.png?a5988",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Guthix Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Guthix_Altar.png?c8786",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Gilded Zamorak Altar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Zamorak_Altar.png?b8b6e",
               "station": "Build Menu"
             }
           ],
@@ -94581,7 +99262,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Location",
-              "value": "Fellhollow"
+              "value": "* Fellhollow * Dowdun Reach"
             },
             {
               "label": "Respawn time",
@@ -94597,7 +99278,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Thorny irit root requires a steel logging axe to fell. Thorny irit roots can be found in the town of Emberwood, near the surrounding larger lake, in and near the ruined buildings.\n\n(Journal)\nIrit is normally much more manageable and leafy, but here in Fellhollow it was twisted into a hateful thorn-covered vine. Mind your fingers when harvesting it."
+          "description": "Thorny irit roots requires a steel logging axe to harvest irit herbs. Thorny irit roots can be found in certain locations in Fellhollow near the surrounding larger lake, in and near the ruined buildings. In addition, certain spawns can be found around Dowdun Reach.\n\n(Journal)\nIrit is normally much more manageable and leafy, but here in Fellhollow it was twisted into a hateful thorn-covered vine. Mind your fingers when harvesting it."
         },
         "step": 6,
         "band": 1,
@@ -95010,6 +99691,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -95296,6 +99982,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -95684,6 +100375,16 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "10-20",
               "rarity": "1/17.8"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "5/100"
             }
           ],
           "shops": [],
@@ -95904,6 +100605,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -96185,6 +100891,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -96570,6 +101281,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -96776,6 +101492,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -96872,6 +101593,18 @@ window.WILDS_STORAGE = [
               "name": "Storage Ledger",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Storage_Ledger.png?f38b3",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Dowdun Reach Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Dowdun_Reach_Postbox.png?7fd2e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Umbral Sands Postbox",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Umbral_Sands_Postbox.png?b25fe",
               "station": "Build Menu"
             }
           ],
@@ -97025,6 +101758,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "50-70",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "10-20",
+              "rarity": "1/8"
             }
           ],
           "shops": [],
@@ -97115,7 +101853,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Ground Rune Essence is a processed material that is used to make a variety of power level 8 equipment.\n\n(Journal)\nIt's not advised to eat a rune whole. You can bet it's one of the first things that someone did when runes were discovered. In it pops. But the result is anticlimactic: runes don't release any magical properties while they're in there. Earth runes won't magically solve any gall stones; an astral rune won't bless your small-intestine as it worms its way southwards. Then there's the whole 'exiting' thing: passing a rune is not particularly pleasurable.\n\nCrushing a rune beforehand, though? That's slightly more likely to create magical side-effects. Having control over those side-effects, however, is a whole other matter."
+          "description": "Ground rune essence is a processed material that is used to make a variety of power level 8 equipment.\n\n(Journal)\nIt's not advised to eat a rune whole. You can bet it's one of the first things that someone did when runes were discovered. In it pops. But the result is anticlimactic: runes don't release any magical properties while they're in there. Earth runes won't magically solve any gall stones; an astral rune won't bless your small-intestine as it worms its way southwards. Then there's the whole 'exiting' thing: passing a rune is not particularly pleasurable.\n\nCrushing a rune beforehand, though? That's slightly more likely to create magical side-effects. Having control over those side-effects, however, is a whole other matter."
         },
         "stations": [
           "Grindstone"
@@ -97500,6 +102238,24 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Blightwood_Wand.png?ebeb7",
               "station": "Mystic Forge"
+            },
+            {
+              "name": "Super Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Super_Focused_Prayer_Potion.png?71464",
+              "station": "Imbuing Barrel"
+            },
+            {
+              "name": "Disgleiried Staff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Wand",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb",
+              "station": "Mystic Forge"
             }
           ],
           "sources": [
@@ -97779,6 +102535,11 @@ window.WILDS_STORAGE = [
               "source": "Swamp Tar (node)",
               "qty": "1-2",
               "rarity": "Always"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
             }
           ],
           "shops": [
@@ -97800,246 +102561,6 @@ window.WILDS_STORAGE = [
         "step": 0,
         "band": 0,
         "rank": 1
-      },
-      {
-        "name": "Sacred Oil",
-        "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
-        "tier": "",
-        "tierRank": null,
-        "chest": "alchemy",
-        "note": "Brewed from necrotic bonemeal and ectoplasm; a key crafting component for power level 5 armour.",
-        "detail": {
-          "stats": [
-            {
-              "label": "Type",
-              "value": "Processed Material"
-            },
-            {
-              "label": "Released",
-              "value": "15 December 2025"
-            },
-            {
-              "label": "Weight",
-              "value": "0.5 kg"
-            },
-            {
-              "label": "Stack limit",
-              "value": "50"
-            },
-            {
-              "label": "Description",
-              "value": "Made from combining necrotic bonemeal and ectoplasm. Used as a crafting component."
-            }
-          ],
-          "recipes": [
-            {
-              "station": "Brewing Cauldron",
-              "skills": [
-                {
-                  "name": "Artisan",
-                  "xp": 20
-                }
-              ],
-              "materials": [
-                {
-                  "name": "Ectoplasm",
-                  "qty": 3,
-                  "img": "https://dragonwilds.runescape.wiki/images/Ectoplasm.png?c22b3"
-                },
-                {
-                  "name": "Necrotic Bonemeal",
-                  "qty": 3,
-                  "img": "https://dragonwilds.runescape.wiki/images/Necrotic_Bonemeal.png?dd90f"
-                },
-                {
-                  "name": "Clay Vessel",
-                  "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Vessel.png?6b36b"
-                }
-              ],
-              "output": {
-                "name": "Sacred Oil",
-                "qty": 1,
-                "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492"
-              },
-              "unlock": ""
-            }
-          ],
-          "usedIn": [
-            {
-              "name": "Steel Full Helm",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Steel_Full_Helm.png?8267a",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Steel Platebody",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Steel_Platebody.png?bd65d",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Steel Platelegs",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Steel_Platelegs.png?40565",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Splitbark Staff",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Staff.png?92550",
-              "station": "Mystic Forge"
-            },
-            {
-              "name": "Necromancer's Staff",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Staff.png?92c69",
-              "station": "Mystic Forge"
-            },
-            {
-              "name": "Green Dragonhide Coif",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Green_Dragonhide_Coif.png?f0ba4",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Green Dragonhide Body",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Green_Dragonhide_Body.png?32562",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Green Dragonhide Chaps",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Green_Dragonhide_Chaps.png?19ab2",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Shadowscale Hood",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Shadowscale_Hood.png?7986f",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Fallen Hoplite's Helm",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Fallen_Hoplite%27s_Helm.png?ba07d",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Fallen Hoplite's Chest",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Fallen_Hoplite%27s_Chest.png?fb0d1",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Fallen Hoplite's Tassets",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Fallen_Hoplite%27s_Tassets.png?a85d2",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "White Platelegs",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/White_Platelegs.png?302e3",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Necromancer's Robe Bottom",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Robe_Bottom.png?8f047",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Necromancer's Crown",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Crown.png?8dab5",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Necromancer's Robe Top",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Robe_Top.png?40ad2",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Splitbark Helm",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Helm.png?5cdb1",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Ranger Hat",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Ranger_Hat.png?07a9f",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Ranger Tunic",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Ranger_Tunic.png?69c19",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Ranger Tights",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Ranger_Tights.png?d945e",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "White Full Helm",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/White_Full_Helm.png?0273b",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "White Platebody",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/White_Platebody.png?76cff",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Splitbark Body",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Body.png?25d30",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Splitbark Legs",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Legs.png?60e20",
-              "station": "Armour Bench"
-            },
-            {
-              "name": "Spectral Silver Thread",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Spectral_Silver_Thread.png?24a63",
-              "station": "Edna"
-            },
-            {
-              "name": "Splitbark Wand",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Wand.png?df18f",
-              "station": "Mystic Forge"
-            },
-            {
-              "name": "Steel Med Helm",
-              "qty": 1,
-              "img": "https://dragonwilds.runescape.wiki/images/Steel_Med_Helm.png?f38b3",
-              "station": "Armour Bench"
-            }
-          ],
-          "sources": [],
-          "shops": [],
-          "perks": [],
-          "description": "Sacred oil is one of the materials required for making power level 5 armour.\n\n(Journal)\nYou may think an undead bone is no different from a normal bone, and in most cases that's true. The animating forces of necromancy normally just puppet the bones, allowing them to be possessed by a spirit or controlled by some external force.\n\nThe undead of Fellhollow are different. They are animated by the last remnants of their humanity, tiny bits of soul clinging on in tattered forms. They move because they need to and they shudder because they fear what happens when they stop.\n\nAs such, the bones of the Fellhollow dead have strange properties that a skilled craftsman can refine and find uses for.\n\nMorbid, yes, but inventive."
-        },
-        "stations": [
-          "Brewing Cauldron"
-        ],
-        "step": 0,
-        "band": 0,
-        "rank": 3
       },
       {
         "name": "Acrid Adhesive",
@@ -98119,7 +102640,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1-2",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -98212,7 +102733,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "2-4",
-              "rarity": "1/24"
+              "rarity": "1/25"
             },
             {
               "source": "Chest (Umbral Sands)",
@@ -98930,6 +103451,16 @@ window.WILDS_STORAGE = [
           ],
           "sources": [
             {
+              "source": "Garou Thane",
+              "qty": "Unknown",
+              "rarity": "Always"
+            },
+            {
+              "source": "Wild Jade Vine",
+              "qty": "Unknown",
+              "rarity": "Always"
+            },
+            {
               "source": "Black Dragon",
               "qty": "12-15",
               "rarity": "Always"
@@ -98947,7 +103478,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Discordant Residue is a material gathered from enemies and Chest within the Scorned Wilderness. They can be used on the Kiln to craft Harmonised Compound.\n\n(Journal)\nThe life of a creature within Kuldra's Tower is not a pleasant one. Every beast or warrior (even the undead ones) are at constant threat from any of Kuldra's five heads, and the tower itself is a font of anima. Any kind of life expectancy is a luxury.\n\nEvolution has handed the creatures of Kuldra's Tower something of a lifeline. Anima attaches itself to the creatures in a kind of symbiosis. The anima seeps into the creature, feeding on its softer tissue and leaving something like a crystal residue behind. This discordant symbiosis makes the creature hardier, at the cost of a humming, constant pain."
+          "description": "Discordant residue is a material gathered from enemies and chest within the Scorned Wilderness. They can be used on the kiln to craft harmonised compound.\n\n(Journal)\nThe life of a creature within Kuldra's Tower is not a pleasant one. Every beast or warrior (even the undead ones) are at constant threat from any of Kuldra's five heads, and the tower itself is a font of anima. Any kind of life expectancy is a luxury.\n\nEvolution has handed the creatures of Kuldra's Tower something of a lifeline. Anima attaches itself to the creatures in a kind of symbiosis. The anima seeps into the creature, feeding on its softer tissue and leaving something like a crystal residue behind. This discordant symbiosis makes the creature hardier, at the cost of a humming, constant pain."
         },
         "stations": [
           "Kiln"
@@ -99181,7 +103712,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Draconic Vis Wax is a processed material required for making Vis Cloth. It can be crafted in a Brewing Cauldron.\n\n(Journal)\nThe wizards of the Wizards' Tower have managed to artificially generate vis wax, through the Rune Goldberg Machine. It takes piles upon piles of runes and distills them to a thin, waxy substance. It's possibly the least efficient process in the world - the equivalent of sieving a mountain to get a couple of nuggets of gold.\n\nThe alternative is to find vis wax in its natural, unfiltered state, but that has its own mountain-sized problems. You need to siphon it from the most dangerous of dragons, and those dragons need to have been in a state of intense rage when they died. It's enough to make a wizard sigh and approach the mountain with a newly bought sieve."
+          "description": "Draconic vis wax is a processed material required for making vis cloth. It can be crafted in a brewing cauldron.\n\n(Journal)\nThe wizards of the Wizards' Tower have managed to artificially generate vis wax, through the Rune Goldberg Machine. It takes piles upon piles of runes and distills them to a thin, waxy substance. It's possibly the least efficient process in the world - the equivalent of sieving a mountain to get a couple of nuggets of gold.\n\nThe alternative is to find vis wax in its natural, unfiltered state, but that has its own mountain-sized problems. You need to siphon it from the most dangerous of dragons, and those dragons need to have been in a state of intense rage when they died. It's enough to make a wizard sigh and approach the mountain with a newly bought sieve."
         },
         "stations": [
           "Brewing Cauldron"
@@ -99645,7 +104176,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Harmonised Compound is a processed material created at a kiln from discordant residue.\n\n(Journal)\nSmelting discordant residue into harmonised compound is astonishingly reckless. In essence, you're 'cooking anima', which is akin to gargling fuel and then sipping on fire. You are dealing with some of the highest percentages of anima - the lifeblood of the world. We'd tell you to be careful, but this is the person who has wandered into the home of a five-headed dragon with the express intention of killing it."
+          "description": "Harmonised compound is a processed material created at a kiln from discordant residue.\n\n(Journal)\nSmelting discordant residue into harmonised compound is astonishingly reckless. In essence, you're 'cooking anima', which is akin to gargling fuel and then sipping on fire. You are dealing with some of the highest percentages of anima - the lifeblood of the world. We'd tell you to be careful, but this is the person who has wandered into the home of a five-headed dragon with the express intention of killing it."
         },
         "stations": [
           "Kiln"
@@ -99730,6 +104261,18 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Sleeping_Chinchompa.png?44f6e",
               "station": "Build Menu"
+            },
+            {
+              "name": "Elegant Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elegant_Oil.png?1b1a0",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Aromatic Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Oil.png?29f42",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [
@@ -99760,6 +104303,265 @@ window.WILDS_STORAGE = [
         },
         "stations": [
           "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Sacred Oil",
+        "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
+        "tier": "",
+        "tierRank": null,
+        "chest": "alchemy",
+        "note": "Brewed from necrotic bonemeal and ectoplasm; a key crafting component for power level 5 armour.",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "15 December 2025"
+            },
+            {
+              "label": "Weight",
+              "value": "0.5 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "A sanctified oil used in Offering Rituals to moderately boost Prayer Experience."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Sanctifier",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Undead Oil",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b"
+                }
+              ],
+              "output": {
+                "name": "Sacred Oil",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Gilded Sanctifier",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Undead Oil",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b"
+                }
+              ],
+              "output": {
+                "name": "Sacred Oil",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Steel Full Helm",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Steel_Full_Helm.png?8267a",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Steel Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Steel_Platebody.png?bd65d",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Steel Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Steel_Platelegs.png?40565",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Splitbark Staff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Staff.png?92550",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Necromancer's Staff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Staff.png?92c69",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Green Dragonhide Coif",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Green_Dragonhide_Coif.png?f0ba4",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Green Dragonhide Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Green_Dragonhide_Body.png?32562",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Green Dragonhide Chaps",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Green_Dragonhide_Chaps.png?19ab2",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Shadowscale Hood",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Shadowscale_Hood.png?7986f",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Fallen Hoplite's Helm",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Fallen_Hoplite%27s_Helm.png?ba07d",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Fallen Hoplite's Chest",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Fallen_Hoplite%27s_Chest.png?fb0d1",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Fallen Hoplite's Tassets",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Fallen_Hoplite%27s_Tassets.png?a85d2",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "White Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/White_Platelegs.png?302e3",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Necromancer's Robe Bottom",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Robe_Bottom.png?8f047",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Necromancer's Crown",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Crown.png?8dab5",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Necromancer's Robe Top",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Necromancer%27s_Robe_Top.png?40ad2",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Splitbark Helm",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Helm.png?5cdb1",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Ranger Hat",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ranger_Hat.png?07a9f",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Ranger Tunic",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ranger_Tunic.png?69c19",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Ranger Tights",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ranger_Tights.png?d945e",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "White Full Helm",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/White_Full_Helm.png?0273b",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "White Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/White_Platebody.png?76cff",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Splitbark Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Body.png?25d30",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Splitbark Legs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Legs.png?60e20",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Spectral Silver Thread",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Spectral_Silver_Thread.png?24a63",
+              "station": "Edna"
+            },
+            {
+              "name": "Splitbark Wand",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Splitbark_Wand.png?df18f",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Steel Med Helm",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Steel_Med_Helm.png?f38b3",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Focused_Prayer_Potion.png?394af",
+              "station": "Brewing Cauldron"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Sacred oil is one of the materials required for making power level 5 armour. The oil can also be used in a blessed vessel or gilded blessed vessel to boost experience in Prayer when sacrificing remains at a prayer altar.\n\nIt is made by Sanctifying undead oil at a sanctifier, which is unlocked with at level 14 Prayer.\n\n(Journal)\nChurch doors are just as likely - if not more so - to get as creaky as your average door. You don't want Mass to get interrupted by someone trying to creep into the back. It's in these instances that sacred oil can become a congregation-saver."
+        },
+        "stations": [
+          "Sanctifier",
+          "Gilded Sanctifier"
         ],
         "step": 0,
         "band": 0,
@@ -100358,7 +105160,14 @@ window.WILDS_STORAGE = [
             }
           ],
           "recipes": [],
-          "usedIn": [],
+          "usedIn": [
+            {
+              "name": "Light Dancer Robes",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60",
+              "station": "Armour Bench"
+            }
+          ],
           "sources": [
             {
               "source": "Snapdragon (node)",
@@ -100375,6 +105184,9 @@ window.WILDS_STORAGE = [
           "perks": [],
           "description": "Snapdragon seeds are a type of Ghornfell seed, used in the Farming skill. Snapdragon seeds can be obtained from harvesting wild Snapdragon.\n\n(Journal)\nUnfortunately, these seeds do not grow adorable little scaly nightmares to terrorise your enemies.\n\nFortunately, they do grow into useful little medicinal herbs with various uses in herblore. So, an alright trade-off, even if the tiny dragons would be better."
         },
+        "stations": [
+          "Armour Bench"
+        ],
         "plot": "Oak Farming Plot",
         "growsInto": "Snapdragon",
         "step": 0,
@@ -100608,7 +105420,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Avantoe seeds are a type of Fellhollow seed, used in the Farming skill. Avantoe seeds can be used to grow avantoe in a farming plot. However, it is best to plant them in a willow farming plot.\n\nPlanting avantoe seeds in a farming plot will yield 5 experience in Farming.\n\n(Journal)\nBack on the mainland, the avantoe has a reputation for being a little high-maintenance. It only grows after a heavy bout of rainfall, and - even then - the bloom only lasts for a matter of hours. Get distracted, and you can miss the plant's entire life-cycle. Luckily, the climate and soil of Ashenfall means that the avantoe is less flighty than its mainland equivalent.\n\nYou can see why avantoe is the perfect reagent for stamina and agility potions. It lives its short life at speed, and leaves something of itself behind that does the same for you. As in, it can boost your stamina rather than give you a short life."
+          "description": "Avantoe seeds are a type of Fellhollow seed, used in the Farming skill. Avantoe seeds can be used to grow Avantoe (Farming) in a farming plot. However, it is best to plant them in a willow farming plot.\n\nPlanting avantoe seeds in a farming plot will yield 5 experience in Farming.\n\nCurrently, the only possible source of avantoe seeds or plants is through Agility courses.\n\n(Journal)\nBack on the mainland, the avantoe has a reputation for being a little high-maintenance. It only grows after a heavy bout of rainfall, and - even then - the bloom only lasts for a matter of hours. Get distracted, and you can miss the plant's entire life-cycle. Luckily, the climate and soil of Ashenfall means that the avantoe is less flighty than its mainland equivalent.\n\nYou can see why avantoe is the perfect reagent for stamina and agility potions. It lives its short life at speed, and leaves something of itself behind that does the same for you. As in, it can boost your stamina rather than give you a short life."
         },
         "plot": "Willow Farming Plot",
         "growsInto": "Avantoe",
@@ -100843,6 +105655,59 @@ window.WILDS_STORAGE = [
         "bandLabel": "Seeds"
       },
       {
+        "name": "Snape Grass Seeds",
+        "img": "https://dragonwilds.runescape.wiki/images/Snape_Grass_Seeds.png?6f2d6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "farming",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Seed"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Equip and use these seeds to scatter them in a farming plot and start growing!; ; Best planted in Fellhollow plots."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Snape Grass (Farming)",
+              "qty": "1",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Snape grass seeds are a type of seed, used in the Farming skill. Snape grass seeds can be used to grow snape grass (Farming) in a farming plot. However, it is best to plant them in a willow farming plot.\n\nPlanting snape grass seeds in a farming plot will yield 5 experience in Farming. Currently, they can only be found within Fellhollow chests and vaults.\n\n(Journal)\nOn the mainland, snape grass grows wild. Its more common to find it on a ramble than to plant it in a farming plot. But there's something within the Ashenfall soil that switches those two about. Finding snape grass in the wild on Ashenfall is almost an impossibility."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 3,
+        "bandLabel": "Seeds"
+      },
+      {
         "name": "Watermelon Seeds",
         "img": "https://dragonwilds.runescape.wiki/images/Watermelon_Seeds.png?7c089",
         "tier": "",
@@ -101070,6 +105935,59 @@ window.WILDS_STORAGE = [
         "bandLabel": "Seeds"
       },
       {
+        "name": "Ranarr Seeds",
+        "img": "https://dragonwilds.runescape.wiki/images/Ranarr_Seeds.png?80e10",
+        "tier": "",
+        "tierRank": null,
+        "chest": "farming",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Seed"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Equip and use these seeds to scatter them in a farming plot and start growing!; ; Best planted in Umbral plots."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Chest (Umbral Sands)",
+              "qty": "3-6",
+              "rarity": "1/25"
+            },
+            {
+              "source": "Ranarr (Farming)",
+              "qty": "1",
+              "rarity": "1/50"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ranarr seeds are a type of seed, used in the Farming skill. Ranarr seeds can be used to grow ranarr plants in a farming plot. However, it is best to plant them in a yew farming plot.\n\nPlanting ranarr seeds in a farming plot will yield 5 experience in Farming. Currently, they can only be found within Umbral Sands chests and vaults.\n\n(Journal)\nWe're going to get a little philosophical here, so excuse us. You are about to bury and give life to a plant that is renowned for his relationship to Prayer: a skill where you end the life and bury a multitude of creatures. There's a delightful symmetry to it."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5,
+        "bandLabel": "Seeds"
+      },
+      {
         "name": "Ash Tree Seed",
         "img": "https://dragonwilds.runescape.wiki/images/Ash_Tree_Seed.png?ae791",
         "tier": "",
@@ -101242,7 +106160,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "A magic tree seed is a Power level 1 seed, used with the Farming skill to grow a magic tree.\n\n(Journal)\nSeeds are brilliant, aren't they? Within one seed, no bigger than a fingernail, is pure potential. Given the right conditions, it will grow into something as big as an oak tree or as remarkable as a magic tree. They're little Big Bangs in a seed format, distributing mass and foliage from a dense centre."
+          "description": "A magic tree seed is a power level 1 seed, used with the Farming skill to grow a magic tree.\n\n(Journal)\nSeeds are brilliant, aren't they? Within one seed, no bigger than a fingernail, is pure potential. Given the right conditions, it will grow into something as big as an oak tree or as remarkable as a magic tree. They're little Big Bangs in a seed format, distributing mass and foliage from a dense centre."
         },
         "plot": "Anywhere",
         "step": 0,
@@ -101707,6 +106625,30 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Advanced_Spinning_Wheel.png?503ed",
               "station": "Build Menu"
+            },
+            {
+              "name": "Christmas Cracker",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Wintumber Wreath",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Festive Mistletoe (White)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Festive Mistletoe (Red)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -101835,6 +106777,36 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Arcane_Infusion.png?935da",
               "station": "Cooking Range"
+            },
+            {
+              "name": "Festive Mistletoe (White)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Festive Mistletoe (Red)",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Stoic Sentry Helmet",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71",
+              "station": "Armour Bench"
             }
           ],
           "sources": [
@@ -102002,6 +106974,18 @@ window.WILDS_STORAGE = [
               "name": "Weak Focused Fishing Potion",
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Fishing_Potion.png?4c7bd",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Incense Sticks",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Incense_Sticks.png?20c44",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Weak Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Prayer_Potion.png?cf81c",
               "station": "Brewing Cauldron"
             }
           ],
@@ -102439,6 +107423,30 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Agility_Potion.png?d9377",
               "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Lesser Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Prayer_Potion.png?aabc1",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Roving Scout Cowl",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Chaps",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6",
+              "station": "Armour Bench"
             }
           ],
           "sources": [
@@ -102475,9 +107483,6 @@ window.WILDS_STORAGE = [
           "perks": [],
           "description": "Snapdragon is a herb that can be found by harvesting the Snapdragon plant in the Bloodblight Swamp or can be bought from Domri - The Merchant for 12 garou chits.\n\n(Journal)\nChildren are often disappointed that this plant does not resemble an actual dragon. There are no snapping motions in these colourful leaves, and a depressing lack of fire-breathing lizards in the stems."
         },
-        "stations": [
-          "Brewing Cauldron"
-        ],
         "plot": "Oak Farming Plot",
         "growsFrom": "Snapdragon Seeds",
         "step": 0,
@@ -102658,6 +107663,30 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Cooling_Relentless_Infusion.png?f5376",
               "station": "Cooking Range"
+            },
+            {
+              "name": "Elegant Incense Sticks",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elegant_Incense_Sticks.png?67a89",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Light Dancer Hood",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Robes",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Legs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3",
+              "station": "Armour Bench"
             }
           ],
           "sources": [
@@ -102694,11 +107723,6 @@ window.WILDS_STORAGE = [
           "perks": [],
           "description": "Toadflax is found by harvesting the Toadflax plants in the Bloodblight Swamp and can be bought from Domri - The Merchant for 12 garou chits.\n\n(Journal)\nOne of the most popular plants with witches everywhere, as much as for the name as itssupposed to be \"as for its\" use in herblore. One witch, a particularly odd duck called Henrietta, once tried to combine the herb with the amphibian of its namesake. The resulting monstrosity killed five people, before it could finally be put down."
         },
-        "stations": [
-          "Compost Bin",
-          "Brewing Cauldron",
-          "Cooking Range"
-        ],
         "plot": "Oak Farming Plot",
         "growsFrom": "Toadflax Seeds",
         "step": 0,
@@ -102841,6 +107865,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Focused_Fishing_Potion.png?57912",
               "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Aromatic Incense Sticks",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Incense_Sticks.png?b8000",
+              "station": ""
             }
           ],
           "sources": [
@@ -103119,6 +108149,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Stamina_Potion.png?7f693",
               "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Elegant Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elegant_Oil.png?1b1a0",
+              "station": "Brewing Cauldron"
             }
           ],
           "sources": [
@@ -103130,7 +108166,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Avantoe is an herb obtained by harvesting Avantoe plants. It can be farmed by planting avantoe seeds in a willow farming plot, with iron secateurs providing an increased yield when harvesting.\n\n(Journal)\nEverything about the avantoe is quickfire. It grows quickly, blooms fast, and is a superb catalyst, reacting quickly in potion-making. It's a plant in a rush, eager to germinate and get the next avantoe on its way. Meanwhile, I can spend an hour trying to work out what to eat today, and can stare at an empty space where a journal should be for even longer."
+          "description": "Avantoe is an herb obtained by harvesting Avantoe plants. It can be farmed by planting avantoe seeds in a willow farming plot, with iron secateurs providing an increased yield when harvesting.\n\nCurrently, the only possible source of avantoe seeds or plants is through Agility courses.\n\n(Journal)\nEverything about the avantoe is quickfire. It grows quickly, blooms fast, and is a superb catalyst, reacting quickly in potion-making. It's a plant in a rush, eager to germinate and get the next avantoe on its way. Meanwhile, I can spend an hour trying to work out what to eat today, and can stare at an empty space where a journal should be for even longer."
         },
         "stations": [
           "Brewing Cauldron"
@@ -103638,7 +108674,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Wheat is a power level 2 raw ingredient. It can be harvested from wheat (farming) after it has fully grown. Wheat seeds can be used in any farming plot to grow the source plant, but planting the Wheat seeds in a Ash Farming Plot will decrease the chance of disease.\n\n(Journal)\nThese humble grains are the staple of many a burgeoning society. Breads, cakes, pastries and all manner of delicious foodstuffs can be forged from these marvellous stalks."
+          "description": "Wheat is a power level 2 raw ingredient. It can be harvested from wheat (Farming) after it has fully grown. Wheat seeds can be used in any farming plot to grow the source plant, but planting the wheat seeds in an ash farming plot will decrease the chance of disease.\n\n(Journal)\nThese humble grains are the staple of many a burgeoning society. Breads, cakes, pastries and all manner of delicious foodstuffs can be forged from these marvellous stalks."
         },
         "plot": "Ash Farming Plot",
         "growsFrom": "Wheat Seeds",
@@ -103816,6 +108852,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Zombie_Arm.png?40d83",
               "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Christmas Cracker",
+              "qty": 1,
+              "img": "",
+              "station": "Build Menu"
             }
           ],
           "sources": [
@@ -104069,7 +109111,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Bones",
                   "qty": 1,
-                  "img": ""
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 }
               ],
               "output": {
@@ -104092,23 +109134,6 @@ window.WILDS_STORAGE = [
               "output": {
                 "name": "Compost",
                 "qty": 1,
-                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
-              },
-              "unlock": ""
-            },
-            {
-              "station": "Compost Bin",
-              "skills": [],
-              "materials": [
-                {
-                  "name": "Small Animal Fang",
-                  "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
-                }
-              ],
-              "output": {
-                "name": "Compost",
-                "qty": 10,
                 "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
               },
               "unlock": ""
@@ -105200,6 +110225,125 @@ window.WILDS_STORAGE = [
                 "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
               },
               "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Small Bones",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Ranarr Weed",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ranarr_Weed.png?c9c8f"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Ensouled Skeleton Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Skeleton_Bone.png?a3dce"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Ensouled Red Dragon Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Ensouled Blue Dragon Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Ensouled Green Dragon Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Ensouled Black Dragon Bone",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6"
+                }
+              ],
+              "output": {
+                "name": "Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f"
+              },
+              "unlock": ""
             }
           ],
           "usedIn": [],
@@ -105478,7 +110622,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 }
               ],
               "output": {
@@ -106167,6 +111311,23 @@ window.WILDS_STORAGE = [
                 "img": "https://dragonwilds.runescape.wiki/images/Ultra_Compost.png?3b646"
               },
               "unlock": ""
+            },
+            {
+              "station": "Ultra Compost Bin",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Evergreen Logs",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Evergreen_Logs.png?c501a"
+                }
+              ],
+              "output": {
+                "name": "Ultra Compost",
+                "qty": 10,
+                "img": "https://dragonwilds.runescape.wiki/images/Ultra_Compost.png?3b646"
+              },
+              "unlock": ""
             }
           ],
           "usedIn": [],
@@ -106333,6 +111494,11 @@ window.WILDS_STORAGE = [
               "source": "Wild Ruby Vine",
               "qty": "2",
               "rarity": "1/2"
+            },
+            {
+              "source": "Net Fishing Spot (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "70/100"
             }
           ],
           "shops": [],
@@ -108445,7 +113611,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 4,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 },
                 {
                   "name": "Willow Logs",
@@ -109472,7 +114638,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Agony Auntchovy is a power level 7 bait that is used to increase the chance of catching upset fish in Umbral Sands.\n\n(Journal)\nTo attract fish with a sad disposition, there's little better than an understanding anchovy. Misery loves company!"
+          "description": "An agony auntchovy is a power level 7 bait that is used to increase the chance of catching upset fish in Umbral Sands.\n\n(Journal)\nTo attract fish with a sad disposition, there's little better than an understanding anchovy. Misery loves company!"
         },
         "stations": [
           "Crafting Table"
@@ -109762,7 +114928,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Special action",
-              "value": "Overhead Chop"
+              "value": "Overhead chop"
             },
             {
               "label": "Durability",
@@ -109770,7 +114936,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 Rune Bar"
+              "value": "1 rune bar"
             },
             {
               "label": "Weight",
@@ -109819,7 +114985,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Rune Logging Axe is a power level 8 logging axe that can cut Magic Trees. They are crafted on the Blacksmith's Bench, unlocked when crafting rune bar.\n\n(Journal)\nTo a tree, a human with a rune logging axe is their final boss. You are the ultimate test; the nemesis that they have been training for. They have been stretching their branches and aggressively photosynthesising for this moment. They have been fantastising about taking you down, so that they can be talked about in groves for centuries. 'The Lumberjack Ripper', they think. 'That's what they will call me.'"
+          "description": "Rune logging axe is a power level 8 logging axe that can cut magic trees. They are crafted on the blacksmith's bench, unlocked when crafting rune bar.\n\n(Journal)\nTo a tree, a human with a rune logging axe is their final boss. You are the ultimate test; the nemesis that they have been training for. They have been stretching their branches and aggressively photosynthesising for this moment. They have been fantastising about taking you down, so that they can be talked about in groves for centuries. 'The Lumberjack Ripper', they think. 'That's what they will call me.'"
         },
         "stations": [
           "Blacksmith's Bench"
@@ -109929,7 +115095,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Rune Pickaxe is a power level 8 pickaxe that can be crafted at a blacksmith's bench. It can mine the same ores as the previous tiers, dealing 98 damage to minable ores, and 196 with a critical swing.\n\n(Journal)\nIf you fancy a giggle, watch an amateur try to mine runite. Grab a chair, pull yourself a dwarven stout, and watch the carnage.\n\nRunite, you see, actively repels a pickaxe. It twinkles with magic, and that magic - perhaps through some kind of geological evolutionary step - resists any attempt to mine it. Artlessly swing a pickaxe at a clump of runite and the pickaxe will bounce backwards, boomeranging towards the miner's head. There's a reason why field medics are posted at dwarven mines.\n\nThe secret is that runite is soft. Not as soft as clay or gold, perhaps, but softer than most metals. You don't need to swing your pickaxe hard or fast. All that is needed is some finesse and patience. Better still, a runite pickaxe will disrupt the magical fields around the ore, pushing the ore out of the rock."
+          "description": "Rune pickaxe is a power level 8 pickaxe that can be crafted at a blacksmith's bench. It can mine the same ores as the previous tiers, dealing 98 damage to minable ores, and 196 with a critical swing.\n\n(Journal)\nIf you fancy a giggle, watch an amateur try to mine runite. Grab a chair, pull yourself a dwarven stout, and watch the carnage.\n\nRunite, you see, actively repels a pickaxe. It twinkles with magic, and that magic - perhaps through some kind of geological evolutionary step - resists any attempt to mine it. Artlessly swing a pickaxe at a clump of runite and the pickaxe will bounce backwards, boomeranging towards the miner's head. There's a reason why field medics are posted at dwarven mines.\n\nThe secret is that runite is soft. Not as soft as clay or gold, perhaps, but softer than most metals. You don't need to swing your pickaxe hard or fast. All that is needed is some finesse and patience. Better still, a runite pickaxe will disrupt the magical fields around the ore, pushing the ore out of the rock."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -110282,7 +115448,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Repair cost",
-              "value": "1 animal bone"
+              "value": "1 bones"
             },
             {
               "label": "Weight",
@@ -110304,9 +115470,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 8,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Ash Logs",
@@ -110331,7 +115497,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A bone pickaxe is a power level 2 pickaxe that can be crafted at a crafting table. It can mine the same ores as the previous tiers, along with copper ore, and tin ore, dealing 15 damage to minable ores, and 30 damage with a critical swing.\n\nTo unlock the recipe, players must have acquired animal bones.\n\n(Journal)\nWe are made of sturdier stuff than we give ourselves credit for. The human body can withstand a staggering force before our bones give way to the stresses. So too is it for the bones of animals, especially those of Ashenfall. Here, the magic seeps into the marrow and strengthens the bone to be sturdier than before.\n\nWhen used as tools, refined into weapons, these bones can be made to break stone and release the imprisoned metal ore."
+          "description": "A bone pickaxe is a power level 2 pickaxe that can be crafted at a crafting table. It can mine the same ores as the previous tiers, along with copper ore, and tin ore, dealing 15 damage to minable ores, and 30 damage with a critical swing.\n\nTo unlock the recipe, players must have acquired bones.\n\n(Journal)\nWe are made of sturdier stuff than we give ourselves credit for. The human body can withstand a staggering force before our bones give way to the stresses. So too is it for the bones of animals, especially those of Ashenfall. Here, the magic seeps into the marrow and strengthens the bone to be sturdier than before.\n\nWhen used as tools, refined into weapons, these bones can be made to break stone and release the imprisoned metal ore."
         },
         "stations": [
           "Crafting Table"
@@ -110662,7 +115828,7 @@ window.WILDS_STORAGE = [
               "skills": [
                 {
                   "name": "Farming",
-                  "xp": 2
+                  "xp": 3
                 }
               ],
               "materials": [
@@ -110672,9 +115838,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Weeds.png?f9cdc"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Clean Water",
@@ -110694,7 +115860,7 @@ window.WILDS_STORAGE = [
               "skills": [
                 {
                   "name": "Farming",
-                  "xp": 2
+                  "xp": 3
                 }
               ],
               "materials": [
@@ -110704,9 +115870,9 @@ window.WILDS_STORAGE = [
                   "img": "https://dragonwilds.runescape.wiki/images/Weeds.png?f9cdc"
                 },
                 {
-                  "name": "Animal Bone",
+                  "name": "Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+                  "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2"
                 },
                 {
                   "name": "Clean Water",
@@ -114655,7 +119821,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Rune arrows are a power level 8 ammunition that are crafted at a fletching bench, and can be used to craft rune barbed arrow, poisoned rune arrow, and rune fire arrow, though players may wish to simply use Adamant Arrow as they possess the same base damage.\n\n(Journal)\nYou might think that rune is the last metal you would use for an arrow. Rune is a magical metal, and it has diamagnetic properties (meaning that it repels other metals, sometimes with force). You don't want to be aiming at a garou berserker, only to watch the arrow arc away from them.\n\nAs Vannaka would say, 'your problem is that you're thinking like an amateur'. Archers don't actually WANT arrows to hit other metals: they want to slip into the gaps between armour, puncturing an armpit or neck. The best archers also love a trick-shot, hitting an opponent through a sea of allies. The trick is to use the diamagnetism to your benefit, and that - again, to quote Vannaka - 'comes from the hardest skill of all. Practice'."
+          "description": "Rune arrows are a power level 8 ammunition that are crafted at a fletching bench, and can be used to craft rune barbed arrow, poisoned rune arrow, and rune fire arrow, though players may wish to simply use adamant arrow as they possess the same base damage.\n\n(Journal)\nYou might think that rune is the last metal you would use for an arrow. Rune is a magical metal, and it has diamagnetic properties (meaning that it repels other metals, sometimes with force). You don't want to be aiming at a garou berserker, only to watch the arrow arc away from them.\n\nAs Vannaka would say, 'your problem is that you're thinking like an amateur'. Archers don't actually WANT arrows to hit other metals: they want to slip into the gaps between armour, puncturing an armpit or neck. The best archers also love a trick-shot, hitting an opponent through a sea of allies. The trick is to use the diamagnetism to your benefit, and that - again, to quote Vannaka - 'comes from the hardest skill of all. Practice'."
         },
         "stations": [
           "Fletching Bench"
@@ -114834,7 +120000,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Rune Bolts are a power level 8 ammunition crafted at a Fletching Bench. Despite being power level 8, these bolts deal the same damage as adamant bolts.\n\n(Journal)\nYou may have wondered where the phrase 'out of the blue' or 'a bolt from the blue' comes from. Its origins are actually from Misthalin, from the humans who made their way through the mountains to Isafdar. On arrival, they would be ambushed by roving elves, some of whom would fire rune arrows and bolts. Elves are a stealthy bunch, so the first thing a human soldier might know about the ambush would be an arc of blue (the 'blue' being the rune metal). The soldiers would worry about being shot by 'a bolt from the blue', which is where the saying originated.\n\nAlso see 'the thin blue line' and 'screaming blue murder'."
+          "description": "The rune bolts are a power level 8 ammunition crafted at a fletching bench. Despite being power level 8, these bolts deal the same damage as adamant bolts.\n\n(Journal)\nYou may have wondered where the phrase 'out of the blue' or 'a bolt from the blue' comes from. Its origins are actually from Misthalin, from the humans who made their way through the mountains to Isafdar. On arrival, they would be ambushed by roving elves, some of whom would fire rune arrows and bolts. Elves are a stealthy bunch, so the first thing a human soldier might know about the ambush would be an arc of blue (the 'blue' being the rune metal). The soldiers would worry about being shot by 'a bolt from the blue', which is where the saying originated.\n\nAlso see 'the thin blue line' and 'screaming blue murder'."
         },
         "stations": [
           "Fletching Bench"
@@ -115081,7 +120247,7 @@ window.WILDS_STORAGE = [
                 {
                   "name": "Undead Bone",
                   "qty": 3,
-                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?85793"
+                  "img": "https://dragonwilds.runescape.wiki/images/Undead_Bone.png?92464"
                 }
               ],
               "output": {
@@ -115158,9 +120324,9 @@ window.WILDS_STORAGE = [
               ],
               "materials": [
                 {
-                  "name": "Small Animal Fang",
+                  "name": "Small Bones",
                   "qty": 1,
-                  "img": "https://dragonwilds.runescape.wiki/images/Small_Animal_Fang.png?563c3"
+                  "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d"
                 },
                 {
                   "name": "Ash Logs",
@@ -116239,7 +121405,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Scarecrow's Treasure Map 1 is a quest item that is found at an arch between Fractured Plains and Stormtouched Highlands."
+          "description": "Scarecrow's treasure map 1 is a quest item that is found at an arch between Fractured Plains and Stormtouched Highlands."
         },
         "step": 0,
         "band": 0,
@@ -116280,7 +121446,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Scarecrow's Treasure Map 2 is a quest item that is found at the Stormtouched Highlands."
+          "description": "Scarecrow's treasure map 2 is a quest item that is found at the Stormtouched Highlands."
         },
         "step": 0,
         "band": 0,
@@ -116321,7 +121487,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Scarecrow's Treasure Map 3 is a quest item that is found near a bench at the Bloodblight Swamp."
+          "description": "Scarecrow's treasure map 3 is a quest item that is found near a bench at the Bloodblight Swamp."
         },
         "step": 0,
         "band": 0,
@@ -116498,6 +121664,43 @@ window.WILDS_STORAGE = [
         "rank": 3
       },
       {
+        "name": "Fellhollow Letter",
+        "img": "https://dragonwilds.runescape.wiki/images/Fellhollow_Letter.png?ebda4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "24 February 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "varies"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The Fellhollow Letter is a quest item obtained by interacting with the postbox. Once acquired, players must deliver it to the specific address listed in the item's description; successfully completing the delivery allows the item to be exchanged for small rewards."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 3
+      },
+      {
         "name": "Missing Letter",
         "img": "https://dragonwilds.runescape.wiki/images/Missing_Letter.png?633df",
         "tier": "",
@@ -116536,7 +121739,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Missing Letters are quest items in the quest, Letters for the Dead, where players need to collect these throughout Fellhollow."
+          "description": "Missing letters are quest items in the quest, Letters for the Dead, where players need to collect these throughout Fellhollow."
         },
         "step": 0,
         "band": 0,
@@ -117417,6 +122620,50 @@ window.WILDS_STORAGE = [
         "rank": 4
       },
       {
+        "name": "PLAN: Dowdun Postbox",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Dowdun_Postbox.png?9be50",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Postie Pete",
+              "mode": "sell",
+              "cost": 50,
+              "currency": "Infernal Fragment"
+            }
+          ],
+          "perks": [],
+          "description": "PLAN: Dowdun postbox is a consumable that unlocks the Dowdun Reach postbox.\n\nThe plan can be purchased from Evil Emporium for 50."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 4
+      },
+      {
         "name": "Shattered Black Blade",
         "img": "https://dragonwilds.runescape.wiki/images/Shattered_Black_Blade.png?3a276",
         "tier": "",
@@ -117950,7 +123197,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Moonstone is a quest item found after mining moonstone rocks in Umbral Sands. Players will need to hand three of these to Domri - The Merchant to complete the rogue trader section of Icthlarin's Little Helper."
+          "description": "Moonstone is a quest item found after mining moonstone rocks in Umbral Sands. Players will need to hand three of these to Domri - The Merchant to complete the Rogue Trader section of Icthlarin's Little Helper."
         },
         "step": 0,
         "band": 0,
@@ -118007,7 +123254,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "0.33/100"
+              "rarity": "1/303.03"
             },
             {
               "source": "The Radiant",
@@ -118074,7 +123321,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "0.33/100"
+              "rarity": "1/303.03"
             },
             {
               "source": "The Radiant",
@@ -118141,7 +123388,7 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Umbral Sands)",
               "qty": "1",
-              "rarity": "0.34/100"
+              "rarity": "1/294.12"
             },
             {
               "source": "The Radiant",
@@ -118335,7 +123582,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Coiled Desert Rope is a consumable that unlocks the Coiled Desert Rope building decoration."
+          "description": "PLAN: coiled desert rope is a consumable that unlocks the coiled desert rope building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118378,7 +123625,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Desert Vase Collection 01 is a consumable that unlocks the Desert Vase Collection 01 building decoration."
+          "description": "PLAN: desert vase collection 01 is a consumable that unlocks the desert vase collection 01 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118386,7 +123633,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "PLAN: Desert Vase Collection 02",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Desert_Vase_Collection_02.png?08b91",
         "tier": "",
         "tierRank": null,
         "chest": "vestiges",
@@ -118421,7 +123668,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Desert Vase Collection 02 is a consumable that unlocks the Desert Vase Collection 02 building decoration."
+          "description": "PLAN: desert vase collection 02 is a consumable that unlocks the desert vase collection 02 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118429,7 +123676,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "PLAN: Desert Vase Collection 03",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Desert_Vase_Collection_03.png?54f7f",
         "tier": "",
         "tierRank": null,
         "chest": "vestiges",
@@ -118464,7 +123711,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Desert Vase Collection 03 is a consumable that unlocks the Desert Vase Collection 03 building decoration."
+          "description": "PLAN: desert vase collection 03 is a consumable that unlocks the desert vase collection 03 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118472,7 +123719,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "PLAN: Desert Vase Collection 04",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Desert_Vase_Collection_04.png?e025f",
         "tier": "",
         "tierRank": null,
         "chest": "vestiges",
@@ -118507,7 +123754,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Desert Vase Collection 04 is a consumable that unlocks the Desert Vase Collection 04 building decoration."
+          "description": "PLAN: desert vase collection 04 is a consumable that unlocks the desert vase collection 04 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118550,7 +123797,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Large Desert Vase is a consumable that unlocks the Large Desert Vase building decoration."
+          "description": "PLAN: large desert vase is a consumable that unlocks the large desert vase building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118593,7 +123840,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Medium Desert Vase is a consumable that unlocks the Medium Desert Vase building decoration."
+          "description": "PLAN: medium desert vase is a consumable that unlocks the medium desert vase building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118636,7 +123883,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Armchair is a consumable that unlocks the Moon Garou Armchair building decoration."
+          "description": "PLAN: Moon Garou armchair is a consumable that unlocks the Moon Garou armchair building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118679,7 +123926,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Carpet 01 is a consumable that unlocks the Moon Garou Carpet 01 building decoration."
+          "description": "PLAN: Moon Garou carpet 01 is a consumable that unlocks the Moon Garou carpet 01 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118722,7 +123969,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Carpet 02 is a consumable that unlocks the Moon Garou Carpet 02 building decoration."
+          "description": "PLAN: Moon Garou carpet 02 is a consumable that unlocks the Moon Garou carpet 02 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118765,7 +124012,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Chair 01 is a consumable that unlocks the Moon Garou Chair 01 building decoration."
+          "description": "PLAN: Moon Garou chair 01 is a consumable that unlocks the Moon Garou chair 01 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118808,7 +124055,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Chair 02 is a consumable that unlocks the Moon Garou Chair 02 building decoration."
+          "description": "PLAN: Moon Garou chair 02 is a consumable that unlocks the Moon Garou chair 02 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -118851,7 +124098,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou bed is a consumable item that unlocks the Moon Garou Cushion 01."
+          "description": "PLAN: Moon Garou bed is a consumable item that unlocks the Moon Garou cushion 01."
         },
         "step": 0,
         "band": 0,
@@ -118894,7 +124141,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Sunshade 01 is a consumable item that unlocks the Moon Garou Sunshade 01 decoration.\n\nThe plan can be obtained by opening chests through the Umbral Sands region."
+          "description": "PLAN: Moon Garou sunshade 01 is a consumable item that unlocks the Moon Garou sunshade 01 decoration.\n\nThe plan can be obtained by opening chests through the Umbral Sands region."
         },
         "step": 0,
         "band": 0,
@@ -118933,7 +124180,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Sunshade 02 is a consumable item that unlocks the Moon Garou Sunshade 02 decoration.\n\nThe plan can be obtained by opening chests through the Umbral Sands region."
+          "description": "PLAN: Moon Garou sunshade 02 is a consumable item that unlocks the Moon Garou sunshade 02 decoration.\n\nThe plan can be obtained by opening chests through the Umbral Sands region."
         },
         "step": 0,
         "band": 0,
@@ -118976,7 +124223,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Table 01 is a consumable that unlocks the Moon Garou Table 01 building decoration."
+          "description": "PLAN: Moon Garou table 01 is a consumable that unlocks the Moon Garou table 01 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -119019,7 +124266,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Moon Garou Table 02 is a consumable that unlocks the Moon Garou Table 02 building decoration."
+          "description": "PLAN: Moon Garou table 02 is a consumable that unlocks the Moon Garou table 02 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -119062,7 +124309,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Rolled Moon Garou Carpet 01 is a consumable that unlocks the Rolled Moon Garou Carpet 01 building decoration."
+          "description": "PLAN: rolled Moon Garou carpet 01 is a consumable that unlocks the rolled Moon Garou carpet 01 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -119105,7 +124352,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Rolled Moon Garou Carpet 02 is a consumable that unlocks the Rolled Moon Garou Carpet 02 building decoration."
+          "description": "PLAN: rolled Moon Garou carpet 02 is a consumable that unlocks the rolled Moon Garou carpet 02 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -119148,7 +124395,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Small Desert Vase is a consumable that unlocks the Small Desert Vase building decoration."
+          "description": "PLAN: small desert vase is a consumable that unlocks the small desert vase building decoration."
         },
         "step": 0,
         "band": 0,
@@ -119191,7 +124438,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Standing Moon Garou Carpet 01 is a consumable that unlocks the Standing Moon Garou Carpet 01 building decoration."
+          "description": "PLAN: standing Moon Garou carpet 01 is a consumable that unlocks the standing Moon Garou carpet 01 building decoration."
         },
         "step": 0,
         "band": 0,
@@ -119234,7 +124481,51 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Standing Moon Garou Carpet 02 is a consumable that unlocks the Standing Moon Garou Carpet 02 building decoration."
+          "description": "PLAN: standing Moon Garou carpet 02 is a consumable that unlocks the standing Moon Garou carpet 02 building decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "PLAN: Umbral Postbox",
+        "img": "https://dragonwilds.runescape.wiki/images/PLAN-_Umbral_Postbox.png?ee36d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "23 June 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Postie Pete",
+              "mode": "sell",
+              "cost": 50,
+              "currency": "Garou Chit"
+            }
+          ],
+          "perks": [],
+          "description": "PLAN: Umbral postbox is a consumable that unlocks the Umbral Sands postbox.\n\nThe plan can be purchased from Evil Emporium for 50 ."
         },
         "step": 0,
         "band": 0,
@@ -119661,7 +124952,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "A Reel Downer Reward Pack is a quest reward after completing the quest, A Reel Downer. Players can find Garou Chit, a Tome of Fishing - Vol 2 skill tome, a Super Focused Fishing Potion, and 10 Adamantite Ore."
+          "description": "A Reel Downer reward pack is a quest reward after completing the quest, A Reel Downer. Players can find garou chit, a Tome of Fishing - Vol 2 skill tome, a super Focused Fishing potion, and 10 adamantite ore."
         },
         "step": 0,
         "band": 0,
@@ -120046,7 +125337,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Brine-Soaked Band is a vestige that unlocks the ability to create Pescaling Ring, which reduces fish's stamina by 5-15% while worn.\n\nThe vestige can be obtained through Façade's Front for 15."
+          "description": "Brine-soaked band is a vestige that unlocks the ability to create the Pescaling ring, which reduces fish's stamina by 5-15% while worn.\n\nThe vestige can be obtained through Façade's Front for 15."
         },
         "step": 0,
         "band": 0,
@@ -120094,7 +125385,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Brine-Soaked Bauble is a vestige that unlocks the ability to create the Pescaling Amulet, which provides a 5% increased chance of catching pristine fish while worn.\n\nThe vestige can be obtained through Façade's Front for 15."
+          "description": "Brine-soaked bauble is a vestige that unlocks the ability to create the Pescaling amulet, which provides a 5% increased chance of catching pristine fish while worn.\n\nThe vestige can be obtained through Façade's Front for 15."
         },
         "step": 0,
         "band": 0,
@@ -120687,7 +125978,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Coral Nubbin is a vestige that unlocks the Penguin Helmet, which looks like a hood. It has no stats as it is purely cosmetic.\n\nThe vestige can be obtained through Façade's Front for 15."
+          "description": "Coral nubbin is a vestige that unlocks the penguin helmet, which looks like a hood. It has no stats as it is purely cosmetic.\n\nThe vestige can be obtained through Façade's Front for 15."
         },
         "step": 0,
         "band": 0,
@@ -121233,7 +126524,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Glorious Cake is a quest item made exclusively at the Goblin Stove during the Cook's Assistant quest."
+          "description": "The glorious cake is a quest item made exclusively at the goblin stove during the Cook's Assistant quest."
         },
         "stations": [
           "Goblin Stove"
@@ -121626,7 +126917,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "KotHaar Numbering For Dummies is a quest item that the KotHaar Bouncer gives the player to solve their riddle."
+          "description": "KotHaar Numbering For Dummies is a quest item that the KotHaar bouncer gives the player to solve their riddle."
         },
         "step": 0,
         "band": 0,
@@ -122461,7 +127752,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "MOUNT: Manafem Midnight is an unreleased vestige that unlocks the Manafem Midnight appearence for the magic carpet mount. It is currently unobtainable in-game."
+          "description": "MOUNT: Manafem midnight is an unreleased vestige that unlocks the Manafem midnight appearence for the magic carpet mount. It is currently unobtainable in-game."
         },
         "step": 0,
         "band": 0,
@@ -122857,7 +128148,44 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Bronze Penguin Miniature is a plan that can be obtained at Façade's Front for 8. This plan unlocks the Bronze Penguin Miniature decoration."
+          "description": "PLAN: bronze penguin miniature is a plan that can be obtained at Façade's Front for 8. This plan unlocks the bronze penguin miniature decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Church Stained Glass Window",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: church stained glass window is a plan."
         },
         "step": 0,
         "band": 0,
@@ -122905,14 +128233,14 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Copper Penguin Miniature is a plan that can be obtained at Façade's Front for 7. This plan unlocks the Copper Penguin Miniature decoration."
+          "description": "PLAN: copper penguin miniature is a plan that can be obtained at Façade's Front for 7. This plan unlocks the copper penguin miniature decoration."
         },
         "step": 0,
         "band": 0,
         "rank": 99
       },
       {
-        "name": "PLAN: Dowdun Postbox",
+        "name": "PLAN: God Statue - Guthix",
         "img": "",
         "tier": "",
         "tierRank": null,
@@ -122926,7 +128254,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Released",
-              "value": "23 June 2026"
+              "value": "8 December 2026"
             },
             {
               "label": "Weight",
@@ -122942,7 +128270,192 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "PLAN: Dowdun Postbox is a consumable that has an unknown unlock."
+          "description": "PLAN: god statue - Guthix"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: God Statue - Guthix (Small)",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: god statue - Guthix (small)"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: God Statue - Saradomin",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: god statue - Saradomin"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: God Statue - Saradomin (Small)",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: god statue - Saradomin (small)"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: God Statue - Zamorak",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: god statue - Zamorak"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: God Statue - Zamorak (Small)",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: god statue - Zamorak (small)"
         },
         "step": 0,
         "band": 0,
@@ -122990,7 +128503,155 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Gold Penguin Miniature is a plan that can be obtained at Façade's Front for 15. This plan unlocks the Gold Penguin Miniature decoration."
+          "description": "PLAN: gold penguin miniature is a plan that can be obtained at Façade's Front for 15. This plan unlocks the gold penguin miniature decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Narrow Church Stained Glass Window",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: narrow church stained glass window"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Narrow Stained Glass Window - Guthix",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: narrow stained glass window - Guthix"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Narrow Stained Glass Window - Saradomin",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: narrow stained glass window - Saradomin"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Narrow Stained Glass Window - Zamorak",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: narrow stained glass window - Zamorak"
         },
         "step": 0,
         "band": 0,
@@ -123038,7 +128699,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Penguin Decorative Coin is a plan that can be obtained at Façade's Front for 1. This plan unlocks the Decorative Penguin Coin decoration."
+          "description": "PLAN: penguin decorative coin is a plan that can be obtained at Façade's Front for 1. This plan unlocks the decorative penguin coin decoration."
         },
         "step": 0,
         "band": 0,
@@ -123086,7 +128747,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Penguin Decorative Tapestry is a plan that can be obtained at Façade's Front for 5. This plan unlocks the Penguin Tapestry decoration."
+          "description": "PLAN: penguin decorative tapestry is a plan that can be obtained at Façade's Front for 5. This plan unlocks the penguin tapestry decoration."
         },
         "step": 0,
         "band": 0,
@@ -123134,7 +128795,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Penguin Statue 01 is a plan that can be obtained at Façade's Front for 50. This plan unlocks the Penguin Statue 01 decoration."
+          "description": "PLAN: penguin statue 01 is a plan that can be obtained at Façade's Front for 50. This plan unlocks the penguin statue 01 decoration."
         },
         "step": 0,
         "band": 0,
@@ -123182,7 +128843,229 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Polar Bear Decorative Tapestry is a plan that can be obtained at Façade's Front for 5. This plan unlocks the Polar Bear Tapestry decoration."
+          "description": "PLAN: polar bear decorative tapestry is a plan that can be obtained at Façade's Front for 5. This plan unlocks the polar bear tapestry decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Religious Wall Symbol - Guthix",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Religious wall Symbol - Guthix"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Religious Wall Symbol - Guthix (Wooden)",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: religious wall symbol - Guthix (wooden)"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Religious Wall Symbol - Saradomin",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Religious wall symbol - Saradomin"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Religious Wall Symbol - Saradomin (Wooden)",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: religious wall symbol - Saradomin (wooden)"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Religious Wall Symbol - Zamorak",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Religious wall symbol - Zamorak"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Religious Wall Symbol - Zamorak (Wooden)",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: religious wall symbol - Zamorak (wooden)"
         },
         "step": 0,
         "band": 0,
@@ -123230,7 +129113,118 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Silver Penguin Miniature is a plan that can be obtained at Façade's Front for 10. This plan unlocks the Silver Penguin Miniature decoration."
+          "description": "PLAN: silver penguin miniature is a plan that can be obtained at Façade's Front for 10. This plan unlocks the silver penguin miniature decoration."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Stained Glass Window - Guthix",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: stained glass window - Guthix"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Stained Glass Window - Saradomin",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: stained glass window - Saradomin"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "PLAN: Stained Glass Window - Zamorak",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Consumable"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "PLAN: stained glass window - Guthix"
         },
         "step": 0,
         "band": 0,
@@ -123278,7 +129272,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Stone Penguin Miniature is a plan that can be obtained at Façade's Front for 3. This plan unlocks the Stone Penguin Miniature decoration."
+          "description": "PLAN: stone penguin miniature is a plan that can be obtained at Façade's Front for 3. This plan unlocks the stone penguin miniature decoration."
         },
         "step": 0,
         "band": 0,
@@ -123326,7 +129320,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Suspicious Penguin Miniature 01 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the Suspicious Penguin Miniature 01 decoration."
+          "description": "PLAN: suspicious penguin miniature 01 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the suspicious penguin miniature 01 decoration."
         },
         "step": 0,
         "band": 0,
@@ -123374,7 +129368,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Suspicious Penguin Miniature 02 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the Suspicious Penguin Miniature 02 decoration."
+          "description": "PLAN: suspicious penguin miniature 02 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the suspicious penguin miniature 02 decoration."
         },
         "step": 0,
         "band": 0,
@@ -123422,7 +129416,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Suspicious Penguin Miniature 03 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the Suspicious Penguin Miniature 03 decoration."
+          "description": "PLAN: suspicious penguin miniature 03 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the suspicious penguin miniature 03 decoration."
         },
         "step": 0,
         "band": 0,
@@ -123470,7 +129464,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Suspicious Penguin Miniature 04 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the Suspicious Penguin Miniature 04 decoration."
+          "description": "PLAN: suspicious penguin miniature 04 is a plan that can be obtained at Façade's Front for 10. This plan unlocks the suspicious penguin miniature 04 decoration."
         },
         "step": 0,
         "band": 0,
@@ -123518,44 +129512,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "PLAN: Tin Penguin Miniature is a plan that can be obtained at Façade's Front for 5. This plan unlocks the Tin Penguin Miniature decoration."
-        },
-        "step": 0,
-        "band": 0,
-        "rank": 99
-      },
-      {
-        "name": "PLAN: Umbral Postbox",
-        "img": "",
-        "tier": "",
-        "tierRank": null,
-        "chest": "vestiges",
-        "note": "",
-        "detail": {
-          "stats": [
-            {
-              "label": "Type",
-              "value": "Consumable"
-            },
-            {
-              "label": "Released",
-              "value": "23 June 2026"
-            },
-            {
-              "label": "Weight",
-              "value": "0 kg"
-            },
-            {
-              "label": "Stack limit",
-              "value": "99"
-            }
-          ],
-          "recipes": [],
-          "usedIn": [],
-          "sources": [],
-          "shops": [],
-          "perks": [],
-          "description": "PLAN: Umbral Postbox is a consumable that has an unknown unlock."
+          "description": "PLAN: tin penguin miniature is a plan that can be obtained at Façade's Front for 5. This plan unlocks the tin penguin miniature decoration."
         },
         "step": 0,
         "band": 0,
@@ -123644,7 +129601,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Prestigious Prototype is a vestige that unlocks the Penguin Cape.\n\nThe vestige can be obtained through Façade's Front for 30."
+          "description": "Prestigious prototype is a vestige that unlocks the penguin cape.\n\nThe vestige can be obtained through Façade's Front for 30."
         },
         "step": 0,
         "band": 0,
@@ -123851,7 +129808,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Scrap mired in subterfuge is a vestige that unlocks the KGP Hat.\n\nThe vestige can be obtained through Façade's Front for 30."
+          "description": "Scrap mired in subterfuge is a vestige that unlocks the KGP hat.\n\nThe vestige can be obtained through Façade's Front for 30."
         },
         "step": 0,
         "band": 0,
@@ -124904,7 +130861,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Tuxedo Patch is a vestige that unlocks the ability to create both the Penguin Body and Penguin Legs.\n\nThe vestige can be obtained through Façade's Front for 15."
+          "description": "Tuxedo patch is a vestige that unlocks the ability to create both the penguin body and penguin legs.\n\nThe vestige can be obtained through Façade's Front for 15."
         },
         "step": 0,
         "band": 0,
@@ -125249,7 +131206,7 @@ window.WILDS_STORAGE = [
           ],
           "shops": [],
           "perks": [],
-          "description": "Zi's core is a quest item that players receive after defeating the Reforged Zi boss from the quest Brink of Extinction. Players will need to turn this into the KotHaar Bouncer to complete the quest."
+          "description": "Zi's core is a quest item that players receive after defeating the Reforged Zi boss from the quest Brink of Extinction. Players will need to turn this into the KotHaar bouncer to complete the quest."
         },
         "step": 0,
         "band": 0,
@@ -125534,6 +131491,11 @@ window.WILDS_STORAGE = [
               "source": "Skeletal Blightshot",
               "qty": "6-10",
               "rarity": "1/4"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
             }
           ],
           "shops": [],
@@ -126745,6 +132707,11 @@ window.WILDS_STORAGE = [
               "rarity": "40/100"
             },
             {
+              "source": "Garou Thane",
+              "qty": "Unknown",
+              "rarity": "Unknown"
+            },
+            {
               "source": "Garou King",
               "qty": "6-12",
               "rarity": "1/2"
@@ -126855,7 +132822,7 @@ window.WILDS_STORAGE = [
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Penguin Coins are an activity-based currency only acquired during the Penguin Hunting activity by finding KGP agents throughout Ashenfall. They can be used at Facade's Front to purchase new buildables and crafting recipes."
+          "description": "Penguin coins are an activity-based currency only acquired during the penguin hunting activity by finding KGP agents throughout Ashenfall. They can be used at Facade's Front to purchase new buildables and crafting recipes."
         },
         "step": 0,
         "band": 0,
@@ -126869,8 +132836,60 @@ window.WILDS_STORAGE = [
     "label": "Miscellaneous",
     "items": [
       {
+        "name": "Blue Partyhat",
+        "img": "https://dragonwilds.runescape.wiki/images/Blue_Partyhat.png?89c33",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/40"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The blue partyhat is a partyhat that can be obtained through chests in Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
         "name": "Bones",
-        "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305",
+        "img": "https://dragonwilds.runescape.wiki/images/Bones.png?df5f2",
         "tier": "",
         "tierRank": null,
         "chest": "misc",
@@ -126905,12 +132924,883 @@ window.WILDS_STORAGE = [
               "qty": 10,
               "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
               "station": "Compost Bin"
+            },
+            {
+              "name": "Peach",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d",
+              "station": ""
+            },
+            {
+              "name": "Leather Shield",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Leather_Shield.png?89f78",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Tannery",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Tannery.png?f15ca",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Ferocious Infusion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ferocious_Infusion.png?fdf82",
+              "station": "Stone Range"
+            },
+            {
+              "name": "Ferocious Infusion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ferocious_Infusion.png?fdf82",
+              "station": "Cooking Range"
+            },
+            {
+              "name": "Goblin \"Swingslash\"",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Goblin_%22Swingslash%22.png?240ee",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Bone Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Bone_Dagger.png?240ee",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Bone Pickaxe",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Bone_Pickaxe.png?561ef",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Bone Club",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Bone_Club.png?240ee",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Reinforced Helmet",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Reinforced_Helmet.png?0b97c",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Reinforced Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Reinforced_Body.png?0b97c",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Reinforced Legs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Reinforced_Legs.png?aeaba",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Weak Focused Mining Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Mining_Potion.png?5a0d4",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Chieftain's Blade",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Chieftain%27s_Blade.png?561ef",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Garou Trophy 03",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Trophy_03.png?12459",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Tusks 03",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Tusks_03.png?05131",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Tusks 02",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Tusks_02.png?05131",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Hanging Ornament 01",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Hanging_Ornament_01.png?f13bf",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Trophy 02",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Trophy_02.png?12459",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Trophy 04",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Trophy_04.png?12459",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Hanging Ornament 04",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Hanging_Ornament_04.png?46df3",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Tusks 01",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Tusks_01.png?05131",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Hanging Ornament 02",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Hanging_Ornament_02.png?4f202",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Trophy 01",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Trophy_01.png?12459",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Garou Hanging Ornament 03",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Garou_Hanging_Ornament_03.png?4232a",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Grieving Moonstaff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Grieving_Moonstaff.png?b0c4d",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Stone Range",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stone_Range.png?f22cc",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Plant Cure",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Plant_Cure.png?ab06e",
+              "station": "Stone Range"
+            },
+            {
+              "name": "Plant Cure",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Plant_Cure.png?ab06e",
+              "station": "Cooking Range"
+            },
+            {
+              "name": "Ulv's Longbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Ulv%27s_Longbow.png?b788c",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Zombie Arm",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Zombie_Arm.png?40d83",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Lougrim Memorial Shrine",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Lougrim_Memorial_Shrine.png?1933a",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Sleeping Chinchompa",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Sleeping_Chinchompa.png?44f6e",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Rotridden Cow Trophy",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Rotridden_Cow_Trophy.png?3eb2f",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Terrorbird Trophy",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Terrorbird_Trophy.png?e4bec",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Zombie Cow Trophy",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Zombie_Cow_Trophy.png?8e1e6",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Lesser Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Prayer_Potion.png?aabc1",
+              "station": "Brewing Cauldron"
             }
           ],
-          "sources": [],
+          "sources": [
+            {
+              "source": "Goblin Warrior",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Goblin Archer",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Deer",
+              "qty": "2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Cow",
+              "qty": "2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Cow",
+              "qty": "2",
+              "rarity": "50/100"
+            },
+            {
+              "source": "Garou Berserker",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Garou Hunter",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Garou Druid",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Terrorbird",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Wolf",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Dire Wolf",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Sheep",
+              "qty": "2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Ram",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Goblin Runt",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Goblin Bruiser",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chest (Brynmoor)",
+              "qty": "2-4",
+              "rarity": "1/17.5"
+            },
+            {
+              "source": "Chest (Fractured Plains)",
+              "qty": "2-4",
+              "rarity": "1/35"
+            },
+            {
+              "source": "Chest (Whispering Swamp)",
+              "qty": "2-4",
+              "rarity": "1/15.5"
+            },
+            {
+              "source": "Zombie Cow",
+              "qty": "1-3",
+              "rarity": "50/100"
+            },
+            {
+              "source": "Dragon Wolf",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "2-4",
+              "rarity": "1/17"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "2-4",
+              "rarity": "2.43/100"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "2-4",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1-5",
+              "rarity": "80/100"
+            }
+          ],
+          "shops": [
+            {
+              "seller": "Iasadair - The Merchant",
+              "mode": "buy",
+              "cost": 3,
+              "currency": "Garou Chit"
+            }
+          ],
+          "perks": [],
+          "description": "Bones are the remains of monsters with an animalistic or humanoid appearance, which give 10 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches, or cast Bark To Bones on a tree to receive bones.\n\nBones can be dropped by animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBit macabre really, isn't it? In your hands are the remains of a being that, in all likelihood, you offed yourself. And we're being charitable with 'macabre'. Some might say that, by stockpiling these bones, you're bordering on the psychotic.\n\nIt all depends what you do next, really. Bury the bones and 'some' might say that you've done a good deed. Make an ashtray with them, and Death would raise an absent eyebrow."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Green Partyhat",
+        "img": "https://dragonwilds.runescape.wiki/images/Green_Partyhat.png?641bd",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/40"
+            }
+          ],
           "shops": [],
           "perks": [],
-          "description": "Bones are retrieved from killing animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Players can also receive it by casting Bark To Bones on a tree. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.\n\n(Journal)\nBones are not just the favoured materials of necromancers, they can be incredibly useful to a skilled survivalist as well. Designed to withstand great force, while still being as light as possible, bones make excellent components in an array of crafting recipes."
+          "description": "The green partyhat is a partyhat that can be obtained through chest in Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Purple Partyhat",
+        "img": "https://dragonwilds.runescape.wiki/images/Purple_Partyhat.png?3f66a",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/40"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The purple partyhat is a partyhat that can be obtained through chest in Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Red Partyhat",
+        "img": "https://dragonwilds.runescape.wiki/images/Red_Partyhat.png?ea368",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "5/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/40"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The red partyhat is a partyhat that can be obtained through chests in Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Small Bones",
+        "img": "https://dragonwilds.runescape.wiki/images/Small_Bones.png?dc04d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "15 April 2025"
+            },
+            {
+              "label": "Weight",
+              "value": "0.25 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Bronze Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Bronze_Dagger.png?9ec22",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Bone Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Bone_Dagger.png?240ee",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Fang Arrow",
+              "qty": 33,
+              "img": "https://dragonwilds.runescape.wiki/images/Fang_Arrow.png?68b2a",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Evasive Infusion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Evasive_Infusion.png?15390",
+              "station": "Stone Range"
+            },
+            {
+              "name": "Evasive Infusion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Evasive_Infusion.png?15390",
+              "station": "Cooking Range"
+            },
+            {
+              "name": "Weak Focused Attack Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Attack_Potion.png?4c820",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Focused Attack Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Focused_Attack_Potion.png?b65b4",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Zombie Rat Trophy",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Zombie_Rat_Trophy.png?49a81",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            },
+            {
+              "name": "Peach",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Peach.png?cfe3d",
+              "station": ""
+            },
+            {
+              "name": "Weak Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Prayer_Potion.png?cf81c",
+              "station": "Brewing Cauldron"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Giant Rat",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Kebbit",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chicken",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chinchompa",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Putrid Rat",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Magpie",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Gyrfalcon",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chest (Brynmoor)",
+              "qty": "2-4",
+              "rarity": "1/17.5"
+            },
+            {
+              "source": "Chest (Fractured Plains)",
+              "qty": "2-4",
+              "rarity": "1/35"
+            },
+            {
+              "source": "Chest (Whispering Swamp)",
+              "qty": "2-4",
+              "rarity": "1/15.5"
+            },
+            {
+              "source": "Rotridden Rat",
+              "qty": "1-2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Zombie Rat",
+              "qty": "1-2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Desert Devil Kebbit",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "1-3",
+              "rarity": "1/17"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "2-4",
+              "rarity": "3.4/100"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "2-4",
+              "rarity": "2.43/100"
+            },
+            {
+              "source": "Chest (Dowdun Reach)",
+              "qty": "1-3",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "2-4",
+              "rarity": "20/100"
+            },
+            {
+              "source": "Chest (Fellhollow)",
+              "qty": "Unknown",
+              "rarity": "Unknown"
+            }
+          ],
+          "shops": [
+            {
+              "seller": "Iasadair - The Merchant",
+              "mode": "buy",
+              "cost": 2,
+              "currency": "Garou Chit"
+            }
+          ],
+          "perks": [],
+          "description": "Small bones are the remains obtained from killing monsters, which give 5 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\n(Journal)\nIf you've eaten a rat, the least you can do is bury its bones. Its given you the gift of a sinewy, terrible meal; you can return the favour by quickening its journey to the Underworld. That's right, by burying bones, you are blessing their path to the afterlife. And Death does like it when he sees a super-powered rat-soul speeding past him."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "White Partyhat",
+        "img": "https://dragonwilds.runescape.wiki/images/White_Partyhat.png?51bf5",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/40"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The white partyhat is a partyhat that can be obtained through chest in Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Yellow Partyhat",
+        "img": "https://dragonwilds.runescape.wiki/images/Yellow_Partyhat.png?b9ec5",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (Brynmoor)",
+              "qty": "1",
+              "rarity": "1/100"
+            },
+            {
+              "source": "Chest (Scorned Wilderness)",
+              "qty": "1",
+              "rarity": "1/40"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "The yellow partyhat is a partyhat that can be obtained through chests in Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 1
+      },
+      {
+        "name": "Ensouled Black Dragon Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Black Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Black Dragon",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled black dragon bones are associated with the Prayer skill, and are dropped by black dragons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nThere was once a black dragon, fondly nicknamed 'Stevie', who was the alpha of a particular flight of dragons (the correct collective noun, we looked it up). He and his other dragons would terrorise garou in the Fractured Plains - until Kuldra intervened and killed every last one of them.\n\nWhat made Stevie and his dragons so interesting is that they all became ensouled bones on death, rather than progress to their dragon afterlife. It created a high-risk game of chance for the garou. Every so often, a garou shaman would look to reanimate a bone from the pile that the dragons left behind. If it was a 'basic' black dragon, that shaman might have a chance. But if it was a bone from Stevie - well, they had no chance at all.\n\nSo, think about that as you reanimate your ensouled black dragon bone. It may be Stevie."
         },
         "stations": [
           "Compost Bin"
@@ -126918,16 +133808,2545 @@ window.WILDS_STORAGE = [
         "step": 0,
         "band": 0,
         "rank": 2
+      },
+      {
+        "name": "Undead Oil",
+        "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "Made from combining necrotic bonemeal and ectoplasm. Take to a Sanctifier to remove the undead-ness."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Ectoplasm",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ectoplasm.png?c22b3"
+                },
+                {
+                  "name": "Necrotic Bonemeal",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Necrotic_Bonemeal.png?dd90f"
+                },
+                {
+                  "name": "Clay Vessel",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Vessel.png?6b36b"
+                }
+              ],
+              "output": {
+                "name": "Undead Oil",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Undead_Oil.png?90b5b"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Sacred Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
+              "station": "Sanctifier"
+            },
+            {
+              "name": "Sacred Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Sacred_Oil.png?d2492",
+              "station": "Gilded Sanctifier"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Undead oil is one of the materials required for making power level 5 armour.\n\n(Journal)\nYou may think an undead bone is no different from a normal bone, and in most cases that's true. The animating forces of necromancy normally just puppet the bones, allowing them to be possessed by a spirit or controlled by some external force.\n\nThe undead of Fellhollow are different. They are animated by the last remnants of their humanity, tiny bits of soul clinging on in tattered forms. They move because they need to and they shudder because they fear what happens when they stop.\n\nAs such, the bones of the Fellhollow dead have strange properties that a skilled craftsman can refine and find uses for.\n\nMorbid, yes, but inventive."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 3
+      },
+      {
+        "name": "Dowdun Reach Letter",
+        "img": "https://dragonwilds.runescape.wiki/images/Dowdun_Reach_Letter.png?f255b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "varies"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Dowdun Reach letter is obtained from the Dowdun Reach postbox"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 4
+      },
+      {
+        "name": "Umbral Sands Letter",
+        "img": "https://dragonwilds.runescape.wiki/images/Umbral_Sands_Letter.png?104bc",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "varies"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Umbral Sands letter is obtained from the Umbral Sands postbox.\n\nThere are 9 different letters you can get from an Umbral Sands Postbox. Dunes of Uzzer Pyramid - Dunes of Uzzer - Umbral Sands\n\nOasis - Dunes of Uzzer - Umbral Sands Alcarrid Oasis Oasis - Alcarrid Oasis - Umbral Sands\n\nMesa Camp - Alcarrid Oasis - Umbral Sands\n\nKalphite Nest - Alcarrid Oasis - Umbral Sands Manafem Plains Pyramid - Manafem Plains - Umbral Sands\n\nRuins - Manafem Plains - Umbral Sands Burning Spire Pyramid - Burning Spire - Umbral Sands\n\nSpire Crossing - Burning Spire - Umbral Sands"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 5
+      },
+      {
+        "name": "Aromatic Incense Sticks",
+        "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Incense_Sticks.png?b8000",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A richly scented incense stick made from potent herbs, offering an even more powerful burn."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Willow Logs",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Willow_Logs.png?abad3"
+                },
+                {
+                  "name": "Irit",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Irit.png?ad481"
+                }
+              ],
+              "output": {
+                "name": "Aromatic Incense Sticks",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Incense_Sticks.png?b8000"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Aromatic incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\n\nAromatic incense sticks are also used in the secondary quest Restoring Balance.\n\n(Journal)\nImagine a Venn diagram with one circle denoting 'people who dislike their own scent' and the other circle representing 'people who like wearing flannel shirts and listening to throat-singing'. If you're in the middle of that overlap, then go ahead and buy some Aromatic Incense Sticks."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Aromatic Oil",
+        "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Oil.png?29f42",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "A refined oil used as fuel in Incense Burners. Burns very slowly and massively increases experience gained."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Naphtha",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Naptha.png?bfa20"
+                },
+                {
+                  "name": "Snape Grass",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snape_Grass.png?d5620"
+                },
+                {
+                  "name": "Ranarr Weed",
+                  "qty": 5,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ranarr_Weed.png?c9c8f"
+                }
+              ],
+              "output": {
+                "name": "Aromatic Oil",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Oil.png?29f42"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Aromatic oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance.\n\n(Journal)\nI quite like to close my eyes and imagine elves posing next to a vase of incense sticks. They'd suck in their cheeks while another elf, invisible until now, leans close to my eardrum and whispers \"Elfinity, from Disgleiried\".\n\nI can't be the only one, can I?"
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ashes",
+        "img": "https://dragonwilds.runescape.wiki/images/Ashes.png?ef2e7",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A small pile of ashes left behind by a fallen creature."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Vault Guardian Hulk",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Vault Guardian Sentinel",
+              "qty": "1",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ashes are remains of enemies, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.\n\n(Journal)\nWhen we die (we being humans - we're making an assumption here), we become a floppy, lifeless version of our older selves. Sever the consciousness and we're a pile of meat.\n\nSome creatures, however, have a more complicated relationship between their body and their soul. The soul might act like a glue, keeping the corporeal form from puffing into smoke. And such is the case with creatures that turn to ash, rather than bone."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Big Bones",
+        "img": "https://dragonwilds.runescape.wiki/images/Big_Bones.png?1ff11",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.5 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Large and sturdy bones from a sizeable creature."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Garou Thane",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Plague King",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Rat King",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Garou King",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Zogre",
+              "qty": "2-4",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Big bones are the remains obtained from killing monsters, which give 15 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on big bones, the player receives 15 cooking experience and no peaches in return."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Burnt Ashes",
+        "img": "https://dragonwilds.runescape.wiki/images/Burnt_Ashes.png?1838a",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A pile of heavily scorched ashes from a creature consumed by fire."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "KotHaar-Xil",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "KotHaar-Ket",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "KotHaar-Hur",
+              "qty": "1",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Burnt ashes are remains of enemies, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.\n\n(Journal)\nIt may seem counter-intuitive, but like all things in the world, ashes can be burnt. You just need to burn them at a high-enough temperature, with a great-enough amount of willpower. The smell is diabolical, mind."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ceridwen's Lyre",
+        "img": "https://dragonwilds.runescape.wiki/images/Ceridwen%27s_Lyre.png?8b2a6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "5.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A lyre attuned to the songstones and fairy rings of Disgleiried."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ceridwen's Lyre is a musical instrument that is received from the Roving Elves quest, which also rewards the ability to craft more. Players will need the lyre to navigate through Fairy Rings and collect Harmonised Crystals by playing songs on Songstones. It previously belonged to Ceridwen, who later lets you keep it during the Roving Elves quest."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Dragon Bones",
+        "img": "https://dragonwilds.runescape.wiki/images/Dragon_Bones.png?62c05",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Large, sturdy bones from a mighty dragon."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Velgar",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Imaru",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Green Dragon",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Fuzan",
+              "qty": "1-2",
+              "rarity": "Always"
+            },
+            {
+              "source": "Blue Dragon",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Blightscale",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Red Dragon",
+              "qty": "1",
+              "rarity": "Always"
+            },
+            {
+              "source": "Black Dragon",
+              "qty": "1",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Dragon Bones are the remains obtained from killing dragons, which give 30 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on dragon bones, the player receives 15 cooking experience and no peaches in return.\n\n(Journal)\nIt's easy to forget that dragons are not natural beings. They do not participate in the great circle of life and death. They were created by dragonkin, and that makes the process of burying their bones a complicated one. We can't tell you what happens to a dragon's soul on death, but we CAN tell you that the ground seems to resist a dragon bone. It pushes back, unwilling to swallow it up. Try hard enough, with the least possible amount of Prayer skill, and the dragon bone will fling out of a burial hole with the force of a cannon."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Elegant Incense Sticks",
+        "img": "https://dragonwilds.runescape.wiki/images/Elegant_Incense_Sticks.png?67a89",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A refined incense stick made from fragrant herbs, burning longer and more effectively than the basic variety."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Crafting Table",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Oak Logs",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Oak_Logs.png?58308"
+                },
+                {
+                  "name": "Toadflax",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Toadflax.png?dfc4f"
+                }
+              ],
+              "output": {
+                "name": "Elegant Incense Sticks",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Elegant_Incense_Sticks.png?67a89"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Elegant incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\n\n(Journal)\nNobody has ever called me elegant. I think I'd quite like it. I'd wave them away, tell them to stop being silly, but inwardly I would feel like the King of the Elves. I'd probably check myself in the mirror and do a couple of poses.\n\nI've never been called elegant, but now we're calling sticks 'elegant'. Doesn't seem right to me."
+        },
+        "stations": [
+          "Crafting Table"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Elegant Oil",
+        "img": "https://dragonwilds.runescape.wiki/images/Elegant_Oil.png?1b1a0",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "A fragrant oil used as fuel in Incense Burners. Burns even more slowly than incense sticks and moderately increases experience."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Avantoe",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Avantoe.png?00e33"
+                },
+                {
+                  "name": "Naphtha",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Naptha.png?bfa20"
+                }
+              ],
+              "output": {
+                "name": "Elegant Oil",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Elegant_Oil.png?1b1a0"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Elegant oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance.\n\n(Journal)\nI knew someone who was pushed into a vat of aromatic oil. I can tell you, they were incensed."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Elixir",
+        "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "A potent herbal mixture brewed from rare ingredients and holy water."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Brewing Cauldron",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Ranarr Weed",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ranarr_Weed.png?c9c8f"
+                },
+                {
+                  "name": "Glass Vessel",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Glass_Vessel.png?e8e39"
+                },
+                {
+                  "name": "Snape Grass",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Snape_Grass.png?d5620"
+                },
+                {
+                  "name": "Holy Water",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2"
+                }
+              ],
+              "output": {
+                "name": "Elixir",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Holy Elixir",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Holy_Elixir.png?8d9cb",
+              "station": "Gilded Sanctifier"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Elixir is a processed material, unlocked at level 63 Prayer (along with the gilded sanctifier and gilded blessed vessel) used in making holy elixir by sanctifying it in a gilded sanctifier.\n\n(Journal)\nIf you are looking to perform acts of holiness in the home, then you will need an elixir. It's hard to grasp exactly what an elixir does in the process of making offerings or communing with the gods, but huge quantities of it are used up, so it must do something."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Blue Dragon Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Blue Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Blue Dragon",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled blue dragon bones are associated with the Prayer skill, and are dropped by blue dragons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nLike a coiled spring, the blue dragon waits for the moment where you reanimate its original form. It wonders whether, in the moment of summoning, they have a small window where they can gut you - before you ready your defences."
+        },
+        "stations": [
+          "Compost Bin"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Cow Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Bone.png?863c4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a cow, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Cow",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "Rotridden Cow",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled cow bones are associated with the Prayer skill, and are dropped by cows. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nCow-traders hate this one simple trick. If you find an ensouled bone from a cow, you can reanimate it to create ANOTHER cow, ready to be eaten, ridden or befriended. If it sounds unsavoury (but deliciously savoury, of course) then you needn't worry: you're doing the cow a favour. Their soul was trapped in that bone. You are setting it free."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Demon Ashes",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Demon_Ashes.png?83a65",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Demon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled demon ashes are associated with the Prayer skill, and are dropped by lesser demons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nFor a race as formidable as demons, they do have a habit of being summoned, controlled and - with ensouled demon ashes - being spiritually tethered to a pile of cinders. It makes you wonder if a lack of control is something of a joy for them."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Garou Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Bone.png?863c4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Garou, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled garou bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nThe garou are so stubborn, and so angry at pretty much everything, that they will often refuse to accept the hand of Death. They will stay ensconced within a bone. Who knows what they do in there: growling and sulking in various measures, most likely. But you can shake them out of this stubbornness by reanimating and killing them once again. That should knock some sense into them."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Goblin Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Bone.png?863c4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Goblin, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled goblin bones are associated with the Prayer skill, and are dropped by goblins. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nIt's a very goblin thing to happen: a goblin has died, but has fumbled the process of moving from the material world to the immaterial. They've metaphysically tripped over and trapped themselves in a bone, and now you need you to set them free. They will blame you for the whole farce, of course, but you should know that the goblin was entirely to blame."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Green Dragon Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Green Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Green Dragon",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "Blightscale",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled green dragon bones are associated with the Prayer skill, and are dropped by green dragons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nThe perfect gift for any masochist in your life: a set of bones that they can reanimate into a green dragon. If you have a friend who desires pain (or you desire to be pained) then accept no substitute."
+        },
+        "stations": [
+          "Compost Bin"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Kalphite Ashes",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Kalphite_Ashes.png?8b70a",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Kalphite, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Kalphite Queen",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "Kalphite Worker",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "Kalphite Soldier",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "Kalphite Guardian",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled kalphite ashes are associated with the Prayer skill, and are dropped by kalphites. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nAs it turns out - and we were as surprised as you - it's possible to 'ensoul' living matter that aren't bones. Kill a kalphite and it's entirely possible that, in a violent fugue, they decide to belay their trip to a kalphite afterlife and stick around as malevolent ashes."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled KotHaar Ashes",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_KotHaar_Ashes.png?08821",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a KotHaar, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Tok-Xil",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "KotHaar-Xil",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "KotHaar-Ket",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "KotHaar-Hur",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled KotHaar ashes are associated with the Prayer skill, and are dropped by KotHaars. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nThe KotHaar are so dutybound that they will often carry that duty beyond death. They might decide to forego any kind of afterlife or reforging, and instead stick around on the floor, staring and tutting at people as they go past."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Rat King Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Bone.png?863c4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Rat, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Rat King",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled rat king bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nFair play to you: I've seen my share of ensouled bones, but I've not come across one from a Rat King. If there was such a thing as collecting all ensouled bones, filling a kind of boney-dex, you would be in possession of one of the rarest. Congratulations, I suppose?"
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Red Dragon Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Dragon_Bone.png?c90f6",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Red Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Red Dragon",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled red dragon bones are associated with the Prayer skill, and are dropped by red dragons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nRed, we should remind you, is the colour of warnings. Perhaps you shouldn't reanimate a red dragon willy-nilly. There may be consequences, and those consequences might be fourth-degree burns."
+        },
+        "stations": [
+          "Compost Bin"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Skeleton Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Skeleton_Bone.png?a3dce",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Skeleton, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled skeleton bones are associated with the Prayer skill, and are dropped by skeletons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nImagine, for a moment, how confusing it must be to be a skeleton. You are a walking rack of bones, and you mostly hang out with other walking racks of bones. When someone defeats you, you become a pile of bones. At which point, Death - who, we should be clear, is a rack of bones in a sheet - tells you that you are ready to move onto the afterlife. If you say no, and frankly we can understand why a skeleton might be confused enough to reach this conclusion, then you become a special bone that can be used to transform you into a SECOND rack of bones.\n\nConsidering that skeletons have no brains, you can see why this would be befuddling."
+        },
+        "stations": [
+          "Compost Bin"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Thane Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Big_Bone.png?054d3",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Thane, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Garou Thane",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled thane bones are associated with the Prayer skill, and are dropped by garou thanes. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nGarou thanes are particularly susceptible to 'ensouling' themselves within a bone. I like to think of it as similar to a ship captain. Just as a captain will be determined to go down with a sunken ship, a garou thane will be determined to stay on a battlefield after their tribe has been killed. They nobly stay attached to their bone, refusing to enter the afterlife.\n\nIt's impressing nobody but their pride, of course."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Zamorakian Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Bone.png?863c4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Zamorakian, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled Zamorakian bones are associated with the Prayer skill, and are dropped by Black Knights. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nZamorakians are bad to the bone. B-b-b-b-b-baaad. It's the reason why they get their own category of ensouled bone, rather than some generic 'human bone' label. They are just naughty enough that they deserve there own pigeonhole."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Zogre Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Big_Bone.png?054d3",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Zogre, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Zogre",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled Zogre bones are associated with the Prayer skill, and are dropped by zogres. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nThe ensouled zogre bone is an almost pure concentration of anger. The zogre spirit doesn't understand how or why they've been locked into this inanimate form, so it demands vengeance on pretty much everyone. The small-ish irony is that it's the zogre's fault. They dismissed the hand of Death and now they're a bone."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ensouled Zombie Bone",
+        "img": "https://dragonwilds.runescape.wiki/images/Ensouled_Undead_Bone.png?4a20a",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A rare ensouled bone from a Zombie, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Zombie Cow",
+              "qty": "1",
+              "rarity": "1/33"
+            },
+            {
+              "source": "Zombie Rat",
+              "qty": "1",
+              "rarity": "1/33"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ensouled zombie bones are associated with the Prayer skill, and are dropped by zombies. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.\n\n(Journal)\nWell, there's an existential quandary for you: if a zombie is the physical body removed of a soul, then what precisely is 'ensouled' within a zombie bone? Entire Wizards' Tower theses could be written on the topic. I imagine the late Wizard Grayzag would have had fun with that one."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Harmonised Crystal",
+        "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "The currency of the elves of Disgleiried. Can be used to barter for goods."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Elven Wall-Mounted Torch 2",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elven_Wall-Mounted_Torch_2.png?b7405",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Elven Wall-Mounted Torch 1",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elven_Wall-Mounted_Torch_1.png?8ce22",
+              "station": "Build Menu"
+            },
+            {
+              "name": "Disgleiried Staff",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Wand",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb",
+              "station": "Mystic Forge"
+            },
+            {
+              "name": "Disgleiried Dagger",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Mace",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Sword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd",
+              "station": "Crafting Table"
+            },
+            {
+              "name": "Disgleiried Scimitar",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Shortbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Longbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Crossbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f",
+              "station": "Fletching Bench"
+            },
+            {
+              "name": "Disgleiried Greataxe",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Greatsword",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Warhammer",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171",
+              "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Stoic Sentry Helmet",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platebody",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Stoic Sentry Platelegs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Cowl",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Body",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Roving Scout Chaps",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Hood",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Robes",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Light Dancer Legs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3",
+              "station": "Armour Bench"
+            },
+            {
+              "name": "Disgleiried Shield",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
+              "station": "Blacksmith's Bench"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Harmonised crystals are a new type of resource and currency found in-game. They are obtained by interacting with them using Ceridwen's lyre on smaller songstones that are located across Ashenfall."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Holy Elixir",
+        "img": "https://dragonwilds.runescape.wiki/images/Holy_Elixir.png?8d9cb",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "50"
+            },
+            {
+              "label": "Description",
+              "value": "A godly catalyst crafted in a Sanctifier, it is the best way to amplify offerings. Place some in the Blessed Vessel to massively increase offering experience."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Gilded Sanctifier",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Elixir",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e"
+                }
+              ],
+              "output": {
+                "name": "Holy Elixir",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Holy_Elixir.png?8d9cb"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Holy elixir is a processed material used in a gilded blessed vessel to boost experience in Prayer when sacrificing remains at a prayer altar. It cannot be used in the standard blessed vessel.\n\nIt is made by Sanctifying elixir at a gilded sanctifier, which is unlocked with at level 63 Prayer.\n\n(Journal)\nElxirs act as a kind of godly catalyst. If you want to perform any act that invokes the gods or brings you closer to them, then a holy elixir will lubricate and amplify that act. Be warned, though: the gods get thirsty, so your elixir will dry up in no time."
+        },
+        "stations": [
+          "Gilded Sanctifier"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Holy Symbol",
+        "img": "https://dragonwilds.runescape.wiki/images/Holy_Symbol.png?2a73e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Special effect",
+              "value": "* NATURE: Slightly increases therecharge rate of Prayer Point Charges. * SARADOMIN ALIGNMENT: Moderately increases the chance of lighting from Saradomin Prayer"
+            },
+            {
+              "label": "Carry weight",
+              "value": "1.0"
+            },
+            {
+              "label": "Durability",
+              "value": "24,000"
+            },
+            {
+              "label": "Repair cost",
+              "value": "5 vault shards"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A necklace that proudly displays the Saradomin symbol."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Jeweler's Bench",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Clay Mould",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Mould.png?6b36b"
+                },
+                {
+                  "name": "Gold Bar",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Gold_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Silver Bar",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Silver_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Holy Symbol",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Holy_Symbol.png?2a73e"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Gilded Holy Sanctifier",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Holy_Sanctifier.png?d69f5",
+              "station": "Build Menu"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The holy symbol is an amulet that can be crafted at a jeweler's bench. It provides a slight increase in recharge rate of prayer points.\n\n(Journal)\nJust like 'one man's trash is another man's treasure', one man's holy symbol is another man's unholy symbol. If you're a Zamorakian, a Saradomin star is an unholy symbol. It's all a matter of perspective. So, who are we to label this as a holy or unholy symbol?\n\nOn a separate tangent, how does the phrase 'one man's trash is another man's treasure' work if you are a raccoon?"
+        },
+        "stations": [
+          "Jeweler's Bench"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Holy Water",
+        "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Blessed water from a Sanctifier, use during Offering to slightly improve experience gained."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Sanctifier",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Clean Water",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clean_Water.png?514e3"
+                }
+              ],
+              "output": {
+                "name": "Holy Water",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2"
+              },
+              "unlock": ""
+            },
+            {
+              "station": "Gilded Sanctifier",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Clean Water",
+                  "qty": 4,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clean_Water.png?514e3"
+                }
+              ],
+              "output": {
+                "name": "Holy Water",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Holy_Water.png?e87b2"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Lesser Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Lesser_Focused_Prayer_Potion.png?aabc1",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Elixir",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Weak Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Weak_Focused_Prayer_Potion.png?cf81c",
+              "station": "Brewing Cauldron"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Holy water is a processed material used in a blessed vessel or gilded blessed vessel to boost experience in Prayer when sacrificing remains at a prayer altar.\n\nIt is made by Sanctifying four clean water at a sanctifier, which is unlocked with at level 14 Prayer. It may take 15 to 30 seconds for the water to process, depending on several factors.\n\n(Journal)\nThe boundaries of what qualifies as 'holy water' can get fuzzy. If a Saradominist priest is parched and drinks from a bottle, does it become holy water? If someone is blessed, is their drool - and any other internal water bodies - now holy? A series of experiments clearly need to be funded, where newly blessed people spit on vampires and so on."
+        },
+        "stations": [
+          "Sanctifier",
+          "Gilded Sanctifier"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Incense Sticks",
+        "img": "https://dragonwilds.runescape.wiki/images/Incense_Sticks.png?20c44",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Processed Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A smelly incense stick made from herbs. Burns very quickly and slightly increases experience from offerings."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Crafting Table",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 20
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Ash Logs",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Ash_Logs.png?fd9a7"
+                },
+                {
+                  "name": "Marrentil",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Marrentil.png?7b31d"
+                }
+              ],
+              "output": {
+                "name": "Incense Sticks",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Incense_Sticks.png?20c44"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\n\nThis version of incense sticks are the lowest tier, followed by elegant incense sticks and aromatic incense sticks as the highest tier.\n\n(Journal)\nThere may come a time when you're bored and waiting for someone in a new-age shop. Whatever you do in that moment, do NOT lick an incense stick. Trust me: it's not a decision that will work out for you, and you may have to hide a gurning, uncomfortable face from the shop owner.\n\nThis warning may come from a place of experience."
+        },
+        "stations": [
+          "Crafting Table"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Infernal Ashes",
+        "img": "https://dragonwilds.runescape.wiki/images/Infernal_Ashes.png?4834b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A smouldering pile of ashes from a creature touched by infernal fire."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Tok-Xil",
+              "qty": "3-5",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Infernal ashes are remains of a Tok-Xil, used in the Prayer skill. They can be scattered for 20xp in Prayer, or offered at an altar which enhances the experience rewarded.\n\n(Journal)\n\"Infernal ashes\", you might be pleased to know, was Guthix's go-to curse whenever something went wrong. He wasn't one to swear, was Guthix.\n\nObviously we can't leave the journal there. It needs an interesting tidbit about the item itself. Um, did you know that Guthix never knowingly met a demon on Ashenfall? There's a good chance that he didn't actually encounter any infernal ashes."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ranaar weed",
+        "img": "",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A fragrant weed that is essential for training the Prayer skill."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Ranaar weed\n\n(Journal)\nWithin the name 'ranaar weed' is an oxymoron. The definition of a weed is \"any plant growing in a place where a human does not want it\". Yet ranaar weed is hugely desirable, mostly by those who practice the Prayer skill. There is barely a human on Ashenfall who wouldn't want to come across a ranaar weed.\n\nWhere we're saying is that whomever is in charge of the naming of stuff in Ashenfall should be given a shake."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Ranarr Weed",
+        "img": "https://dragonwilds.runescape.wiki/images/Ranarr_Weed.png?c9c8f",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Compost value",
+              "value": "10"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "A fragrant weed that is essential for training the Prayer skill."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Compost",
+              "qty": 10,
+              "img": "https://dragonwilds.runescape.wiki/images/Compost.png?b628f",
+              "station": "Compost Bin"
+            },
+            {
+              "name": "Elixir",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Aromatic Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Oil.png?29f42",
+              "station": "Brewing Cauldron"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Ranarr (Farming)",
+              "qty": "4",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Ranarr weed is an herb that can make aromatic oil and elixir, and can be harvested from ranarr plants.\n\n(Journal)\nWithin the name 'ranarr weed' is an oxymoron. The definition of a weed is \"any plant growing in a place where a human does not want it\". Yet ranarr weed is hugely desirable, mostly by those who practice the Prayer skill. There is barely a human on Ashenfall who wouldn't want to come across a ranarr weed.\n\nWhat we're saying is that whomevershould be whoever is in charge of the naming of stuff in Ashenfall should be given a shake."
+        },
+        "stations": [
+          "Compost Bin",
+          "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Snape Grass",
+        "img": "https://dragonwilds.runescape.wiki/images/Snape_Grass.png?d5620",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.1 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [
+            {
+              "name": "Focused Prayer Potion",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Focused_Prayer_Potion.png?394af",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Elixir",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Elixir.png?2974e",
+              "station": "Brewing Cauldron"
+            },
+            {
+              "name": "Aromatic Oil",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Aromatic_Oil.png?29f42",
+              "station": "Brewing Cauldron"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Snape Grass (Farming)",
+              "qty": "5",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Snape grass is a herb that can only be acquired by harvesting snape grass (Farming), which can be grown using snape grass seeds. It can be grown in willow farming plots.\n\n(Journal)\nA little-known fact about snape grass is that it's an extremely effective hangover cure. Vannaka swears by it, and swears while he drinks it. It's not a particularly tasty cure, you see.\n\nBy the way, do you know how hard it was to resist making cross-IP jokes while talking about snape grass? We mean it - we're being entirely Severus."
+        },
+        "stations": [
+          "Brewing Cauldron"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Superior Dragon Bones",
+        "img": "https://dragonwilds.runescape.wiki/images/Superior_Dragon_Bones.png?3a2e9",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Material"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Exceptionally large and sturdy bones from a powerful dragon."
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Kuldra",
+              "qty": "2-3",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Superior Dragon Bones are the remains obtained from defeating Kuldra, the God-Eater and Fuzan, which give 50 experience in when buried.\n\nPlayers can obtain two or three bones from redeeming Kuldra's Head to Commander Zilyana along with the queenslayer's reward pack. Players can also receive at least 1 bone from Fuzan when running through the Fight Cave.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on superior dragon bones, the player receives 15 cooking experience and no peaches in return.\n\n(Journal)\nSuperior dragon bones think they're better than you. Sure, you might have a life, some flesh, and autonomy, but they did all that 'life, flesh and autonomy stuff' before you. They did it before it was cool."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Symbol of Balance",
+        "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Special effect",
+              "value": "* NATURE: Slightly increases therecharge rate of Prayer Point Charges. * GUTHIX ALIGNMENT: Moderately increases max health while Guthix's Radiance is active."
+            },
+            {
+              "label": "Carry weight",
+              "value": "1.0"
+            },
+            {
+              "label": "Durability",
+              "value": "24,000"
+            },
+            {
+              "label": "Repair cost",
+              "value": "5 vault shards"
+            },
+            {
+              "label": "Weight",
+              "value": "1.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "1"
+            },
+            {
+              "label": "Description",
+              "value": "A necklace that proudly displays the Guthix symbol"
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Jeweler's Bench",
+              "skills": [],
+              "materials": [
+                {
+                  "name": "Clay Mould",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Clay_Mould.png?6b36b"
+                },
+                {
+                  "name": "Gold Bar",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Gold_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Silver Bar",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Silver_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Opal",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Opal.png?44043"
+                },
+                {
+                  "name": "Vault Shard",
+                  "qty": 3,
+                  "img": "https://dragonwilds.runescape.wiki/images/Vault_Shard.png?789d1"
+                }
+              ],
+              "output": {
+                "name": "Symbol of Balance",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Symbol_of_Balance.png?53a0d"
+              },
+              "unlock": ""
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Gilded Sanctifier of Balance",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Gilded_Sanctifier_of_Balance.png?1ddb0",
+              "station": "Build Menu"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "The symbol of balance is an amulet that can be crafted at a jeweler's bench. It provides a slight increase in recharge rate of prayer points. It can be obtained when interacting with the Guthix Statue, which starts Restoring Balance.\n\n(Journal)\nGuthix was never one for outward shows of worship, so why not defy his teachings with a delightful Symbol of Balance? You can always clap back and say \"you wanted me to not worship you, Guthix, but I chose to do exactly the opposite. Together, they balance each other out\"."
+        },
+        "stations": [
+          "Jeweler's Bench"
+        ],
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Titan Bones",
+        "img": "https://dragonwilds.runescape.wiki/images/Titan_Bones.png?64b1b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Basic Item"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "2 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Massive bones from a creature of immense strength"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [
+            {
+              "source": "Black Knight Titan",
+              "qty": "1",
+              "rarity": "Always"
+            }
+          ],
+          "shops": [],
+          "perks": [],
+          "description": "Titan bones are the remains obtained from killing Black Knight Titan, which give 30 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, When Bones to Peaches is cast on Titan bones, the player receives 15 Cooking experience and no peaches in return.\n\n(Journal)\nFirst of all, let's deal with a mislabel. These aren't the bones of a titan. Titans are large, elemental creatures, and Ashenfall doesn't have any of those. It's being used more in the adjectival form. These bones are flipping huge."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
       }
     ],
-    "img": "https://dragonwilds.runescape.wiki/images/Animal_Bone.png?a3305"
+    "img": "https://dragonwilds.runescape.wiki/images/Blue_Partyhat.png?89c33"
   }
 ];
 window.WILDS_STORAGE_MAX_STEP = 8;
 window.WILDS_STATIONS = [
   {
     "name": "Armour Bench",
-    "count": 159,
+    "count": 169,
     "members": [
       "Armour Bench"
     ],
@@ -126935,7 +136354,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Blacksmith's Bench",
-    "count": 125,
+    "count": 132,
     "members": [
       "Blacksmith's Bench"
     ],
@@ -126959,7 +136378,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Crafting Table",
-    "count": 87,
+    "count": 91,
     "members": [
       "Crafting Table"
     ],
@@ -126967,7 +136386,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Fletching Bench",
-    "count": 75,
+    "count": 78,
     "members": [
       "Fletching Bench"
     ],
@@ -126975,7 +136394,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Brewing Cauldron",
-    "count": 66,
+    "count": 72,
     "members": [
       "Brewing Cauldron"
     ],
@@ -126983,7 +136402,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Cooking Range",
-    "count": 62,
+    "count": 61,
     "members": [
       "Cooking Range"
     ],
@@ -126991,7 +136410,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Mystic Forge",
-    "count": 42,
+    "count": 45,
     "members": [
       "Mystic Forge"
     ],
@@ -126999,11 +136418,19 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Jeweler's Bench",
-    "count": 39,
+    "count": 41,
     "members": [
       "Jeweler's Bench"
     ],
     "img": "https://dragonwilds.runescape.wiki/images/Jeweler%27s_Bench.png?54682"
+  },
+  {
+    "name": "Compost Bin",
+    "count": 27,
+    "members": [
+      "Compost Bin"
+    ],
+    "img": "https://dragonwilds.runescape.wiki/images/Compost_Bin.png?b6a21"
   },
   {
     "name": "Stone Range",
@@ -127031,14 +136458,6 @@ window.WILDS_STATIONS = [
     "img": "https://dragonwilds.runescape.wiki/images/Grindstone.png?6bf2b"
   },
   {
-    "name": "Compost Bin",
-    "count": 23,
-    "members": [
-      "Compost Bin"
-    ],
-    "img": "https://dragonwilds.runescape.wiki/images/Compost_Bin.png?b6a21"
-  },
-  {
     "name": "Blast Furnace",
     "count": 20,
     "members": [
@@ -127064,7 +136483,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Imbuing Barrel",
-    "count": 14,
+    "count": 15,
     "members": [
       "Imbuing Barrel"
     ],
@@ -127120,6 +136539,14 @@ window.WILDS_STATIONS = [
     "img": "https://dragonwilds.runescape.wiki/images/Pottery_Wheel.png?6bf2b"
   },
   {
+    "name": "Gilded Sanctifier",
+    "count": 3,
+    "members": [
+      "Gilded Sanctifier"
+    ],
+    "img": ""
+  },
+  {
     "name": "Sawmill",
     "count": 3,
     "members": [
@@ -127134,6 +136561,14 @@ window.WILDS_STATIONS = [
       "Edna"
     ],
     "img": ""
+  },
+  {
+    "name": "Sanctifier",
+    "count": 2,
+    "members": [
+      "Sanctifier"
+    ],
+    "img": "https://dragonwilds.runescape.wiki/images/Sanctifier.png?9b2cf"
   },
   {
     "name": "Goblin Stove",

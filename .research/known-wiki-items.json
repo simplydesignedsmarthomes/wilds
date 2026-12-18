@@ -248,6 +248,18 @@
 "type": "Tool"
 },
 {
+"name": "Ancient Ceremonial Legs",
+"type": "Magic Armour"
+},
+{
+"name": "Ancient Ceremonial Mask",
+"type": "Magic Armour"
+},
+{
+"name": "Ancient Ceremonial Top",
+"type": "Magic Armour"
+},
+{
 "name": "Angler's Hat",
 "type": "Basic Item"
 },
@@ -300,6 +312,14 @@
 "type": "Drink"
 },
 {
+"name": "Aromatic Incense Sticks",
+"type": "Processed Material"
+},
+{
+"name": "Aromatic Oil",
+"type": "Processed Material"
+},
+{
 "name": "Arrowhead of Ancient Origin",
 "type": "Vestige"
 },
@@ -346,6 +366,10 @@
 {
 "name": "Ash Wand",
 "type": "Magic Weapon"
+},
+{
+"name": "Ashes",
+"type": "Basic Material"
 },
 {
 "name": "Astral Rune",
@@ -426,6 +450,10 @@
 {
 "name": "Berry Drizzle Pan-Seared",
 "type": "Food"
+},
+{
+"name": "Big Bones",
+"type": "Basic Material"
 },
 {
 "name": "Bird Nest",
@@ -598,6 +626,10 @@
 {
 "name": "Blue Memory of Menaphos",
 "type": "Vestige"
+},
+{
+"name": "Blue Partyhat",
+"type": "Basic Item"
 },
 {
 "name": "Blue Torch",
@@ -792,6 +824,10 @@
 "type": "Food"
 },
 {
+"name": "Burnt Ashes",
+"type": "Basic Material"
+},
+{
 "name": "Burnt Beltfish",
 "type": "Food"
 },
@@ -970,6 +1006,10 @@
 {
 "name": "Cauterised Undead Steak",
 "type": "Food"
+},
+{
+"name": "Ceridwen's Lyre",
+"type": "Basic Item"
 },
 {
 "name": "Challenge Horn",
@@ -1300,6 +1340,58 @@
 "type": "Processed Material"
 },
 {
+"name": "Disgleiried Crossbow",
+"type": "Ranged Weapon"
+},
+{
+"name": "Disgleiried Dagger",
+"type": "Melee Weapon"
+},
+{
+"name": "Disgleiried Greataxe",
+"type": "Melee Weapon"
+},
+{
+"name": "Disgleiried Greatsword",
+"type": "Melee Weapon"
+},
+{
+"name": "Disgleiried Longbow",
+"type": "Ranged Weapon"
+},
+{
+"name": "Disgleiried Mace",
+"type": "Melee Weapon"
+},
+{
+"name": "Disgleiried Scimitar",
+"type": "Melee Weapon"
+},
+{
+"name": "Disgleiried Shield",
+"type": "Shield"
+},
+{
+"name": "Disgleiried Shortbow",
+"type": "Ranged Weapon"
+},
+{
+"name": "Disgleiried Staff",
+"type": "Magic Weapon"
+},
+{
+"name": "Disgleiried Sword",
+"type": "Melee Weapon"
+},
+{
+"name": "Disgleiried Wand",
+"type": "Magic Weapon"
+},
+{
+"name": "Disgleiried Warhammer",
+"type": "Melee Weapon"
+},
+{
 "name": "Divine Cabbage",
 "type": "Resource"
 },
@@ -1320,6 +1412,10 @@
 "type": "Armour"
 },
 {
+"name": "Dowdun Reach Letter",
+"type": "Basic Item"
+},
+{
 "name": "Draconic Leather",
 "type": "Processed Material"
 },
@@ -1337,6 +1433,10 @@
 },
 {
 "name": "Dragon Blood",
+"type": "Basic Material"
+},
+{
+"name": "Dragon Bones",
 "type": "Basic Material"
 },
 {
@@ -1508,6 +1608,18 @@
 "type": "Basic Material"
 },
 {
+"name": "Elegant Incense Sticks",
+"type": "Processed Material"
+},
+{
+"name": "Elegant Oil",
+"type": "Processed Material"
+},
+{
+"name": "Elixir",
+"type": "Processed Material"
+},
+{
 "name": "Elongated Obsidian Construct",
 "type": "Vestige"
 },
@@ -1548,12 +1660,80 @@
 "type": "Bolt"
 },
 {
+"name": "Ensouled Black Dragon Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Blue Dragon Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Cow Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Demon Ashes",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Garou Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Goblin Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Green Dragon Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Kalphite Ashes",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled KotHaar Ashes",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Rat King Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Red Dragon Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Skeleton Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Thane Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Zamorakian Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Zogre Bone",
+"type": "Basic Material"
+},
+{
+"name": "Ensouled Zombie Bone",
+"type": "Basic Material"
+},
+{
 "name": "Evasive Infusion",
 "type": "Drink"
 },
 {
 "name": "Eventide - A New Spawn",
 "type": "Quest Item"
+},
+{
+"name": "Evergreen Logs",
+"type": "Resource"
 },
 {
 "name": "Extinguished Blue Remnants",
@@ -1629,6 +1809,10 @@
 },
 {
 "name": "Fellhollow Cape",
+"type": "Basic Item"
+},
+{
+"name": "Fellhollow Letter",
 "type": "Basic Item"
 },
 {
@@ -1725,6 +1909,10 @@
 },
 {
 "name": "Focused Mining Potion",
+"type": "Potion"
+},
+{
+"name": "Focused Prayer Potion",
 "type": "Potion"
 },
 {
@@ -1980,6 +2168,10 @@
 "type": "Vestige"
 },
 {
+"name": "Green Partyhat",
+"type": "Basic Item"
+},
+{
 "name": "Green Torch",
 "type": "Tool"
 },
@@ -2088,6 +2280,10 @@
 "type": "Processed Material"
 },
 {
+"name": "Harmonised Crystal",
+"type": "Basic Item"
+},
+{
 "name": "Harralander",
 "type": "Basic Item"
 },
@@ -2136,6 +2332,18 @@
 "type": "Resource"
 },
 {
+"name": "Holy Elixir",
+"type": "Processed Material"
+},
+{
+"name": "Holy Symbol",
+"type": "Basic Item"
+},
+{
+"name": "Holy Water",
+"type": "Processed Material"
+},
+{
 "name": "Human Torso",
 "type": "Quest Item"
 },
@@ -2168,8 +2376,16 @@
 "type": "Quest Item"
 },
 {
+"name": "Incense Sticks",
+"type": "Processed Material"
+},
+{
 "name": "Inconsolable Catfish",
 "type": "Raw Ingredient"
+},
+{
+"name": "Infernal Ashes",
+"type": "Basic Material"
 },
 {
 "name": "Infernal Fragment",
@@ -2353,7 +2569,7 @@
 },
 {
 "name": "KGP Hat",
-"type": "Melee Armour"
+"type": "Basic Item"
 },
 {
 "name": "Kalphite Bait",
@@ -2496,6 +2712,10 @@
 "type": "Potion"
 },
 {
+"name": "Lesser Focused Prayer Potion",
+"type": "Potion"
+},
+{
 "name": "Lesser Focused Runecrafting Potion",
 "type": "Potion"
 },
@@ -2518,6 +2738,18 @@
 {
 "name": "Lesser Quarrymaster Potion",
 "type": "Potion"
+},
+{
+"name": "Light Dancer Hood",
+"type": "Magic Armour"
+},
+{
+"name": "Light Dancer Legs",
+"type": "Magic Armour"
+},
+{
+"name": "Light Dancer Robes",
+"type": "Magic Armour"
 },
 {
 "name": "Lightning-in-a-bottle",
@@ -3232,6 +3464,10 @@
 "type": "Plan"
 },
 {
+"name": "PLAN: Church Stained Glass Window",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Coiled Desert Rope",
 "type": "Consumable"
 },
@@ -3349,6 +3585,30 @@
 },
 {
 "name": "PLAN: Garou Wall Banner",
+"type": "Consumable"
+},
+{
+"name": "PLAN: God Statue - Guthix",
+"type": "Consumable"
+},
+{
+"name": "PLAN: God Statue - Guthix (Small)",
+"type": "Consumable"
+},
+{
+"name": "PLAN: God Statue - Saradomin",
+"type": "Consumable"
+},
+{
+"name": "PLAN: God Statue - Saradomin (Small)",
+"type": "Consumable"
+},
+{
+"name": "PLAN: God Statue - Zamorak",
+"type": "Consumable"
+},
+{
+"name": "PLAN: God Statue - Zamorak (Small)",
 "type": "Consumable"
 },
 {
@@ -3480,6 +3740,22 @@
 "type": "Consumable"
 },
 {
+"name": "PLAN: Narrow Church Stained Glass Window",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Narrow Stained Glass Window - Guthix",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Narrow Stained Glass Window - Saradomin",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Narrow Stained Glass Window - Zamorak",
+"type": "Consumable"
+},
+{
 "name": "PLAN: Open Wooden Barrel",
 "type": "Consumable"
 },
@@ -3525,6 +3801,30 @@
 },
 {
 "name": "PLAN: Red Wall-Mounted Torch",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Religious Wall Symbol - Guthix",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Religious Wall Symbol - Guthix (Wooden)",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Religious Wall Symbol - Saradomin",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Religious Wall Symbol - Saradomin (Wooden)",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Religious Wall Symbol - Zamorak",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Religious Wall Symbol - Zamorak (Wooden)",
 "type": "Consumable"
 },
 {
@@ -3593,6 +3893,18 @@
 },
 {
 "name": "PLAN: Stacked Wooden Crates",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Stained Glass Window - Guthix",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Stained Glass Window - Saradomin",
+"type": "Consumable"
+},
+{
+"name": "PLAN: Stained Glass Window - Zamorak",
 "type": "Consumable"
 },
 {
@@ -3852,6 +4164,10 @@
 "type": "Seed"
 },
 {
+"name": "Prayer Cape",
+"type": "Basic Item"
+},
+{
 "name": "Prestigious Prototype",
 "type": "Vestige"
 },
@@ -3960,6 +4276,10 @@
 "type": "Vestige"
 },
 {
+"name": "Purple Partyhat",
+"type": "Basic Item"
+},
+{
 "name": "Purple Torch",
 "type": "Tool"
 },
@@ -3973,6 +4293,18 @@
 },
 {
 "name": "Ram Horn",
+"type": "Basic Material"
+},
+{
+"name": "Ranaar weed",
+"type": "Basic Material"
+},
+{
+"name": "Ranarr Seeds",
+"type": "Seed"
+},
+{
+"name": "Ranarr Weed",
 "type": "Basic Material"
 },
 {
@@ -4120,6 +4452,10 @@
 "type": "Vestige"
 },
 {
+"name": "Red Partyhat",
+"type": "Basic Item"
+},
+{
 "name": "Red Topaz",
 "type": "Basic Item"
 },
@@ -4264,6 +4600,10 @@
 "type": "Trinket"
 },
 {
+"name": "Ring of Retribution",
+"type": "Trinket"
+},
+{
 "name": "Roast Dinner",
 "type": "Food"
 },
@@ -4282,6 +4622,30 @@
 {
 "name": "Rough Cloth",
 "type": "Processed Material"
+},
+{
+"name": "Roving Scout Body",
+"type": "Ranged Armour"
+},
+{
+"name": "Roving Scout Chaps",
+"type": "Ranged Armour"
+},
+{
+"name": "Roving Scout Cowl",
+"type": "Ranged Armour"
+},
+{
+"name": "Royal Dragonhide Body",
+"type": "Ranged Armour"
+},
+{
+"name": "Royal Dragonhide Coif",
+"type": "Ranged Armour"
+},
+{
+"name": "Royal Dragonhide Legs",
+"type": "Ranged Armour"
 },
 {
 "name": "Ruby",
@@ -4600,12 +4964,12 @@
 "type": "Vestige"
 },
 {
-"name": "Small Animal Fang",
-"type": "Basic Material"
-},
-{
 "name": "Small Ash Pile",
 "type": "Container"
+},
+{
+"name": "Small Bones",
+"type": "Basic Material"
 },
 {
 "name": "Small Wardstone",
@@ -4629,6 +4993,14 @@
 },
 {
 "name": "Snapdragon Seeds",
+"type": "Seed"
+},
+{
+"name": "Snape Grass",
+"type": "Basic Material"
+},
+{
+"name": "Snape Grass Seeds",
 "type": "Seed"
 },
 {
@@ -4844,6 +5216,18 @@
 "type": "Food"
 },
 {
+"name": "Stoic Sentry Helmet",
+"type": "Melee Armour"
+},
+{
+"name": "Stoic Sentry Platebody",
+"type": "Melee Armour"
+},
+{
+"name": "Stoic Sentry Platelegs",
+"type": "Melee Armour"
+},
+{
 "name": "Stone",
 "type": "Basic Material"
 },
@@ -4972,6 +5356,10 @@
 "type": "Potion"
 },
 {
+"name": "Super Focused Prayer Potion",
+"type": "Potion"
+},
+{
 "name": "Super Focused Runecrafting Potion",
 "type": "Potion"
 },
@@ -4986,6 +5374,10 @@
 {
 "name": "Super Quarrymaster Potion",
 "type": "Potion"
+},
+{
+"name": "Superior Dragon Bones",
+"type": "Basic Material"
 },
 {
 "name": "Suspiciously Light Tattered Boots",
@@ -5014,6 +5406,10 @@
 {
 "name": "Sweet Veg Ball",
 "type": "Food"
+},
+{
+"name": "Symbol of Balance",
+"type": "Basic Item"
 },
 {
 "name": "Tainted King's Token",
@@ -5062,6 +5458,10 @@
 {
 "name": "Tin Ore",
 "type": "Basic Material"
+},
+{
+"name": "Titan Bones",
+"type": "Basic Item"
 },
 {
 "name": "Titan's Wrath",
@@ -5160,6 +5560,14 @@
 "type": "Resource"
 },
 {
+"name": "Tome of Prayer - Vol 1",
+"type": "Tome"
+},
+{
+"name": "Tome of Prayer - Vol 2",
+"type": "Tome"
+},
+{
 "name": "Tome of Ranged - Vol 1",
 "type": "Resource"
 },
@@ -5248,6 +5656,10 @@
 "type": "Armour"
 },
 {
+"name": "Umbral Sands Letter",
+"type": "Basic Item"
+},
+{
 "name": "Undead Bone",
 "type": "Basic Material"
 },
@@ -5266,6 +5678,10 @@
 {
 "name": "Undead Meat",
 "type": "Raw Ingredient"
+},
+{
+"name": "Undead Oil",
+"type": "Processed Material"
 },
 {
 "name": "Undead Ranger's Bow",
@@ -5392,6 +5808,10 @@
 "type": "Potion"
 },
 {
+"name": "Weak Focused Prayer Potion",
+"type": "Potion"
+},
+{
 "name": "Weak Focused Runecrafting Potion",
 "type": "Potion"
 },
@@ -5462,6 +5882,10 @@
 {
 "name": "White Memory of Menaphos",
 "type": "Vestige"
+},
+{
+"name": "White Partyhat",
+"type": "Basic Item"
 },
 {
 "name": "White Platebody",
@@ -5610,6 +6034,10 @@
 {
 "name": "Yellow Memory of Menaphos",
 "type": "Vestige"
+},
+{
+"name": "Yellow Partyhat",
+"type": "Basic Item"
 },
 {
 "name": "Yellow Torch",

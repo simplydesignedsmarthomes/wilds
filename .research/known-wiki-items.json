@@ -12,12 +12,44 @@
 "type": "Vestige"
 },
 {
+"name": "A Cuff with Wanderlust",
+"type": "Vestige"
+},
+{
+"name": "A Dappling of Garou Blood",
+"type": "Vestige"
+},
+{
+"name": "A Flash of Brilliance",
+"type": "Vestige"
+},
+{
+"name": "A Forestworn Staff Grip",
+"type": "Vestige"
+},
+{
+"name": "A Mirrored Shieldback",
+"type": "Vestige"
+},
+{
 "name": "A Mysterious Crescent Carving",
+"type": "Vestige"
+},
+{
+"name": "A Patch with Seren's Likeness",
 "type": "Vestige"
 },
 {
 "name": "A Reel Downer Reward Pack",
 "type": "Container"
+},
+{
+"name": "A Scrap Conveying Elegance",
+"type": "Vestige"
+},
+{
+"name": "A Sense of Weight",
+"type": "Vestige"
 },
 {
 "name": "A Simple Broken Bow",
@@ -29,6 +61,10 @@
 },
 {
 "name": "A Threadbare Grain Sack",
+"type": "Vestige"
+},
+{
+"name": "A Whispering Swatch",
 "type": "Vestige"
 },
 {
@@ -224,6 +260,14 @@
 "type": "Vestige"
 },
 {
+"name": "An Unseemly Seam",
+"type": "Vestige"
+},
+{
+"name": "An Unwanted Splinter",
+"type": "Vestige"
+},
+{
 "name": "Ancestral Hat",
 "type": "Mage Armour"
 },
@@ -413,6 +457,10 @@
 },
 {
 "name": "Barbed Appendage",
+"type": "Vestige"
+},
+{
+"name": "Barest Whisper of a Pommel",
 "type": "Vestige"
 },
 {
@@ -1100,6 +1148,10 @@
 "type": "Drink"
 },
 {
+"name": "Cloth Dancing Between Your Fingers",
+"type": "Vestige"
+},
+{
 "name": "Cloying Damp Cowl",
 "type": "Vestige"
 },
@@ -1342,6 +1394,10 @@
 {
 "name": "Disgleiried Crossbow",
 "type": "Ranged Weapon"
+},
+{
+"name": "Disgleiried Crossbow Limbs",
+"type": "Component"
 },
 {
 "name": "Disgleiried Dagger",
@@ -1757,6 +1813,10 @@
 },
 {
 "name": "Fabric That Hums With You",
+"type": "Vestige"
+},
+{
+"name": "Fabric Turning in the Air",
 "type": "Vestige"
 },
 {
@@ -3248,6 +3308,14 @@
 "type": "Processed Material"
 },
 {
+"name": "Not Quite a Warhammer",
+"type": "Vestige"
+},
+{
+"name": "Notches from a Killer's Hilt",
+"type": "Vestige"
+},
+{
 "name": "Noxious Draconic Visage",
 "type": "Component"
 },
@@ -4616,6 +4684,10 @@
 "type": "Food"
 },
 {
+"name": "Robust Stitches and Hems",
+"type": "Vestige"
+},
+{
 "name": "Rotten Farming Tool",
 "type": "Vestige"
 },
@@ -4889,6 +4961,10 @@
 },
 {
 "name": "Shattered Black Blade (Umbral Sands)",
+"type": "Vestige"
+},
+{
+"name": "Shimmering Sawdust",
 "type": "Vestige"
 },
 {
@@ -5268,6 +5344,10 @@
 "type": "Drink"
 },
 {
+"name": "Stubbornly Stained Leather",
+"type": "Vestige"
+},
+{
 "name": "Studded Leather Body",
 "type": "Ranged Armour"
 },
@@ -5440,6 +5520,10 @@
 "type": "Quest Item"
 },
 {
+"name": "The Forever Rolling Button",
+"type": "Vestige"
+},
+{
 "name": "The Importance of Chaos",
 "type": "Quest Item"
 },
@@ -5450,6 +5534,10 @@
 {
 "name": "The Radiant's Heart",
 "type": "Quest Item"
+},
+{
+"name": "The Sight of a Hawk",
+"type": "Vestige"
 },
 {
 "name": "The Wrath of Baba Potterington",
@@ -5621,6 +5709,10 @@
 },
 {
 "name": "Torn Tapestry",
+"type": "Vestige"
+},
+{
+"name": "Tumbledown Sword Hilt",
 "type": "Vestige"
 },
 {

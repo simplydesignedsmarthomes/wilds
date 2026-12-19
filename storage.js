@@ -1506,14 +1506,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Staff.png?d892c"
               },
-              "unlock": ""
+              "unlock": "A Forestworn Staff Grip"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Disgleiried staff is a Power level 4 Staff that can be unlocked by studying A Forestworn Staff Grip Vestige. They can be crafted on the Mystic Forge.\n\n(Journal)\nA small contingent of elves headed south from the Whispering Swamp. They didn't hold out much hope for what lay there, as they could already see signs of what they most feared.\n\nHuman buildings. Humans had forced them to leave their homes in Kandarin, and - again - they must have swarmed here. Was there no place safe from humankind? Like a single spore on bread, they took hold and spread.\n\nhey turned back. And when they returned, they told their children that to the south was the realm of the Gog Magog. A giant lived there, and it would eat any curious elf that stumbled out of the Whispering Swamp. Few believed it, but it was enough to make an elf pause before thinking of travelling there."
+          "description": "The Disgleiried staff is a Power level 4 Staff that can be unlocked by studying A Forestworn Staff Grip Vestige. They can be crafted on the Mystic Forge.\n\n(Journal)\nA small contingent of elves headed south from the Whispering Swamp. They didn't hold out much hope for what lay there, as they could already see signs of what they most feared.\n\nHuman buildings. Humans had forced them to leave their homes in Kandarin, and - again - they must have swarmed here. Was there no place safe from humankind? Like a single spore on bread, they took hold and spread.\n\nhey turned back. And when they returned, they told their children that to the south was the realm of the Gog Magog. A giant lived there, and it would eat any curious elf that stumbled out of the Whispering Swamp. Few believed it, but it was enough to make an elf pause before thinking of travelling there."
         },
         "stations": [
           "Mystic Forge"
@@ -1604,7 +1604,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Wand.png?e20eb"
               },
-              "unlock": ""
+              "unlock": "An Unwanted Splinter"
             }
           ],
           "usedIn": [],
@@ -2848,12 +2848,12 @@ window.WILDS_STORAGE = [
               "value": "1,900"
             },
             {
-              "label": "Repair cost",
-              "value": "An elegant shortbow, in the style of Disgleiried elves."
-            },
-            {
               "label": "Weight",
               "value": "10.0 kg"
+            },
+            {
+              "label": "Description",
+              "value": "An elegant shortbow, in the style of Disgleiried elves."
             }
           ],
           "recipes": [
@@ -2892,7 +2892,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shortbow.png?4e468"
               },
-              "unlock": ""
+              "unlock": "The Sight of a Hawk"
             }
           ],
           "usedIn": [],
@@ -9035,7 +9035,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Rune damage",
-              "value": "8.4"
+              "value": "8.3"
             },
             {
               "label": "Attack combo",
@@ -12284,7 +12284,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Description",
-              "value": "A. elegant dagger, in the style of Disgleiried elves"
+              "value": "An elegant dagger, in the style of Disgleiried elves"
             }
           ],
           "recipes": [
@@ -12328,14 +12328,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Dagger.png?4795e"
               },
-              "unlock": ""
+              "unlock": "Notches from a Killer's Hilt"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Disgleiried dagger is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Notches From A Killer's Hilt vestige.\n\n(Journal)\nThe elven leader sat with the leader of the fairies. Though they had just met, they found conversation easy and sincere. The fairy leader was named Princess Obia, and she had met elves before. The elf leader could scarcely believe it, but she hid her surprise: how was it possible that elves had arrived before them?\n\nThe elves that came before them were dark and cruel, she was told. They killed in the shadows and made raids on the fairies' storehouses. They weren't numerous, but they were coordinated: they made attacks at the same hour, but miles distant from each other.\n\nAs the elf leader listened to stories of warbands and thieves, she absently carved into an alien-looking fruit with her dagger. Princess Obia stopped talking and took the dagger in her hands. She smiled and said: \"keep your maces\", before slipping the dagger into a hidden pocket of her dress. It seemed that an alternative gift had been chosen."
+          "description": "The Disgleiried dagger is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Notches from a Killer's Hilt vestige.\n\n(Journal)\nThe elven leader sat with the leader of the fairies. Though they had just met, they found conversation easy and sincere. The fairy leader was named Princess Obia, and she had met elves before. The elf leader could scarcely believe it, but she hid her surprise: how was it possible that elves had arrived before them?\n\nThe elves that came before them were dark and cruel, she was told. They killed in the shadows and made raids on the fairies' storehouses. They weren't numerous, but they were coordinated: they made attacks at the same hour, but miles distant from each other.\n\nAs the elf leader listened to stories of warbands and thieves, she absently carved into an alien-looking fruit with her dagger. Princess Obia stopped talking and took the dagger in her hands. She smiled and said: \"keep your maces\", before slipping the dagger into a hidden pocket of her dress. It seemed that an alternative gift had been chosen."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -12438,14 +12438,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greataxe.png?61b49"
               },
-              "unlock": ""
+              "unlock": "Barest Whisper of a Pommel"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Barest Whisper Of A Pommel vestige.\n\n(Journal)\nIt took two weeks for the elves to find and capture one of the so-called 'dark elves'. The elf leader waited for the prisoner to be brought in, and she seated herself on an executioner's block, head rested on the hilt of a greataxe. The message was clear, she hoped.\n\nThe bag was lifted from the prisoner's head and a flash of surprise passed over the dark elf's pale expression. The elf leader noted it, even though it was quickly replaced by a sneer.\n\nWhile the prisoner showed a glimpse of surprise, the elf leader momentarily showed one of disgust. The prisoner's form was not one that she recognised. The prisoner was undoubtedly elven, but it was like a sculptor had smudged their physiology into slightly different shapes. They were an abomination in elven form."
+          "description": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Barest Whisper of a Pommel vestige.\n\n(Journal)\nIt took two weeks for the elves to find and capture one of the so-called 'dark elves'. The elf leader waited for the prisoner to be brought in, and she seated herself on an executioner's block, head rested on the hilt of a greataxe. The message was clear, she hoped.\n\nThe bag was lifted from the prisoner's head and a flash of surprise passed over the dark elf's pale expression. The elf leader noted it, even though it was quickly replaced by a sneer.\n\nWhile the prisoner showed a glimpse of surprise, the elf leader momentarily showed one of disgust. The prisoner's form was not one that she recognised. The prisoner was undoubtedly elven, but it was like a sculptor had smudged their physiology into slightly different shapes. They were an abomination in elven form."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -12553,14 +12553,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Greatsword.png?3f2ee"
               },
-              "unlock": ""
+              "unlock": "A Sense of Weight"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the A Sense Of Weight vestige.\n\n(Journal)\nIt had been two years. No elf from the Nos Clan - for they had learned their true name now, not the misnomer of 'dark elf' - had been seen in that time. The assumption was that they had left Illumina and likely the entirety of Ashenfall. It was either that or her elves had failed to find traces in all of that time. She dared not consider THAT possibility.\n\nRidding Illumina of the Nos Clan was a pivotal element of the truce between elf and fairy. It was welcome equity, as the elf leader needed to broach something with Princess Obia. The elves needed to break one of the clauses of the truce. They needed more land, as more elves were arriving from the mainland.\n\nThe elf leader grabbed her greatsword for the discussion, just in case."
+          "description": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the A Sense of Weight vestige.\n\n(Journal)\nIt had been two years. No elf from the Nos Clan - for they had learned their true name now, not the misnomer of 'dark elf' - had been seen in that time. The assumption was that they had left Illumina and likely the entirety of Ashenfall. It was either that or her elves had failed to find traces in all of that time. She dared not consider THAT possibility.\n\nRidding Illumina of the Nos Clan was a pivotal element of the truce between elf and fairy. It was welcome equity, as the elf leader needed to broach something with Princess Obia. The elves needed to break one of the clauses of the truce. They needed more land, as more elves were arriving from the mainland.\n\nThe elf leader grabbed her greatsword for the discussion, just in case."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -12655,14 +12655,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Longbow.png?12cfc"
               },
-              "unlock": "A String of Sinew"
+              "unlock": "A Scrap Conveying Elegance"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Disgleiried longbow is a power level 4 longbow that can be crafted at a fletching bench after unlocking The Sight Of A Hawk vestige.\n\n(Journal)\nThe elf leader awoke to find the outpost surrounded by fairies. It was Princess Obia and all of her guards. More than that: it was her full entourage. The elf leader recognised the princess's chefs, skullery maids, hairdressers.\n\nHer elves looked to her with confusion. They held their longbows low, but didn't know whether to raise them. She could see the hands of the younger elves hovering over weapon hilts, then dropping to their side, in a state of bewildered alertness.\n\nThe elf leader smiled to them, and gestured for them to calm. She opened the outpost gates and moved towards Princess Obia. The fairies did not flinch; they were unconcerned with the approach. The elf leader allowed herself some relief: the fairies were more sullen than angry.\n\nPrincess Obia was lacking the energy that made her such a joy to be around. She explained why: the fairies had received the call from their queen. They were to leave Illumina, as well as the homes that they had built over thousands of years. They were to make the pilgrimage to a new land, where they were to protect a great treasure. Princess Obia was unclear on that last part, and the elf leader knew that it was useless to press.\n\nPrincess Obia and the elf leader shared an embrace. Obia said that she was taking the name of Illumina with her. She wondered whether the elf leader knew what they would call the region instead. The elf leader thought for a moment, and smiled. It would be the direct translation of Illumina into elvish. Their home would be re-named Disgleiried."
+          "description": "The Disgleiried longbow is a power level 4 longbow that can be crafted at a fletching bench after unlocking A Scrap Conveying Elegance vestige.\n\n(Journal)\nThe elf leader awoke to find the outpost surrounded by fairies. It was Princess Obia and all of her guards. More than that: it was her full entourage. The elf leader recognised the princess's chefs, skullery maids, hairdressers.\n\nHer elves looked to her with confusion. They held their longbows low, but didn't know whether to raise them. She could see the hands of the younger elves hovering over weapon hilts, then dropping to their side, in a state of bewildered alertness.\n\nThe elf leader smiled to them, and gestured for them to calm. She opened the outpost gates and moved towards Princess Obia. The fairies did not flinch; they were unconcerned with the approach. The elf leader allowed herself some relief: the fairies were more sullen than angry.\n\nPrincess Obia was lacking the energy that made her such a joy to be around. She explained why: the fairies had received the call from their queen. They were to leave Illumina, as well as the homes that they had built over thousands of years. They were to make the pilgrimage to a new land, where they were to protect a great treasure. Princess Obia was unclear on that last part, and the elf leader knew that it was useless to press.\n\nPrincess Obia and the elf leader shared an embrace. Obia said that she was taking the name of Illumina with her. She wondered whether the elf leader knew what they would call the region instead. The elf leader thought for a moment, and smiled. It would be the direct translation of Illumina into elvish. Their home would be re-named Disgleiried."
         },
         "stations": [
           "Fletching Bench"
@@ -12765,14 +12765,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Mace.png?bb7a3"
               },
-              "unlock": "Remnants of a Shattered Skull"
+              "unlock": "A Dappling of Garou Blood"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Disgleiried mace is a power level 4 one-handed weapon that can be crafted using a blacksmith's bench after unlocking A Dappling Of Garou Blood vestige.\n\n(Journal)\nThe leader of the elves requested that a gift was to be prepared. Her people were to bring a chest full of weapons to the forces on the shore, to show that the elves wished the opposing faction no harm - but that the elves could equally defend themselves if the moment demanded. Maces were chosen, as they were a pure expression of strength, as well as showcasing elven smithing work.\n\nThe chest of maces was lowered into a boat, and the elven leader - alongside two of her closest guards - accompanied it. They rowed to the shore with the gift, torches lit in the darkness.\n\nAs the elven leader came to the shore, she realised her mistake. They had brought a gift of weighty, hulking maces to an aggressive force of fairies.\n\nAs the chest was opened, the fairies took one look at its contents and they fell about laughing."
+          "description": "Disgleiried mace is a power level 4 one-handed weapon that can be crafted using a blacksmith's bench after unlocking A Dappling of Garou Blood vestige.\n\n(Journal)\nThe leader of the elves requested that a gift was to be prepared. Her people were to bring a chest full of weapons to the forces on the shore, to show that the elves wished the opposing faction no harm - but that the elves could equally defend themselves if the moment demanded. Maces were chosen, as they were a pure expression of strength, as well as showcasing elven smithing work.\n\nThe chest of maces was lowered into a boat, and the elven leader - alongside two of her closest guards - accompanied it. They rowed to the shore with the gift, torches lit in the darkness.\n\nAs the elven leader came to the shore, she realised her mistake. They had brought a gift of weighty, hulking maces to an aggressive force of fairies.\n\nAs the chest was opened, the fairies took one look at its contents and they fell about laughing."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -12812,7 +12812,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Base damage",
-              "value": "51 - 107"
+              "value": "37 - 78"
             },
             {
               "label": "Attack combo",
@@ -12820,7 +12820,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Block",
-              "value": "52"
+              "value": "46"
             },
             {
               "label": "Special action",
@@ -12875,14 +12875,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Scimitar.png?0e0c2"
               },
-              "unlock": "Serrated Claw"
+              "unlock": "A Flash of Brilliance"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Disgleiried scimitar is a power level 4 scimitar, crafted at a blacksmith's bench, after unlocking A Flash Of Brilliance vestige.\n\n(Journal)\nThe truce between elves and fairies was etched in wood and then doused in sap, as was the fairy custom. It was deemed a fair deal: the elves were given land to build an outpost in the north of Illumina, in exchange for a myriad of promises. The elves were to investigate the 'dark elves' that preceded them, and protect the fairies from them if necessary. There was to be no increase in elf numbers beyond those that had already arrived. And the elves were to abide by the same laws of Illumina as the fairies.\n\nThe elf leader took the first task very seriously indeed. As she signed, her mind was on the dark elves. She wished to excuse herself from the ceremony as soon as possible, so that she could brief her taskforce, clad in sentry armour and wielding scimitars, and confirm their mission. They were to find one of these elves and bring them back to her as soon as possible."
+          "description": "The Disgleiried scimitar is a power level 4 scimitar, crafted at a blacksmith's bench, after unlocking A Flash of Brilliance vestige.\n\n(Journal)\nThe truce between elves and fairies was etched in wood and then doused in sap, as was the fairy custom. It was deemed a fair deal: the elves were given land to build an outpost in the north of Illumina, in exchange for a myriad of promises. The elves were to investigate the 'dark elves' that preceded them, and protect the fairies from them if necessary. There was to be no increase in elf numbers beyond those that had already arrived. And the elves were to abide by the same laws of Illumina as the fairies.\n\nThe elf leader took the first task very seriously indeed. As she signed, her mind was on the dark elves. She wished to excuse herself from the ceremony as soon as possible, so that she could brief her taskforce, clad in sentry armour and wielding scimitars, and confirm their mission. They were to find one of these elves and bring them back to her as soon as possible."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -12989,14 +12989,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Sword.png?b5dfd"
               },
-              "unlock": "An Educational Blade"
+              "unlock": "Tumbledown Sword Hilt"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Disgleiried sword is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Tumbles Down Sword Hilt vestige.\n\n(Journal)\nThe elves that made landfall in Illumina didn't receive the welcome that they expected. As their ships moved into the bay, they were pelted with rocks and buffeted by illusion magic. All sorts of hallucinations appeared on their decks, designed to intimidate and bewilder them. The elves even felt the water's waves become more boisterous, as if their opponents had control over the tides themselves.\n\nThe elves unsheathed their swords and prepared for battle. But their leader understood the situation in ways that the other elves did not. They were not being attacked, they were being turned away. They weren't facing someone who was angry, they were facing someone scared. She told them to stand down and make a show of lowering their swords."
+          "description": "The Disgleiried sword is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Tumbledown Sword Hilt vestige.\n\n(Journal)\nThe elves that made landfall in Illumina didn't receive the welcome that they expected. As their ships moved into the bay, they were pelted with rocks and buffeted by illusion magic. All sorts of hallucinations appeared on their decks, designed to intimidate and bewilder them. The elves even felt the water's waves become more boisterous, as if their opponents had control over the tides themselves.\n\nThe elves unsheathed their swords and prepared for battle. But their leader understood the situation in ways that the other elves did not. They were not being attacked, they were being turned away. They weren't facing someone who was angry, they were facing someone scared. She told them to stand down and make a show of lowering their swords."
         },
         "stations": [
           "Crafting Table"
@@ -13099,14 +13099,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Warhammer.png?b7171"
               },
-              "unlock": ""
+              "unlock": "Not Quite a Warhammer"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "Disgleiried warhammer is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Not Quite A Warhammer vestige.\n\n(Journal)\nThe elf leader returned to her people with a rotten log, festooned with mushrooms. It was not the result she wanted from Princess Obia. But it was something that she had promised to explore.\n\nHer chef carved off the mushrooms and crushed them in a pestle and mortar, as per the Princess's instructions. It was summarily mixed with ranarr paste. The elf leader then called on her trusted smith and craftswoman, Saer. She was commissioned - with much convincing, it should be added, since Saer didn't want such an overly prestigious job - to create a statue of the elf leader's likeness, to be placed in the centre of the Outpost. Saer got to work immediately, using her trademark warhammer to form the statue's shape.\n\nThe elf leader didn't like the request much, either - to others, it might seem like a request borne of vanity, but she knew that it was a request borne of subterfuge. The statue was to hide something.\n\nSaer was then instructed to paint the statue in the mushroom paste. After this last touch, the elf leader was called, and no other elf was to be summoned. Saer would depart the outpost, and the elf leader would complete the last requirement on Princess Obia's checklist."
+          "description": "Disgleiried warhammer is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Not Quite a Warhammer vestige.\n\n(Journal)\nThe elf leader returned to her people with a rotten log, festooned with mushrooms. It was not the result she wanted from Princess Obia. But it was something that she had promised to explore.\n\nHer chef carved off the mushrooms and crushed them in a pestle and mortar, as per the Princess's instructions. It was summarily mixed with ranarr paste. The elf leader then called on her trusted smith and craftswoman, Saer. She was commissioned - with much convincing, it should be added, since Saer didn't want such an overly prestigious job - to create a statue of the elf leader's likeness, to be placed in the centre of the Outpost. Saer got to work immediately, using her trademark warhammer to form the statue's shape.\n\nThe elf leader didn't like the request much, either - to others, it might seem like a request borne of vanity, but she knew that it was a request borne of subterfuge. The statue was to hide something.\n\nSaer was then instructed to paint the statue in the mushroom paste. After this last touch, the elf leader was called, and no other elf was to be summoned. Saer would depart the outpost, and the elf leader would complete the last requirement on Princess Obia's checklist."
         },
         "stations": [
           "Blacksmith's Bench"
@@ -16497,7 +16497,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d"
               },
-              "unlock": ""
+              "unlock": "A Mirrored Shieldback"
             }
           ],
           "usedIn": [],
@@ -33142,14 +33142,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Hood.png?60277"
               },
-              "unlock": ""
+              "unlock": "Fabric Turning in the Air"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The Light Dancer Hood is a power level 4 Magic piece that is crafted with an armour bench after unlocking the Fabric Turning In The Air vestige.\n\n(Journal)\nCrystal-singing is not a skill that every elf possesses, and the ability varies even among that sub-group. The majority are Resonators, able to shape crystal material that has already been sung from seed. Some Resonators can be trained to be Singers, learning to work with seeds and shards. To be a Light Dancer, however - well, you have to be born with that skill.\n\nLight Dancers don't just shape the crystal with their voice - they shape it with their movement. The song will be the accelerant, what starts the process, but the light-dancing is what directs its flow. The crystal will curl into shapes that match the light dancer's movement, and the twist of fingers or the subtlety of an expression will create filigree.\n\nThe abilities of a light dancer tend to surface in an elf's pre-pubescence. All elves are expected to attend crystal-singing lessons at that age, mostly to understand the process, but it is also helpful to find and filter out the Resonators and Singers. A precious few, however, achieve a sensation that is rare among elves: the crystal-singing overcomes them, to the point that they move and dance with the effort. Some elves say that this is Seren working through them; others believe it to be a moment of pure joy and beauty, as if the Light Dancer is in a state of elven euphoria.\n\nWhatever it may be, it is most definitely the last day of school for that Light Dancer. They are taken from their education and brought to the Ithell Clan, where their skill is nurtured."
+          "description": "The Light Dancer Hood is a power level 4 Magic piece that is crafted with an armour bench after unlocking the Fabric Turning in the Air vestige.\n\n(Journal)\nCrystal-singing is not a skill that every elf possesses, and the ability varies even among that sub-group. The majority are Resonators, able to shape crystal material that has already been sung from seed. Some Resonators can be trained to be Singers, learning to work with seeds and shards. To be a Light Dancer, however - well, you have to be born with that skill.\n\nLight Dancers don't just shape the crystal with their voice - they shape it with their movement. The song will be the accelerant, what starts the process, but the light-dancing is what directs its flow. The crystal will curl into shapes that match the light dancer's movement, and the twist of fingers or the subtlety of an expression will create filigree.\n\nThe abilities of a light dancer tend to surface in an elf's pre-pubescence. All elves are expected to attend crystal-singing lessons at that age, mostly to understand the process, but it is also helpful to find and filter out the Resonators and Singers. A precious few, however, achieve a sensation that is rare among elves: the crystal-singing overcomes them, to the point that they move and dance with the effort. Some elves say that this is Seren working through them; others believe it to be a moment of pure joy and beauty, as if the Light Dancer is in a state of elven euphoria.\n\nWhatever it may be, it is most definitely the last day of school for that Light Dancer. They are taken from their education and brought to the Ithell Clan, where their skill is nurtured."
         },
         "stations": [
           "Armour Bench"
@@ -33252,7 +33252,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Legs.png?fafc3"
               },
-              "unlock": ""
+              "unlock": "Cloth Dancing Between Your Fingers"
             }
           ],
           "usedIn": [],
@@ -33367,7 +33367,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Light_Dancer_Robes.png?66c60"
               },
-              "unlock": ""
+              "unlock": "A Whispering Swatch"
             }
           ],
           "usedIn": [],
@@ -35633,14 +35633,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Body.png?61b02"
               },
-              "unlock": ""
+              "unlock": "A Cuff with Wanderlust"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The roving scout body is a power level 4 Ranged piece that is crafted with an armour bench after unlocking the A Cuff With Wanderlust Vestige.\n\n(Journal)\nAs the elves approached Ashenfall on their ships, they sent out roving scouts. These were to make landfall at various points on the continent, to determine their suitability for a small settlement.\n\nA one-person boat arrived at an island at night. Its single oarsman was wary and decidedly unhopeful. This was not one of the more promising regions: it was dominated by a huge tower that was clearly made by a formidable power, and it bristled with magic and electricity. If the tower was unattended, then the island was chaotic and dangerous. If the tower WAS attended, then the inhabitants were to be feared. There was only a sliver of hope between those two possibilities: the owner of the tower may be a friend. So, one solitary elf arrived at night, hoping that the darkness would hide the rest of their fleet.\n\nThe brave general climbed a nearby steeple and lit a torch. They raised it above their heads and shouted to the tower. The message was memorised, agreed by the elves that morning: \"I am a visitor, brought to your island by the winds of Seren. Who lives here? Will you grant me hospitality?\"\n\nThere was a silence, and then a roaring laugh, joined by another and then another. Great wings beat in the darkness, and a form rose from the tower. The wings spanned such a distance that the light of the magic and electricity was eclipsed, if for a moment.\n\nThe brave general seated himself on the rock, knowing that his two questions had already been answered. The fleet silently moved on, turning their back on the tower. And the great winged being clawed down towards the general's steeple."
+          "description": "The roving scout body is a power level 4 Ranged piece that is crafted with an armour bench after unlocking the A Cuff with Wanderlust Vestige.\n\n(Journal)\nAs the elves approached Ashenfall on their ships, they sent out roving scouts. These were to make landfall at various points on the continent, to determine their suitability for a small settlement.\n\nA one-person boat arrived at an island at night. Its single oarsman was wary and decidedly unhopeful. This was not one of the more promising regions: it was dominated by a huge tower that was clearly made by a formidable power, and it bristled with magic and electricity. If the tower was unattended, then the island was chaotic and dangerous. If the tower WAS attended, then the inhabitants were to be feared. There was only a sliver of hope between those two possibilities: the owner of the tower may be a friend. So, one solitary elf arrived at night, hoping that the darkness would hide the rest of their fleet.\n\nThe brave general climbed a nearby steeple and lit a torch. They raised it above their heads and shouted to the tower. The message was memorised, agreed by the elves that morning: \"I am a visitor, brought to your island by the winds of Seren. Who lives here? Will you grant me hospitality?\"\n\nThere was a silence, and then a roaring laugh, joined by another and then another. Great wings beat in the darkness, and a form rose from the tower. The wings spanned such a distance that the light of the magic and electricity was eclipsed, if for a moment.\n\nThe brave general seated himself on the rock, knowing that his two questions had already been answered. The fleet silently moved on, turning their back on the tower. And the great winged being clawed down towards the general's steeple."
         },
         "stations": [
           "Armour Bench"
@@ -35748,7 +35748,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Chaps.png?709e6"
               },
-              "unlock": ""
+              "unlock": "An Unseemly Seam"
             }
           ],
           "usedIn": [],
@@ -35863,7 +35863,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Roving_Scout_Cowl.png?aa9a6"
               },
-              "unlock": ""
+              "unlock": "The Forever Rolling Button"
             }
           ],
           "usedIn": [],
@@ -36350,7 +36350,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Helmet.png?5041e"
               },
-              "unlock": ""
+              "unlock": "Robust Stitches and Hems"
             }
           ],
           "usedIn": [],
@@ -36465,7 +36465,7 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platebody.png?455a6"
               },
-              "unlock": ""
+              "unlock": "Stubbornly Stained Leather"
             }
           ],
           "usedIn": [],
@@ -36580,14 +36580,14 @@ window.WILDS_STORAGE = [
                 "qty": 1,
                 "img": "https://dragonwilds.runescape.wiki/images/Stoic_Sentry_Platelegs.png?12c71"
               },
-              "unlock": ""
+              "unlock": "A Patch with Seren's Likeness"
             }
           ],
           "usedIn": [],
           "sources": [],
           "shops": [],
           "perks": [],
-          "description": "The stoic sentry platelegs is a power level 4 melee armour piece that is crafted with an armour bench after unlocking A Patch With Seren's Likeness vestige.\n\n(Journal)\nGuarding the Homeward Shrine was a privilege tinged with shame. Only the greatest warriors became Stoic Sentries. They were chosen, and the post could not be denied. They would guard it as both an entrance and exit, but they could not move from it. They held firm, knowing that their battle, should they see one, would be the final one of the war.\n\nIt all happened so suddenly. The Stoic Sentries had cleared out a garou camp that had strayed too close to the outpost, and were otherwise in good spirits. They had feasted, and the night shift had just begun their watch.\n\nBut the Midnight Burgeon did not come. The Midnight Burgeon was a confirmation from the other side of the Homeward Shrine that all was well. A Stoic Sentry from the New Lands would sing to the shrine, causing it to momentarily activate. On this side of the shrine, the Stoic Sentries would do the same. It was a simple handshake between the two sides to acknowledge that, yes, both were present and very much alive.\n\nThe general of the night-shift roused the day-shift general to discuss next steps. They performed the Burgeon several times on their side, but there was no reply. The day-shift general resolved to pass through the shrine. It was not their turn for the watch: they were not breaking their oath to remain and protect the outpost.\n\nBut before they could sing and initiate the transference, the Homeward Shrine burgeoned. But the shrine did not glow once and then return to normal: it remained active. Someone was coming through in the early hours of the morning. This was not protocol.\n\nThe alarms were sounded, and elves surrounded the Shrine, in armour and nightclothes. And through the Shrine came dozens of elves. Wounded were slung over shoulders. Blood smeared faces and armour. The Stoic Sentries from the New Lands had been attacked, and the elf leader had been taken."
+          "description": "The stoic sentry platelegs is a power level 4 melee armour piece that is crafted with an armour bench after unlocking A Patch with Seren's Likeness vestige.\n\n(Journal)\nGuarding the Homeward Shrine was a privilege tinged with shame. Only the greatest warriors became Stoic Sentries. They were chosen, and the post could not be denied. They would guard it as both an entrance and exit, but they could not move from it. They held firm, knowing that their battle, should they see one, would be the final one of the war.\n\nIt all happened so suddenly. The Stoic Sentries had cleared out a garou camp that had strayed too close to the outpost, and were otherwise in good spirits. They had feasted, and the night shift had just begun their watch.\n\nBut the Midnight Burgeon did not come. The Midnight Burgeon was a confirmation from the other side of the Homeward Shrine that all was well. A Stoic Sentry from the New Lands would sing to the shrine, causing it to momentarily activate. On this side of the shrine, the Stoic Sentries would do the same. It was a simple handshake between the two sides to acknowledge that, yes, both were present and very much alive.\n\nThe general of the night-shift roused the day-shift general to discuss next steps. They performed the Burgeon several times on their side, but there was no reply. The day-shift general resolved to pass through the shrine. It was not their turn for the watch: they were not breaking their oath to remain and protect the outpost.\n\nBut before they could sing and initiate the transference, the Homeward Shrine burgeoned. But the shrine did not glow once and then return to normal: it remained active. Someone was coming through in the early hours of the morning. This was not protocol.\n\nThe alarms were sounded, and elves surrounded the Shrine, in armour and nightclothes. And through the Shrine came dozens of elves. Wounded were slung over shoulders. Blood smeared faces and armour. The Stoic Sentries from the New Lands had been attacked, and the elf leader had been taken."
         },
         "stations": [
           "Armour Bench"
@@ -54748,7 +54748,7 @@ window.WILDS_STORAGE = [
               "desc": "Grants RESISTANCE to BLEED effects"
             }
           ],
-          "description": "Maple toastie is a consumable food item that provides 70 health, 80 sustenance, as well as the perks Foreman's Feast and Coagulated. These perks reduce the stamina cost of Woodcutting and Mining by 33%, and reduce Bleed buildup for 600 seconds. It is made with dried redberries, maple syrup, and bread at a cooking range after receiving the recipe from Snotpit near The Grand Hall in Dowdun Reach as part of the Black Knight's Fortress (quest).\n\n(Journal)\nAh, the sweet gooey goodness of a maple toastie. On its own, the maple syrup might have been too much, but the dried redberry? It ties it together with a little red bow.\n\nThere's the added bonus that it's bursting with natural sugars. Now you can use those energies to go mine and woodcut some natural resources."
+          "description": "Maple toastie is a consumable food item that provides 70 health, 80 sustenance, as well as the perks Foreman's Feast and Coagulated. These perks reduce the stamina cost of Woodcutting and Mining by 33%, and reduce Bleed buildup for 600 seconds. It is made with dried redberries, maple syrup, and bread at a cooking range.\n\n(Journal)\nAh, the sweet gooey goodness of a maple toastie. On its own, the maple syrup might have been too much, but the dried redberry? It ties it together with a little red bow.\n\nThere's the added bonus that it's bursting with natural sugars. Now you can use those energies to go mine and woodcut some natural resources."
         },
         "stations": [
           "Cooking Range"
@@ -61272,6 +61272,11 @@ window.WILDS_STORAGE = [
               "source": "Potion Salvage",
               "qty": "1-2",
               "rarity": "5/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -61440,7 +61445,13 @@ window.WILDS_STORAGE = [
             }
           ],
           "usedIn": [],
-          "sources": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
+            }
+          ],
           "shops": [],
           "perks": [],
           "description": "Lesser Focused Agility potion grants the perk Focused Agility, which provides a 10-minute (600-second) +15% XP boost for the Agility skill. It is made with snapdragon, silver leaf, and clay vessel in a brewing cauldron."
@@ -61531,6 +61542,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.57/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -61623,6 +61639,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -61715,6 +61736,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -61807,6 +61833,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -61894,6 +61925,11 @@ window.WILDS_STORAGE = [
               "source": "Potion Salvage",
               "qty": "1-2",
               "rarity": "5/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -61981,6 +62017,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.45/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -62073,6 +62114,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -62165,6 +62211,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -62257,6 +62308,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.54/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -62349,6 +62405,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -62517,6 +62578,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Dowdun Reach)",
               "qty": "1",
               "rarity": "0.49/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13.1"
             }
           ],
           "shops": [],
@@ -68451,37 +68517,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68528,37 +68599,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68605,37 +68681,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68678,42 +68759,47 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Restless Ghosts Reward Pack",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68760,37 +68846,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68837,37 +68928,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68910,37 +69006,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -68983,42 +69084,47 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Restless Ghosts Reward Pack",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -69031,7 +69137,7 @@ window.WILDS_STORAGE = [
       },
       {
         "name": "Tome of Prayer - Vol 1",
-        "img": "",
+        "img": "https://dragonwilds.runescape.wiki/images/Tome_of_Prayer_-_Vol_1.png?d9484",
         "tier": "",
         "tierRank": null,
         "chest": "potions",
@@ -69061,7 +69167,48 @@ window.WILDS_STORAGE = [
           ],
           "recipes": [],
           "usedIn": [],
-          "sources": [],
+          "sources": [
+            {
+              "source": "Chest (Skeklac Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Chest (Takla Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Chest (Chaktan Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Chest (Kletterbuja Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Chest (Vertentis Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Chest (Crasorak Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Chest (Thishepen Kara)",
+              "qty": "1",
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
+            }
+          ],
           "shops": [],
           "perks": [],
           "description": "Tome of Prayer - Vol 1 is a skill tome that grants 100 Prayer experience."
@@ -69149,37 +69296,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -69222,37 +69374,42 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -69299,42 +69456,47 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/129.9"
             },
             {
               "source": "Restless Ghosts Reward Pack",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -69561,42 +69723,47 @@ window.WILDS_STORAGE = [
             {
               "source": "Chest (Skeklac Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Takla Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Chaktan Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Kletterbuja Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Vertentis Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Crasorak Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Chest (Thishepen Kara)",
               "qty": "1",
-              "rarity": "1/119"
+              "rarity": "1/130"
             },
             {
               "source": "Restless Ghosts Reward Pack",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/13"
             }
           ],
           "shops": [],
@@ -73184,6 +73351,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
               "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Crossbow Limbs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow_Limbs.png?7088b",
+              "station": "Blacksmith's Bench"
             }
           ],
           "sources": [
@@ -76020,6 +76193,21 @@ window.WILDS_STORAGE = [
               "source": "Net Fishing Spot (Scorned Wilderness)",
               "qty": "1",
               "rarity": "20/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "12-24",
+              "rarity": "1/5"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "12-24",
+              "rarity": "1/7"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/1.1"
             }
           ],
           "shops": [
@@ -82183,6 +82371,16 @@ window.WILDS_STORAGE = [
               "source": "Buried Treasure (Brynmoor)",
               "qty": "3-6",
               "rarity": "20/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "3-6",
+              "rarity": "1/5"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "3-9",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -82529,6 +82727,11 @@ window.WILDS_STORAGE = [
               "source": "Aggressive Terrorbird",
               "qty": "2-3",
               "rarity": "1/2"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/7"
             }
           ],
           "shops": [],
@@ -87994,6 +88197,16 @@ window.WILDS_STORAGE = [
               "source": "Buried Treasure (Brynmoor)",
               "qty": "3-6",
               "rarity": "20/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "3-6",
+              "rarity": "1/5"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "3-9",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -90969,6 +91182,11 @@ window.WILDS_STORAGE = [
               "source": "Buried Treasure (Brynmoor)",
               "qty": "1-5",
               "rarity": "80/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -91184,6 +91402,16 @@ window.WILDS_STORAGE = [
               "source": "Chest (Fellhollow)",
               "qty": "Unknown",
               "rarity": "Unknown"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/5"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -91195,7 +91423,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Small bones are the remains obtained from killing monsters, which give 5 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\n(Journal)\nIf you've eaten a rat, the least you can do is bury its bones. Its given you the gift of a sinewy, terrible meal; you can return the favour by quickening its journey to the Underworld. That's right, by burying bones, you are blessing their path to the afterlife. And Death does like it when he sees a super-powered rat-soul speeding past him."
+          "description": "Small bones are the remains obtained from killing monsters, which give 5 experience in when buried. Players may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\n(Journal)\nIf you've eaten a rat, the least you can do is bury its bones. Its given you the gift of a sinewy, terrible meal; you can return the favour by quickening its journey to the Underworld. That's right, by burying bones, you are blessing their path to the afterlife. And Death does like it when he sees a super-powered rat-soul speeding past him."
         },
         "step": 0,
         "band": 0,
@@ -95709,6 +95937,16 @@ window.WILDS_STORAGE = [
               "source": "Ash Sapling",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "12-24",
+              "rarity": "1/5"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "12-24",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -97662,7 +97900,7 @@ window.WILDS_STORAGE = [
           "sources": [
             {
               "source": "Evergreen Tree",
-              "qty": "39-40",
+              "qty": "44-45",
               "rarity": "Always"
             }
           ],
@@ -121802,6 +122040,11 @@ window.WILDS_STORAGE = [
               "source": "Spectral Chest",
               "qty": "1",
               "rarity": "0.33/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/303"
             }
           ],
           "shops": [],
@@ -121869,6 +122112,11 @@ window.WILDS_STORAGE = [
               "source": "Spectral Chest",
               "qty": "1",
               "rarity": "0.33/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/303"
             }
           ],
           "shops": [],
@@ -121936,6 +122184,11 @@ window.WILDS_STORAGE = [
               "source": "Spectral Chest",
               "qty": "1",
               "rarity": "0.33/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/294.1"
             }
           ],
           "shops": [],
@@ -124918,6 +125171,294 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "A Cuff with Wanderlust",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Cuff_with_Wanderlust.png?cf460",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 60,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A cuff with wanderlust is a vestige that unlocks the roving scout body from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Dappling of Garou Blood",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Dappling_of_Garou_Blood.png?01f80",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A dappling of garou blood is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Flash of Brilliance",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Flash_of_Brilliance.png?b9d51",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A flash of brilliance is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Forestworn Staff Grip",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Forestworn_Staff_Grip.png?c5931",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A forestworn staff grip is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Mirrored Shieldback",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Mirrored_Shieldback.png?88ec2",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A mirrored shieldback is a vestige that unlocks the [["
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Patch with Seren's Likeness",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Patch_with_Seren%27s_Likeness.png?4a517",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A patch with Seren's likeness is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "A Reel Downer Reward Pack",
         "img": "https://dragonwilds.runescape.wiki/images/A_Reel_Downer_Reward_Pack.png?ba20c",
         "tier": "",
@@ -124953,6 +125494,102 @@ window.WILDS_STORAGE = [
           "shops": [],
           "perks": [],
           "description": "A Reel Downer reward pack is a quest reward after completing the quest, A Reel Downer. Players can find garou chit, a Tome of Fishing - Vol 2 skill tome, a super Focused Fishing potion, and 10 adamantite ore."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Scrap Conveying Elegance",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Scrap_Conveying_Elegance.png?4fec4",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A scrap conveying elegance is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "A Sense of Weight",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Sense_of_Weight.png?19b65",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A sense of weight is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
         },
         "step": 0,
         "band": 0,
@@ -125006,6 +125643,54 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "A Whispering Swatch",
+        "img": "https://dragonwilds.runescape.wiki/images/A_Whispering_Swatch.png?99abe",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 60,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "A whispering swatch is a vestige that unlocks the light dancer robes from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Abyssal Remains",
         "img": "https://dragonwilds.runescape.wiki/images/Abyssal_Remains.png?82a5c",
         "tier": "",
@@ -125047,6 +125732,102 @@ window.WILDS_STORAGE = [
           "shops": [],
           "perks": [],
           "description": "Abyssal Remains is a vestige dropped by an Abyssal Demon, required to create the Abysmal Whip."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "An Unseemly Seam",
+        "img": "https://dragonwilds.runescape.wiki/images/An_Unseemly_Seam.png?7461c",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "An unseemly seam is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "An Unwanted Splinter",
+        "img": "https://dragonwilds.runescape.wiki/images/An_Unwanted_Splinter.png?188fb",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "An unwanted splinter is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
         },
         "step": 0,
         "band": 0,
@@ -125143,6 +125924,54 @@ window.WILDS_STORAGE = [
           ],
           "perks": [],
           "description": "The barbed appendage is a vestige that unlocks the kalphite carapace legs.\n\nThe vestige can be obtained through Iasadair - The Merchant for 5000 Garou Chit."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Barest Whisper of a Pommel",
+        "img": "https://dragonwilds.runescape.wiki/images/Barest_Whisper_of_a_Pommel.png?4e7b3",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Barest whisper of a pommel is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
         },
         "step": 0,
         "band": 0,
@@ -125885,6 +126714,54 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Cloth Dancing Between Your Fingers",
+        "img": "https://dragonwilds.runescape.wiki/images/Cloth_Dancing_Between_Your_Fingers.png?4db28",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Cloth dancing between your fingers is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Cloying Damp Cowl",
         "img": "https://dragonwilds.runescape.wiki/images/Cloying_Damp_Cowl.png?37f3c",
         "tier": "",
@@ -126403,6 +127280,54 @@ window.WILDS_STORAGE = [
           ],
           "perks": [],
           "description": "The fabric that hums with you is a vestige that unlocks the Zamorak hood. It is obtained through Evil Emporium for 200 infernal fragments."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Fabric Turning in the Air",
+        "img": "https://dragonwilds.runescape.wiki/images/Fabric_Turning_in_the_Air.png?4ceea",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Fabric turning in the air is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
         },
         "step": 0,
         "band": 0,
@@ -127969,6 +128894,102 @@ window.WILDS_STORAGE = [
           ],
           "perks": [],
           "description": "MOUNT: Zamorakian pledgesaddle is a Vestige that grants the player the Zamorakian pledgesaddle mount when used. It can be bought from Domri - The Merchant for 9999 garou chits."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Not Quite a Warhammer",
+        "img": "https://dragonwilds.runescape.wiki/images/Not_Quite_a_Warhammer.png?beb02",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Not quite a warhammer is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Notches from a Killer's Hilt",
+        "img": "https://dragonwilds.runescape.wiki/images/Notches_from_a_Killer%27s_Hilt.png?5cc7d",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Notches from a killer's hilt is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
         },
         "step": 0,
         "band": 0,
@@ -129713,6 +130734,54 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Robust Stitches and Hems",
+        "img": "https://dragonwilds.runescape.wiki/images/Robust_Stitches_and_Hems.png?02aba",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Robust stitches and hems is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Salve Crystal",
         "img": "https://dragonwilds.runescape.wiki/images/Salve_Crystal.png?19a8e",
         "tier": "",
@@ -129846,7 +130915,13 @@ window.WILDS_STORAGE = [
           ],
           "recipes": [],
           "usedIn": [],
-          "sources": [],
+          "sources": [
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "Always"
+            }
+          ],
           "shops": [],
           "perks": [],
           "description": "Scratchy Sackcloth is a vestige used to unlock the Shroud of Noggin. It can be obtained from the buried chest at the end of X Marks the Spot."
@@ -129993,6 +131068,54 @@ window.WILDS_STORAGE = [
           ],
           "perks": [],
           "description": "The shard of black pauldron is a vestige that unlocks the Black Knight platebody. It is obtained through Evil Emporium for 400 infernal fragments."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Shimmering Sawdust",
+        "img": "https://dragonwilds.runescape.wiki/images/Shimmering_Sawdust.png?9daab",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Shimmering sawdust is a vestige that unlocks both the [[]] and the Disgleiried Crossbow."
         },
         "step": 0,
         "band": 0,
@@ -130484,6 +131607,54 @@ window.WILDS_STORAGE = [
         "rank": 99
       },
       {
+        "name": "Stubbornly Stained Leather",
+        "img": "https://dragonwilds.runescape.wiki/images/Stubbornly_Stained_Leather.png?837e5",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 60,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Stubbornly stained leather is a vestige that unlocks the stoic sentry platebody from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
         "name": "Sun-Bleached Head Wrap",
         "img": "https://dragonwilds.runescape.wiki/images/Sun-Bleached_Head_Wrap.png?f92d6",
         "tier": "",
@@ -130814,6 +131985,150 @@ window.WILDS_STORAGE = [
           "shops": [],
           "perks": [],
           "description": "The tattered time-lost cloth is a vestige that is dropped by skeletal marauders and rotsworn marauders. Upon studying the vestige, players can create the shadowscale cape."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "The Forever Rolling Button",
+        "img": "https://dragonwilds.runescape.wiki/images/The_Forever_Rolling_Button.png?6d73a",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "The forever rolling button is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "The Sight of a Hawk",
+        "img": "https://dragonwilds.runescape.wiki/images/The_Sight_of_a_Hawk.png?d93eb",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 45,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "The sight of a hawk is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
+        },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Tumbledown Sword Hilt",
+        "img": "https://dragonwilds.runescape.wiki/images/Tumbledown_Sword_Hilt.png?9724e",
+        "tier": "",
+        "tierRank": null,
+        "chest": "vestiges",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Vestige"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "0.0 kg"
+            },
+            {
+              "label": "Stack limit",
+              "value": "99"
+            },
+            {
+              "label": "Description",
+              "value": "Perhaps you could learn from itno full stop"
+            }
+          ],
+          "recipes": [],
+          "usedIn": [],
+          "sources": [],
+          "shops": [
+            {
+              "seller": "Saer - Elven Crafter",
+              "mode": "buy",
+              "cost": 30,
+              "currency": "Harmonised Crystal"
+            }
+          ],
+          "perks": [],
+          "description": "Tumbledown sword hilt is a vestige that unlocks the [[]] from Saer - Elven Crafter's shop."
         },
         "step": 0,
         "band": 0,
@@ -132877,6 +134192,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
               "rarity": "1/40"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/100"
             }
           ],
           "shops": [],
@@ -133268,6 +134588,11 @@ window.WILDS_STORAGE = [
               "source": "Buried Treasure (Brynmoor)",
               "qty": "1-5",
               "rarity": "80/100"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -133327,6 +134652,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
               "rarity": "1/40"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/100"
             }
           ],
           "shops": [],
@@ -133379,6 +134709,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
               "rarity": "1/40"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/100"
             }
           ],
           "shops": [],
@@ -133431,6 +134766,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
               "rarity": "1/40"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/20"
             }
           ],
           "shops": [],
@@ -133631,6 +134971,16 @@ window.WILDS_STORAGE = [
               "source": "Chest (Fellhollow)",
               "qty": "Unknown",
               "rarity": "Unknown"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/5"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "2-4",
+              "rarity": "1/7"
             }
           ],
           "shops": [
@@ -133642,7 +134992,7 @@ window.WILDS_STORAGE = [
             }
           ],
           "perks": [],
-          "description": "Small bones are the remains obtained from killing monsters, which give 5 experience in when buried.\n\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\n(Journal)\nIf you've eaten a rat, the least you can do is bury its bones. Its given you the gift of a sinewy, terrible meal; you can return the favour by quickening its journey to the Underworld. That's right, by burying bones, you are blessing their path to the afterlife. And Death does like it when he sees a super-powered rat-soul speeding past him."
+          "description": "Small bones are the remains obtained from killing monsters, which give 5 experience in when buried. Players may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\n\n(Journal)\nIf you've eaten a rat, the least you can do is bury its bones. Its given you the gift of a sinewy, terrible meal; you can return the favour by quickening its journey to the Underworld. That's right, by burying bones, you are blessing their path to the afterlife. And Death does like it when he sees a super-powered rat-soul speeding past him."
         },
         "step": 0,
         "band": 0,
@@ -133690,6 +135040,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
               "rarity": "1/40"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/100"
             }
           ],
           "shops": [],
@@ -133742,6 +135097,11 @@ window.WILDS_STORAGE = [
               "source": "Chest (Scorned Wilderness)",
               "qty": "1",
               "rarity": "1/40"
+            },
+            {
+              "source": "Buried Treasure (X Marks the Spot)",
+              "qty": "1",
+              "rarity": "1/100"
             }
           ],
           "shops": [],
@@ -134149,6 +135509,11 @@ window.WILDS_STORAGE = [
               "source": "Vault Guardian Sentinel",
               "qty": "1",
               "rarity": "Always"
+            },
+            {
+              "source": "Vault Overlord",
+              "qty": "1",
+              "rarity": "Always"
             }
           ],
           "shops": [],
@@ -134316,6 +135681,81 @@ window.WILDS_STORAGE = [
           "perks": [],
           "description": "Ceridwen's Lyre is a musical instrument that is received from the Roving Elves quest, which also rewards the ability to craft more. Players will need the lyre to navigate through Fairy Rings and collect Harmonised Crystals by playing songs on Songstones. It previously belonged to Ceridwen, who later lets you keep it during the Roving Elves quest."
         },
+        "step": 0,
+        "band": 0,
+        "rank": 99
+      },
+      {
+        "name": "Disgleiried Crossbow Limbs",
+        "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow_Limbs.png?7088b",
+        "tier": "",
+        "tierRank": null,
+        "chest": "misc",
+        "note": "",
+        "detail": {
+          "stats": [
+            {
+              "label": "Type",
+              "value": "Component"
+            },
+            {
+              "label": "Released",
+              "value": "8 December 2026"
+            },
+            {
+              "label": "Weight",
+              "value": "4.5 kg"
+            },
+            {
+              "label": "Description",
+              "value": "A pair of elven crossbow limbs. Essential for creating a Disgleiried crossbow."
+            }
+          ],
+          "recipes": [
+            {
+              "station": "Blacksmith's Bench",
+              "skills": [
+                {
+                  "name": "Artisan",
+                  "xp": 40
+                }
+              ],
+              "materials": [
+                {
+                  "name": "Iron Bar",
+                  "qty": 1,
+                  "img": "https://dragonwilds.runescape.wiki/images/Iron_Bar.png?dfc4f"
+                },
+                {
+                  "name": "Harmonised Crystal",
+                  "qty": 2,
+                  "img": "https://dragonwilds.runescape.wiki/images/Harmonised_Crystal.png?d1ace"
+                }
+              ],
+              "output": {
+                "name": "Disgleiried Crossbow Limbs",
+                "qty": 1,
+                "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow_Limbs.png?7088b"
+              },
+              "unlock": "Shimmering Sawdust"
+            }
+          ],
+          "usedIn": [
+            {
+              "name": "Disgleiried Crossbow",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow.png?c0a0f",
+              "station": "Fletching Bench"
+            }
+          ],
+          "sources": [],
+          "shops": [],
+          "perks": [],
+          "description": "Disgleiried crossbow limbs are used for creating a Disgleiried crossbow. Players will need to unlock the Shimmering Sawdust vestige from Saer - Elven Crafter's shop."
+        },
+        "stations": [
+          "Blacksmith's Bench"
+        ],
         "step": 0,
         "band": 0,
         "rank": 99
@@ -135570,6 +137010,12 @@ window.WILDS_STORAGE = [
               "qty": 1,
               "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Shield.png?1f06d",
               "station": "Blacksmith's Bench"
+            },
+            {
+              "name": "Disgleiried Crossbow Limbs",
+              "qty": 1,
+              "img": "https://dragonwilds.runescape.wiki/images/Disgleiried_Crossbow_Limbs.png?7088b",
+              "station": "Blacksmith's Bench"
             }
           ],
           "sources": [],
@@ -135662,7 +137108,7 @@ window.WILDS_STORAGE = [
             },
             {
               "label": "Special effect",
-              "value": "* NATURE: Slightly increases therecharge rate of Prayer Point Charges. * SARADOMIN ALIGNMENT: Moderately increases the chance of lighting from Saradomin Prayer"
+              "value": "* NATURE: Slightly increases the charge rate of Prayer Point Charges. * SARADOMIN ALIGNMENT: Moderately increases the chance of lighting from Saradomin Prayer"
             },
             {
               "label": "Carry weight",
@@ -136354,7 +137800,7 @@ window.WILDS_STATIONS = [
   },
   {
     "name": "Blacksmith's Bench",
-    "count": 132,
+    "count": 133,
     "members": [
       "Blacksmith's Bench"
     ],

@@ -613,7 +613,11 @@ img.img-broken{visibility:hidden}
 .scan-row .nm{flex:1;color:var(--text);font-size:14px}
 .scan-row .nt{color:var(--text3);font-size:12px}
 .scan-row.flag .nt{color:var(--note-fg)}
-.scan-row input{width:4.2rem;background:var(--bg);border:1px solid var(--edge-light);border-radius:6px;color:var(--text);font-size:16px;padding:.35rem;text-align:center}
+.scan-sec{font-family:var(--head);color:var(--gold);font-size:14px;margin:.8rem 0 .4rem;padding-top:.6rem;border-top:1px solid var(--edge-dark)}
+.scan-ask{background:var(--note-bg);color:var(--note-fg);border-radius:6px;padding:.5rem .6rem;margin-bottom:.5rem;font-size:13.5px;line-height:1.4}
+label.scan-row{cursor:pointer;min-height:36px}
+.scan-row input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--gold)}
+.scan-row input[type=number]{width:4.2rem;background:var(--bg);border:1px solid var(--edge-light);border-radius:6px;color:var(--text);font-size:16px;padding:.35rem;text-align:center}
 .bk button:disabled{opacity:.4}
 .tk-reset{margin-top:1.2rem;background:var(--panel);border:1px solid var(--edge-dark);border-radius:var(--r);color:var(--red);font-family:var(--head);font-size:15px;font-weight:600;padding:.75rem 1rem;cursor:pointer;width:100%;box-shadow:var(--shadow)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:1px}
@@ -1595,76 +1599,145 @@ img.img-broken{visibility:hidden}
     var html = rowInsert(released, 2, skillBox, function(s){ return openName && s[0] === openName; }, function(s){
       return '<div class="tk-subpanel" data-skill-panel="'+esc(s[0])+'"><h4>'+esc(s[0])+'</h4>'+skillDetail(s[0])+'</div>';
     });
-    return scanBlock()+'<div class="tk-subgrid">'+html+'</div>';
+    return '<div class="tk-subgrid">'+html+'</div>';
   }
 
-  // ---------- read levels from a screenshot (scan.js does the reading) ----------
-  var scanState = null; // null = idle | {busy,msg} | {result, values} | {err}
+  // ---------- update levels and quests from photos or a video (scan.js reads) ----------
+  // null = idle | {busy,msg} | {err} | {done} | {result, values, picks}
+  var scanState = null, scanRunNo = 0;
+  var SCAN_INPUT = '<input type="file" id="scanFile" accept="image/*,video/*" multiple hidden>';
+  function plural(n, one, many){ return n + " " + (n === 1 ? one : (many || one + "s")); }
   function scanBlock(){
     var st = scanState;
-    var hint = 'Take a screenshot of the in-game <b>Skills</b> screen (the grid with Total Level on top). A flat screenshot reads far better than a photo of the TV.';
-    if (!st){
-      return '<div class="scan"><button type="button" class="scan-btn" data-scan="pick">Read levels from a screenshot</button>'+
-        '<input type="file" id="scanFile" accept="image/*" hidden><div class="scan-hint">'+hint+'</div></div>';
+    if (!st || st.done){
+      return '<div class="scan">'+(st ? '<div class="scan-total ok">'+esc(st.done)+'</div>' : '')+
+        '<button type="button" class="scan-btn" data-scan="pick">Update from photos or a video</button>'+SCAN_INPUT+
+        '<div class="scan-hint">Photos of the TV are fine, and you can pick several at once. Show the <b>Skills grid</b> (Total Level on top) and the <b>Quests</b> list on the Map screen, both the <b>Active</b> and <b>Completed</b> tabs. For one video, hold still about 2 seconds on each screen and stop after each scroll.</div></div>';
     }
-    if (st.busy) return '<div class="scan"><div class="scan-busy">'+esc(st.msg)+'</div></div>';
+    if (st.busy) return '<div class="scan"><div class="scan-busy">'+esc(st.msg)+'</div><div class="scan-hint">Keep this screen open while it reads.</div>'+
+      '<div class="bk"><button type="button" data-scan="cancel">Cancel</button></div></div>';
     if (st.err) return '<div class="scan"><div class="scan-bad">'+esc(st.err)+'</div>'+
-      '<div class="bk"><button type="button" data-scan="cancel">Close</button><button type="button" data-scan="pick">Try another</button></div>'+
-      '<input type="file" id="scanFile" accept="image/*" hidden></div>';
-    var r = st.result, rows = r.cells.map(function(c){
+      '<div class="bk"><button type="button" data-scan="cancel">Close</button><button type="button" data-scan="pick">Try again</button></div>'+SCAN_INPUT+'</div>';
+    return '<div class="scan"><h4>Check these, then apply</h4>'+scanSkillsHtml(st)+scanQuestsHtml(st)+
+      (st.result.skipped.length ? '<div class="scan-hint">Nothing readable in: '+esc(st.result.skipped.join(", "))+'.</div>' : '')+
+      '<div class="bk"><button type="button" data-scan="cancel">Cancel</button><button type="button" id="scanApply" data-scan="apply"></button></div></div>';
+  }
+  function scanSkillsHtml(st){
+    var r = st.result.skills;
+    if (!r) return '<div class="scan-sec">Skills</div><div class="scan-hint">No Skills grid in there, so your levels stay as they are.</div>';
+    return '<div class="scan-sec">Skills</div><div id="scanTotal" class="scan-total"></div>'+r.cells.map(function(c){
       var now = skillLevel(c.name), v = st.values[c.name];
       var flag = c.status !== "ok";
       return '<div class="scan-row'+(flag?" flag":"")+'"><span class="nm">'+esc(c.name)+'</span>'+
         '<span class="nt">'+(flag ? esc(c.note || "Check this one") : (v != null && v !== now ? "was "+now : ""))+'</span>'+
         '<input type="number" inputmode="numeric" min="1" max="99" data-scan-skill="'+esc(c.name)+'" value="'+(v == null ? "" : v)+'" placeholder="?"></div>';
     }).join("");
-    return '<div class="scan"><h4>Check these, then apply</h4><div id="scanTotal" class="scan-total"></div>'+rows+
-      '<div class="bk"><button type="button" data-scan="cancel">Cancel</button><button type="button" id="scanApply" data-scan="apply"></button></div></div>';
+  }
+  // What the pictures say about each quest, against what is saved now.
+  // Main quests run in order, so everything before one that is finished or
+  // running is finished too, even when the game's own list leaves it out.
+  function scanQuestPlan(frames){
+    var seen = window.Scan.mergeQuests(frames), plan = { on:[], off:[], active:0, same:0, unseen:[] }, last = -1;
+    var main = (window.WILDS_QUESTS_PRIMARY || []).map(function(p){ return p[0]; });
+    main.forEach(function(n, i){ if (seen[n]) last = i; });
+    questLines().forEach(function(line){
+      line.list.forEach(function(n){
+        var key = line.prefix + n, has = !!STATE.quests[key], s = seen[n];
+        var early = !s && line.prefix === "p:" && main.indexOf(n) < last;
+        if (s && s.state === "active"){ plan.active++; if (has) plan.off.push({ key:key, name:n, sure:s.sure, note:"Still active in the game" }); return; }
+        if (s || early){ if (has) plan.same++; else plan.on.push({ key:key, name:n, sure: early || s.sure, note: early ? "Comes before a quest you've reached" : "" }); return; }
+        plan.unseen.push(n);
+      });
+    });
+    return plan;
+  }
+  function scanQuestsHtml(st){
+    var frames = st.result.frames, html = '<div class="scan-sec">Quests</div>';
+    if (!frames.length) return html + '<div class="scan-hint">No Quests list in there, so your quests stay as they are.</div>';
+    frames.forEach(function(f, i){
+      if (f.tab) return;
+      html += '<div class="scan-ask"><div>'+esc(f.label)+': which tab was this? It shows '+esc(f.found.slice(0, 3).map(function(q){ return q.name; }).join(", "))+(f.found.length > 3 ? "..." : "")+'</div>'+
+        '<div class="bk"><button type="button" data-scan="tab" data-tab="done" data-frame="'+i+'">Completed</button><button type="button" data-scan="tab" data-tab="active" data-frame="'+i+'">Active</button></div></div>';
+    });
+    var p = scanQuestPlan(frames);
+    function rows(list, word){
+      return list.map(function(q){
+        return '<label class="scan-row'+(q.sure ? "" : " flag")+'"><input type="checkbox" data-scan-quest="'+esc(q.key)+'"'+(st.picks[q.key] === false ? "" : " checked")+'>'+
+          '<span class="nm">'+esc(q.name)+'</span><span class="nt">'+esc(q.sure ? (q.note || word) : "Hard to read, check this one")+'</span></label>';
+      }).join("");
+    }
+    if (p.on.length) html += '<div class="scan-total ok">'+plural(p.on.length, "quest")+' to tick off</div>'+rows(p.on, "");
+    if (p.off.length) html += '<div class="scan-total warn">'+plural(p.off.length, "quest")+' to untick</div>'+rows(p.off, "");
+    var bits = [];
+    if (p.same) bits.push(p.same + " already ticked");
+    if (p.active) bits.push(p.active + " still active");
+    if (bits.length) html += '<div class="scan-hint">'+bits.join(", ")+'.</div>';
+    if (p.unseen.length) html += '<div class="scan-hint">Not on either list (not started, or missed by the camera): '+esc(p.unseen.join(", "))+'.</div>';
+    return html;
+  }
+  function scanChanges(){
+    var st = scanState, levels = 0, quests = [];
+    Object.keys(st.values).forEach(function(k){ var v = st.values[k]; if (v >= 1 && v <= 99 && v !== skillLevel(k)) levels++; });
+    if (st.result.frames.length){
+      var p = scanQuestPlan(st.result.frames);
+      p.on.forEach(function(q){ if (st.picks[q.key] !== false) quests.push([q.key, true]); });
+      p.off.forEach(function(q){ if (st.picks[q.key] !== false) quests.push([q.key, false]); });
+    }
+    return { levels: levels, quests: quests };
   }
   function scanSum(){
-    var st = scanState, sum = 0, n = 0, changes = 0;
-    Object.keys(st.values).forEach(function(k){ var v = st.values[k]; if (v >= 1 && v <= 99){ sum += v; n++; if (v !== skillLevel(k)) changes++; } });
-    var tot = st.result.total, el = document.getElementById("scanTotal");
-    if (el){
-      if (n < st.result.cells.length) { el.className = "scan-total warn"; el.textContent = "Fill in the empty levels (" + (st.result.cells.length - n) + " left)."; }
+    var st = scanState, r = st.result.skills, el = document.getElementById("scanTotal");
+    if (r && el){
+      var sum = 0, n = 0, tot = r.total;
+      Object.keys(st.values).forEach(function(k){ var v = st.values[k]; if (v >= 1 && v <= 99){ sum += v; n++; } });
+      if (n < r.cells.length) { el.className = "scan-total warn"; el.textContent = "Fill in the empty levels (" + (r.cells.length - n) + " left)."; }
       else if (tot == null) { el.className = "scan-total"; el.textContent = "Adds up to " + sum + ". The game's total was not readable, so check the numbers by eye."; }
       else if (sum === tot) { el.className = "scan-total ok"; el.textContent = "Adds up to " + sum + ", matching the game's Total Level."; }
       else { el.className = "scan-total warn"; el.textContent = "Adds up to " + sum + " but the game says " + tot + ". Check the highlighted levels."; }
     }
     var b = document.getElementById("scanApply");
-    if (b){ b.disabled = n === 0; b.textContent = changes ? ("Apply " + changes + " change" + (changes === 1 ? "" : "s")) : "Apply"; }
+    if (b){ var c = scanChanges(), all = c.levels + c.quests.length; b.textContent = all ? "Apply " + plural(all, "change") : "Done, nothing to change"; }
   }
   function scanDraw(){ drawTracker(); if (scanState && scanState.result) scanSum(); }
-  function scanRun(file){
+  function scanRun(files){
+    var run = ++scanRunNo, names = [];
+    questLines().forEach(function(l){ names = names.concat(l.list); });
     scanState = { busy:true, msg:"Starting..." }; scanDraw();
-    window.Scan.readFile(file, function(m){ if (scanState && scanState.busy){ scanState.msg = m; var el = document.querySelector(".scan-busy"); if (el) el.textContent = m; } })
+    window.Scan.readFiles(files, names, function(m){
+      if (run !== scanRunNo || !scanState || !scanState.busy) return;
+      scanState.msg = m; var el = document.querySelector(".scan-busy"); if (el) el.textContent = m;
+    }, function(){ return run !== scanRunNo; })
       .then(function(res){
-        if (res.problem){ scanState = { err: res.problem }; scanDraw(); return; }
-        // Not the Skills grid at all (a photo of the side list, a map...): say so
-        // instead of showing a screen of confident-looking wrong numbers.
-        var good = res.cells.filter(function(c){ return c.status === "ok"; }).length;
-        if (!res.matches && good < 9){
-          scanState = { err: "That does not look like the Skills grid with Total Level at the top, or it is too blurry to read. Open the game's Skills screen, take a flat screenshot of the whole grid and try again." };
+        if (run !== scanRunNo) return;
+        if (!res.skills && !res.frames.length){
+          scanState = { err: "I couldn't find the Skills grid or the Quests list in that. Fill the picture with that part of the TV, hold still, and try again." };
           scanDraw(); return;
         }
-        var values = {}; res.cells.forEach(function(c){ values[c.name] = c.value; });
-        scanState = { result: res, values: values }; scanDraw();
+        var values = {}; if (res.skills) res.skills.cells.forEach(function(c){ values[c.name] = c.value; });
+        scanState = { result: res, values: values, picks: {} }; scanDraw();
       })
-      .catch(function(err){ scanState = { err: (err && err.message) || "Could not read that picture." }; scanDraw(); });
+      .catch(function(err){ if (run !== scanRunNo) return; scanState = { err: (err && err.message) || "Could not read that." }; scanDraw(); });
   }
   trackerEl.addEventListener("click", function(e){
     var b = e.target.closest("[data-scan]");
     if (!b) return;
     var a = b.dataset.scan;
     if (a === "pick"){ var f = document.getElementById("scanFile"); if (f) f.click(); }
-    else if (a === "cancel"){ scanState = null; scanDraw(); }
+    else if (a === "cancel"){ scanRunNo++; scanState = null; scanDraw(); }
+    else if (a === "tab" && scanState && scanState.result){ scanState.result.frames[+b.dataset.frame].tab = b.dataset.tab; scanDraw(); }
     else if (a === "apply" && scanState && scanState.result){
+      var c = scanChanges(), said = [];
       Object.keys(scanState.values).forEach(function(k){ var v = scanState.values[k]; if (v >= 1 && v <= 99) setSkillLevel(k, v); });
-      scanState = null; drawTracker();
+      c.quests.forEach(function(q){ if (q[1]) STATE.quests[q[0]] = true; else delete STATE.quests[q[0]]; });
+      if (c.quests.length) saveState();
+      if (c.levels) said.push(plural(c.levels, "level"));
+      if (c.quests.length) said.push(plural(c.quests.length, "quest"));
+      scanState = { done: said.length ? "Updated " + said.join(" and ") + "." : "Everything was already up to date." }; drawTracker();
     }
   });
   trackerEl.addEventListener("change", function(e){
-    if (e.target.id === "scanFile" && e.target.files && e.target.files[0]) scanRun(e.target.files[0]);
+    if (e.target.id === "scanFile" && e.target.files && e.target.files.length) scanRun([].slice.call(e.target.files));
+    else if (e.target.dataset && e.target.dataset.scanQuest && scanState && scanState.picks){ scanState.picks[e.target.dataset.scanQuest] = e.target.checked; scanSum(); }
   });
   trackerEl.addEventListener("input", function(e){
     var name = e.target.dataset && e.target.dataset.scanSkill;
@@ -1927,7 +2000,7 @@ img.img-broken{visibility:hidden}
     else if (openBox === "quests") panel = '<div class="tk-panel"><h3>Quests</h3>'+questsBlock()+'</div>';
     else if (openBox === "achievements") panel = '<div class="tk-panel"><h3>Achievements</h3>'+achievementsBlock()+'</div>';
 
-    trackerEl.innerHTML = '<div class="tk-head"><h2>My progress</h2></div>'+grid+panel;
+    trackerEl.innerHTML = '<div class="tk-head"><h2>My progress</h2></div>'+scanBlock()+grid+panel;
     endVisiblePass();
   }
 
